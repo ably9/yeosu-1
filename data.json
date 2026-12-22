@@ -1,0 +1,7616 @@
+{
+ "meta": {
+  "title": "여수 1호",
+  "subtitle": "롯데·한화·DL 여수 석유화학 통합, 처음부터 지금까지",
+  "summary": "여천NCC가 롯데케미칼 여수사업을 흡수합병하고 롯데·한화·DL이 {fact:stake_after_merger}를 갖는다. 네 회사 이사회는 {fact:board_date}에 이 구조를 결의했다. 출범일은 아직 {fact:launch_date}이다.",
+  "updatedAt": "2026-12-22T23:30+09:00",
+  "version": 1,
+  "stage": {
+   "current": 3,
+   "steps": [
+    "자율협약",
+    "계획 승인",
+    "이사회·공시",
+    "출자",
+    "분할·합병",
+    "출범"
+   ],
+   "label": "4사 이사회 결의·공시 완료",
+   "factId": "board_date",
+   "stepFacts": [
+    {
+     "factIds": [
+      "selfreg_date"
+     ]
+    },
+    {
+     "factIds": [
+      "approval_date"
+     ]
+    },
+    {
+     "factIds": [
+      "board_date"
+     ]
+    },
+    {
+     "factIds": [
+      "cash_contrib_date",
+      "inkind_date"
+     ]
+    },
+    {
+     "factIds": [
+      "merger_date"
+     ]
+    },
+    {
+     "factIds": [
+      "launch_date"
+     ]
+    }
+   ]
+  },
+  "nextEvent": {
+   "date": "2027-01-31",
+   "label": "한화·DL 현금출자 예정",
+   "factId": "cash_contrib_date",
+   "status": "확정"
+  },
+  "cover": {
+   "kicker": "롯데·한화·DL 여수 석유화학 통합",
+   "headline": "여천NCC에 세 회사가 모인다",
+   "sub": "롯데·한화·DL이 여천NCC 지분 {fact:stake_after_merger}를 나눠 갖기로 하고 {fact:board_date}에 이사회 결의를 마쳤다."
+  }
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "id": "why",
+   "title": "왜 합치나",
+   "kicker": "배경",
+   "lede": "중국발 공급과잉에 국내 석유화학 공장이 밀렸다. 회사마다 버티느라 아무도 먼저 줄이지 못했고, 정부가 기한을 정하자 회사를 합쳐 공장을 끄는 방법이 나왔다. 대산 1호가 먼저였고 여수 1호가 그다음이다.",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "공급과잉과 자율협약"
+    },
+    {
+     "type": "p",
+     "text": "중국 설비는 한국보다 훨씬 크다. 롯데케미칼 사업보고서가 인용한 한국화학산업협회 자료를 보면 2024년 중국의 에틸렌 생산능력은 {fact:china_ethylene_capa_2024}으로 한국 {fact:korea_ethylene_capa_2024}보다 훨씬 크다. 헤럴드경제는 관세청 통계를 인용해 올해 들어온 중국산 에틸렌이 누적 {fact:china_ethylene_imports_2026}어치라고 보도했다."
+    },
+    {
+     "type": "p",
+     "text": "정부는 그날 업계와 함께 구조개편을 시작했다. 목표는 {term:NCC}를 {fact:selfreg_cut_target} 줄이는 것이다. 지원 원칙은 '먼저 자구노력, 그다음 정부 지원'이다. 정부는 사업재편계획을 {fact:plan_deadline_2025}까지 내라고 했고, 세 산단의 {fact:plans_submitted_16}이 모두 냈다."
+    },
+    {
+     "type": "note",
+     "text": "기사에 자주 나오는 숫자 가운데 정부 원문에 없는 것도 있다. 서울신문은 국내 NCC 규모를 {fact:national_ncc_1470}으로 보고 감축 목표가 그 {fact:national_cut_share}에 해당한다고 썼다. 협약 참여 기업이 {fact:selfreg_firms}라는 말은 구윤철 부총리 발언을 전한 서울신문 보도다."
+    },
+    {
+     "type": "h",
+     "text": "쌓이는 적자"
+    },
+    {
+     "type": "p",
+     "text": "여천NCC의 손실은 해마다 이어졌다. 당기순이익은 2022년 {fact:yncc_ni_2022}, 2023년 {fact:yncc_ni_2023}, 2024년 {fact:yncc_ni_2024}, 2025년 {fact:yncc_ni_2025}이다. {fact:yncc_loss_streak} 연속 순손실이다. 올해도 누적 {fact:yncc_ni_9m2026}이다(분기보고서)."
+    },
+    {
+     "type": "note",
+     "text": "많이 인용된 '3년 연속 적자'는 2023~2025년만 센 것이다. 2022년도 순손실이었다."
+    },
+    {
+     "type": "p",
+     "text": "자금도 말랐다. 한국일보는 2025년 8월 여천NCC가 원료비와 차입금 상환에 {fact:yncc_cash_need_aug2025}이 필요하다고 보도했다. 한화솔루션이 {fact:hanwha_loan_2508}, DL케미칼이 {fact:dl_loan_2508}을 빌려줬고, 이 대여금 {fact:yncc_loan_conversion}은 나중에 주식으로 바뀌었다({term:출자전환}). 앞서 주주들은 {term:주주배정 유상증자}로도 {fact:yncc_rights_2503}을 넣었다."
+    },
+    {
+     "type": "p",
+     "text": "한국일보·녹색경제는 지원 방식을 두고 두 주주가 맞섰고, 이사회가 한화와 DL 같은 수로 짜여 있어 한쪽이 혼자 돈을 넣을 수 없었다고 보도했다. 3공장은 {fact:yncc_plant3_stop}부터 가동을 멈췄다."
+    },
+    {
+     "type": "h",
+     "text": "지역 고용"
+    },
+    {
+     "type": "p",
+     "text": "지역 고용도 줄었다. 여수상공회의소 보고서를 인용한 헤럴드경제 보도에 따르면 여수국가산단 고용인원은 {fact:yeosu_emp_2026q1}으로 전년 같은 때보다 줄었다. 정부는 {fact:yeosu_crisis_zone}에 여수를 산업위기선제대응지역으로 정했다."
+    }
+   ],
+   "factIds": [
+    "yncc_ni_2022",
+    "yncc_ni_2023",
+    "yncc_ni_2024",
+    "yncc_ni_2025",
+    "yncc_ni_9m2026",
+    "china_ethylene_capa_2024",
+    "korea_ethylene_capa_2024",
+    "selfreg_cut_target",
+    "national_ncc_1470"
+   ],
+   "scenes": [
+    {
+     "id": "why_capacity",
+     "state": "capacity",
+     "caption": "중국이 에틸렌 설비를 {fact:china_ethylene_capa_2024}까지 갖췄다. 한국은 {fact:korea_ethylene_capa_2024}이다. 중국발 공급과잉에 국내 공장의 수익이 나빠졌다.",
+     "factIds": [
+      "china_ethylene_capa_2024",
+      "korea_ethylene_capa_2024"
+     ],
+     "detail": "2024년 기준이다. 2026년 1~10월 들어온 중국산 에틸렌은 {fact:china_ethylene_imports_2026}어치다."
+    },
+    {
+     "id": "why_chicken",
+     "state": "chicken",
+     "caption": "그런데 아무도 먼저 줄이지 못했다. 점유율을 지키려고 수익이 나빠져도 가동률을 낮추지 못했다. 데일리안은 이를 치킨게임이라고 보도했다.",
+     "factIds": [
+      "chicken_share",
+      "chicken_eyes",
+      "util_h1_2025"
+     ],
+     "detail": "공장 평균 가동률은 2025년 상반기 {fact:util_h1_2025}까지 떨어졌다. 수익이 나려면 70%는 넘겨야 한다고 기사는 적었다."
+    },
+    {
+     "id": "why_crisis",
+     "state": "crisis",
+     "caption": "버티던 회사 가운데 여천NCC의 돈줄이 막혔다. {fact:yncc_loss_streak} 연속 적자를 낸 회사다. 2025년 8월 한화솔루션이 {fact:hanwha_loan_2508}, DL케미칼(옛 대림)이 {fact:dl_loan_2508}을 급히 빌려줬다.",
+     "factIds": [
+      "yncc_cash_need_aug2025",
+      "hanwha_loan_2508",
+      "dl_loan_2508",
+      "yncc_loan_conversion",
+      "yncc_loss_streak"
+     ],
+     "detail": "원료비와 차입금 상환에 {fact:yncc_cash_need_aug2025}이 필요했다. 두 회사 대여금 {fact:yncc_loan_conversion}은 나중에 주식으로 바뀌었다."
+    },
+    {
+     "id": "why_gov",
+     "state": "gov",
+     "caption": "같은 달 정부와 업계가 국내 NCC를 {fact:selfreg_cut_target} 줄이기로 했다. 계획은 {fact:plan_deadline_2025}까지 회사가 스스로 짜고, 먼저 노력하면 정부가 돕는다.",
+     "factIds": [
+      "selfreg_date",
+      "plan_deadline_2025",
+      "gov_3principles",
+      "gov_free_ride",
+      "gov_endure_quote",
+      "plans_submitted_16",
+      "selfreg_cut_target"
+     ],
+     "detail": "정부는 업계가 \"{fact:gov_endure_quote}\"나야 한다고 했다. 노력 없이 지원만 바라는 회사에는 단호하게 대응하겠다고도 했다."
+    },
+    {
+     "id": "why_merge",
+     "state": "merge",
+     "caption": "경쟁하던 두 회사가 한 회사가 되면 겹치는 공장을 끌 수 있다. 대산이 이 방식이다. 롯데 {fact:daesan_cut}을 끄고 HD현대 {fact:hd_daesan_ethylene}을 남기는 계획이다.",
+     "factIds": [
+      "daesan_cut",
+      "hd_daesan_ethylene",
+      "merge_enough",
+      "merge_counter",
+      "util_after_cut",
+      "merge_saving"
+     ],
+     "detail": "{fact:merge_enough}하다고 업계는 본다. 남은 공장의 가동률을 {fact:util_after_cut}까지 올릴 수 있다는 전망도 나왔다. 다만 {fact:merge_counter}라 효과가 크지 않다는 반론도 있다. 공급을 줄여 국내 가격을 올린다는 말은 확인한 정부 자료에 없고, 공정위는 대산 1호의 국내 가격 변동을 수출가격에 묶었다고 보도됐다."
+    },
+    {
+     "id": "why_progress",
+     "state": "progress",
+     "caption": "롯데케미칼이 대산 재편안을 {fact:lotte_first_plan} 냈다. 여수 1호까지 더하면 {fact:cut_total_249}을 줄인다. 업계 목표 하한에는 아직 {fact:cut_gap_21} 모자란다.",
+     "factIds": [
+      "lotte_first_plan",
+      "daesan_cut",
+      "ethylene_cut",
+      "cut_total_249",
+      "cut_gap_21",
+      "selfreg_cut_target",
+      "selfreg_cut_min",
+      "lotte_tower_release"
+     ],
+     "detail": "롯데그룹은 2024년 말 유동성 위기설 속에 롯데월드타워를 담보로 넣었고, {fact:lotte_tower_release}에 풀었다. 이것이 먼저 나선 이유라고 밝힌 자료는 찾지 못했다."
+    }
+   ],
+   "keyPoints": [
+    "중국 에틸렌 설비는 {fact:china_ethylene_capa_2024}, 한국은 {fact:korea_ethylene_capa_2024}이다.",
+    "경쟁하던 회사들은 먼저 줄이지 못했고, 정부가 {fact:plan_deadline_2025}을 기한으로 정했다.",
+    "대산 1호와 여수 1호를 더하면 {fact:cut_total_249}을 줄인다. 목표 하한에는 {fact:cut_gap_21} 모자란다."
+   ],
+   "bridge": "대산 다음이 여수다. 여수에서 세 회사를 합칠 그릇이 여천NCC다. 어떤 회사일까."
+  },
+  {
+   "n": 2,
+   "id": "yncc",
+   "title": "여천NCC는 어떤 회사인가",
+   "kicker": "회사",
+   "lede": "여천NCC는 한화와 대림(지금의 DL)이 여수의 나프타분해 공장을 합쳐 {fact:yncc_founded}에 세운 회사다. 지금은 {fact:yncc_shareholders}로 두 회사가 지분을 똑같이 나눠 갖는다.",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "설비와 거래처"
+    },
+    {
+     "type": "p",
+     "text": "에틸렌 생산능력은 {fact:yncc_ethylene_capa}이다(사업보고서). 회사가 밝힌 공장별 능력은 1공장 {fact:yncc_plant1_ethylene}, 2공장 {fact:yncc_plant2_ethylene}, 3공장 {fact:yncc_plant3_ethylene}이고, 셋을 더하면 공시 합계와 같다. 삼일PwC 보고서에 실린 협회 자료로는 회사 단위 국내 {fact:yncc_rank}다. 2025년 실제 에틸렌 생산량은 {fact:yncc_ethylene_output_2025}이었다."
+    },
+    {
+     "type": "p",
+     "text": "매출의 큰 몫은 두 주주사와의 거래다. 대주주 매출은 {fact:yncc_customers_9m2026}이다(분기보고서). 한국경제는 주주사 공급 물량을 {fact:yncc_offtake}으로 보도했다. 한화솔루션 대상 매출채권으로 {fact:yncc_abs} 규모의 유동화도 했다."
+    },
+    {
+     "type": "h",
+     "text": "배당과 재무"
+    },
+    {
+     "type": "p",
+     "text": "호황기에는 배당을 많이 했다. 더팩트는 설립 뒤 누적 배당을 {fact:yncc_dividend_total}으로 집계했다. 마지막 배당은 2020년이었고(디지털타임스), 2023~2025년에는 현금배당이 없었다(사업보고서)."
+    },
+    {
+     "type": "p",
+     "text": "2025년 말 부채비율은 {fact:yncc_debt_ratio_2025}였다(사업보고서). 최근 분기보고서의 부채 {fact:yncc_liab_q3}과 자본 {fact:yncc_equity_q3}으로 다시 계산하면 {fact:yncc_debt_ratio_q3}다. 같은 때 총차입금은 {fact:yncc_borrowings_q3}, 현금은 {fact:yncc_cash_q3}이다."
+    },
+    {
+     "type": "p",
+     "text": "회사채에는 {fact:yncc_bond_covenant}라는 재무약정이 붙어 있다. 신용평가사들은 올해 회사채 등급을 {fact:yncc_rating_bbb}로 낮췄다(연합인포맥스·딜사이트 보도). 등급이 내려가자 사모사채 {fact:yncc_early_redemption}을 조기상환했다는 보도도 있다(IB토마토·파이낸셜뉴스)."
+    },
+    {
+     "type": "h",
+     "text": "직원과 이사회"
+    },
+    {
+     "type": "p",
+     "text": "직원은 2025년 말 {fact:yncc_employees_2025}에서 {fact:yncc_employees_q3}으로 줄었다. 2025년 1인 평균급여는 {fact:yncc_avg_pay_2025}이다. 이사회는 {fact:yncc_board_current}이고, 두 주주가 같은 수로 나눠 앉는다(블로터·한국일보 보도)."
+    }
+   ],
+   "factIds": [
+    "yncc_shareholders",
+    "yncc_ethylene_capa",
+    "yncc_plant1_ethylene",
+    "yncc_plant2_ethylene",
+    "yncc_plant3_ethylene",
+    "yncc_customers_9m2026",
+    "yncc_debt_ratio_2025",
+    "yncc_debt_ratio_q3",
+    "yncc_employees_2025",
+    "yncc_employees_q3"
+   ],
+   "keyPoints": [
+    "여천NCC 지분은 {fact:yncc_shareholders}이다.",
+    "에틸렌 생산능력은 {fact:yncc_ethylene_capa}이다.",
+    "2025년 말 부채비율은 {fact:yncc_debt_ratio_2025}였다."
+   ],
+   "scenes": [
+    {
+     "id": "yncc_founded",
+     "state": "founded",
+     "caption": "여천NCC는 {fact:yncc_founded}에 한화와 대림이 여수 공장을 합쳐 세웠다. 지금 주주는 {fact:yncc_shareholders}이다. 대림은 2021년에 DL로 이름을 바꿨다.",
+     "factIds": [
+      "yncc_founded",
+      "yncc_shareholders"
+     ]
+    },
+    {
+     "id": "yncc_dividends",
+     "state": "dividends",
+     "caption": "배당을 꾸준히 주던 회사였다. 설립 뒤 누적 배당이 {fact:yncc_dividend_total}이다. 2023~2025년 현금배당은 '{fact:yncc_no_dividend_2325}'이다.",
+     "factIds": [
+      "yncc_dividend_total",
+      "yncc_dividend_years",
+      "yncc_no_dividend_2325"
+     ]
+    },
+    {
+     "id": "yncc_plants",
+     "state": "plants",
+     "caption": "에틸렌 생산능력은 모두 {fact:yncc_ethylene_capa}이다. 1공장 {fact:yncc_plant1_ethylene}, 2공장 {fact:yncc_plant2_ethylene}, 3공장 {fact:yncc_plant3_ethylene}이다.",
+     "factIds": [
+      "yncc_plant1_ethylene",
+      "yncc_plant2_ethylene",
+      "yncc_plant3_ethylene",
+      "yncc_ethylene_capa"
+     ],
+     "detail": "3공장은 {fact:yncc_plant3_stop}부터 가동을 멈췄다."
+    },
+    {
+     "id": "yncc_losses",
+     "state": "losses",
+     "caption": "그런데 2022년부터 {fact:yncc_loss_streak} 연속 순손실을 냈다. 2025년 당기순이익은 {fact:yncc_ni_2025}이다.",
+     "factIds": [
+      "yncc_ni_2022",
+      "yncc_ni_2023",
+      "yncc_ni_2024",
+      "yncc_ni_2025",
+      "yncc_ni_9m2026"
+     ],
+     "detail": "올해도 누적 {fact:yncc_ni_9m2026}이다."
+    },
+    {
+     "id": "yncc_people",
+     "state": "people",
+     "caption": "직원은 {fact:yncc_employees_2025}에서 {fact:yncc_employees_q3}으로 줄었다.",
+     "factIds": [
+      "yncc_employees_2025",
+      "yncc_employees_q3"
+     ]
+    },
+    {
+     "id": "yncc_finance",
+     "state": "finance",
+     "caption": "부채는 {fact:yncc_liab_q3}, 자본은 {fact:yncc_equity_q3}이다. 부채 가운데 이자를 내는 총차입금이 {fact:yncc_borrowings_q3}이다.",
+     "factIds": [
+      "yncc_debt_ratio_2025",
+      "yncc_liab_q3",
+      "yncc_equity_q3",
+      "yncc_debt_ratio_q3",
+      "yncc_borrowings_q3",
+      "yncc_cash_q3",
+      "yncc_bond_covenant"
+     ],
+     "detail": "회사채에는 {fact:yncc_bond_covenant}라는 재무약정이 붙어 있다."
+    }
+   ],
+   "bridge": "이 여천NCC에 롯데의 여수사업을 합치기로 했다. 약속이 어디까지 왔는지 보자."
+  },
+  {
+   "n": 3,
+   "id": "timeline",
+   "title": "지금까지의 경과",
+   "kicker": "경과",
+   "lede": "여수 1호는 이사회 결의와 공시까지 왔다. 네 회사 이사회가 {fact:board_date}에 거래를 결의했다. 다음 일정은 {fact:cash_contrib_date} 현금출자다. 업무협약(MOU)은 {fact:mou_1218}로 보도됐지만, 12월 22일까지 체결 소식을 찾지 못했다. 통합법인 출범일은 {fact:launch_date}이다.",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "신청까지"
+    },
+    {
+     "type": "p",
+     "text": "한국경제는 여천NCC가 {fact:yncc_submit_1219}에 정부에 낸 안에 롯데케미칼과 통합하는 방안이 들어 있다고 보도했다. 롯데케미칼도 {fact:lotte_submit_1228}에 여수 중복설비 통합안을 더 냈다고 밝혔다."
+    },
+    {
+     "type": "p",
+     "text": "네 회사는 {fact:application_date}에 {term:기업활력법}에 따른 사업재편계획 승인을 함께 신청했다. 같은 날 공정위 기업결합 사전심사도 시작됐다고 서울신문·이투데이가 보도했다. 디지털타임스는 채권단이 {fact:creditor_select_0403}에 네 회사를 지원 대상으로 정했다고 보도했다."
+    },
+    {
+     "type": "h",
+     "text": "승인"
+    },
+    {
+     "type": "p",
+     "text": "값 매기기는 승인 전부터 쟁점이었다. 인베스트조선은 회사마다 현물출자 자산과 부채를 유리하게 짜려 해 협상이 길어졌다고 보도했다(IB업계 관계자). 같은 매체는 이후에도 현물출자 평가액 이견을 쟁점으로 꼽았다."
+    },
+    {
+     "type": "p",
+     "text": "정부 심의위원회는 {fact:approval_date}에 계획을 승인했고({term:사업재편계획 승인}), {fact:approval_announce}에 발표했다. 사업재편기간은 {fact:restructuring_period}이다."
+    },
+    {
+     "type": "h",
+     "text": "이사회 결의와 남은 일정"
+    },
+    {
+     "type": "p",
+     "text": "{fact:board_date}에 네 회사 이사회가 총괄계약과 주주간계약을 결의하고 공시했다. DL케미칼은 같은 날 임시주주총회에서 PE 사업 영업양도를 승인받았다. 관련 공시는 네 회사와 롯데지주·DL에서 나왔고, 확인한 것만 {fact:filing_count_1210}이다."
+    },
+    {
+     "type": "p",
+     "text": "출자 일정은 공시에 날짜가 있다. 현금출자는 {fact:cash_contrib_date}, 현물출자는 {fact:inkind_date}이 예정일이다. 현물출자 날짜는 법원 인가와 기업결합 승인에 따라 바뀔 수 있다. 롯데 물적분할 이사회 날짜와 합병 완료일은 {fact:merger_date}이다."
+    },
+    {
+     "type": "p",
+     "text": "업무협약(MOU)은 {fact:mou_1218}에 맺는다고 보도됐다. 12월 22일까지 나온 기사와 공시에서 체결 소식을 찾지 못했다."
+    },
+    {
+     "type": "note",
+     "text": "출범 목표 시점은 보도로만 나왔다. 롯데케미칼은 실적 발표에서 {fact:launch_target_lotte_ir}를 말했고, 인베스트조선·파이낸셜뉴스·아주경제 등은 {fact:launch_target_reported}를 전했다. 파이낸셜뉴스는 이 일정이 바뀔 수 있다고 덧붙였다. 공시에는 출범 날짜가 없다. SR타임스는 롯데케미칼 관계자가 {fact:launch_lotte_quote_1211}를 말했다고 보도했다."
+    }
+   ],
+   "factIds": [
+    "application_date",
+    "approval_date",
+    "approval_announce",
+    "board_date",
+    "mou_1218",
+    "cash_contrib_date",
+    "inkind_date",
+    "launch_date",
+    "launch_target_reported"
+   ],
+   "keyPoints": [
+    "네 회사 이사회가 {fact:board_date}에 결의했다.",
+    "정부는 {fact:approval_date}에 사업재편계획을 승인했다.",
+    "{fact:mou_1218} MOU 체결 여부는 확인되지 않았다."
+   ],
+   "scenes": [
+    {
+     "id": "timeline_past",
+     "state": "past",
+     "caption": "사업재편계획은 {fact:application_date}에 신청해 {fact:approval_date}에 승인됐다. 승인 발표는 {fact:approval_announce}이다.",
+     "factIds": [
+      "application_date",
+      "ftc_prereview_0320",
+      "creditor_select_0403",
+      "approval_date",
+      "approval_announce"
+     ]
+    },
+    {
+     "id": "timeline_now",
+     "state": "now",
+     "caption": "네 회사 이사회가 {fact:board_date}에 결의하고 공시했다. DL케미칼(옛 대림) 임시주총도 같은 날 영업양도를 승인했다.",
+     "factIds": [
+      "board_date",
+      "dl_egm_1210",
+      "mou_1218"
+     ],
+     "detail": "업무협약(MOU)은 {fact:mou_1218}로 보도됐다. 12월 22일까지 나온 기사와 공시에서 체결 소식을 찾지 못했다."
+    },
+    {
+     "id": "timeline_next",
+     "state": "next",
+     "caption": "다음 일정은 {fact:cash_contrib_date} 현금출자다. 현물출자 예정일은 {fact:inkind_date}이다.",
+     "factIds": [
+      "cash_contrib_date",
+      "inkind_date"
+     ]
+    },
+    {
+     "id": "timeline_future",
+     "state": "future",
+     "caption": "출범일은 {fact:launch_date}이다. 보도에는 {fact:launch_target_reported}로 나온다.",
+     "factIds": [
+      "merger_date",
+      "launch_target_lotte_ir",
+      "launch_target_reported",
+      "launch_date"
+     ],
+     "detail": "롯데케미칼은 실적 발표에서 {fact:launch_target_lotte_ir}를 말했다. 합병 완료일은 {fact:merger_date}이다."
+    }
+   ],
+   "bridge": "날짜는 이렇게 잡혔다. 그럼 세 회사는 어떤 순서로 한 회사가 될까."
+  },
+  {
+   "n": 4,
+   "id": "structure",
+   "title": "어떻게 합치나",
+   "kicker": "거래 구조",
+   "lede": "거래는 네 단계로 이뤄진다. 한화와 DL이 여천NCC에 돈과 사업을 넣고, 롯데케미칼은 여수사업을 떼어 새 회사로 만든다. 여천NCC가 그 회사를 흡수합병하면 세 회사가 {fact:stake_after_merger}를 갖는다.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "아래 그림에서 단계를 하나씩 누르면 무엇이 어디로 옮겨 가는지 보인다. 새 회사를 세우는 것이 아니라 기존 여천NCC가 출자와 합병으로 커지는 구조다. 롯데의 분할은 현물출자 법원 인가가 끝나고 총괄계약 조건이 채워진 뒤 별도 이사회에서 결의한다."
+    },
+    {
+     "type": "h",
+     "text": "공시가 적은 조건"
+    },
+    {
+     "type": "p",
+     "text": "DL이 넘기는 PE사업부문의 2025년 매출은 {fact:dl_pe_revenue_2025}이다. DL 연결 자산의 {fact:dl_transfer_asset_ratio}에 해당한다(DL 공시)."
+    },
+    {
+     "type": "note",
+     "text": "공시는 인허가와 심사 결과에 따라 내용·일정·완료 여부가 바뀔 수 있다고 적었다. 롯데 공시에는 분할에 반대하는 주주의 {term:주식매수청구권} 행사 규모도 변수로 들어 있다."
+    }
+   ],
+   "factIds": [
+    "step1_contribution",
+    "step2_split",
+    "step3_merger",
+    "step4_joint",
+    "hanwha_inkind_scope",
+    "dl_inkind_scope",
+    "lotte_split_scope"
+   ],
+   "scenes": [
+    {
+     "id": "structure_now",
+     "state": "now",
+     "caption": "지금 여천NCC 지분은 {fact:stake_now}다. 롯데 여수사업은 아직 롯데케미칼 안에 있다.",
+     "factIds": [
+      "stake_now"
+     ]
+    },
+    {
+     "id": "structure_step1",
+     "state": "step1",
+     "caption": "한화와 DL(옛 대림)이 돈과 사업을 넣는다. 한화 {fact:hanwha_total}, DL {fact:dl_total}이다.",
+     "factIds": [
+      "hanwha_cash",
+      "hanwha_inkind",
+      "dl_cash",
+      "dl_inkind",
+      "hanwha_total",
+      "dl_total",
+      "cash_contrib_date",
+      "inkind_date",
+      "stake_after_contrib"
+     ],
+     "detail": "현금 {fact:cash_total}은 {fact:cash_contrib_date}, 현물은 {fact:inkind_date}에 넣을 예정이다. 지분은 {fact:stake_after_contrib} 그대로다."
+    },
+    {
+     "id": "structure_step2",
+     "state": "step2",
+     "caption": "롯데케미칼이 여수사업을 떼어 새 회사를 만든다. 분할 금액과 날짜는 아직 {fact:lotte_split_amount}이다.",
+     "factIds": [
+      "step2_split",
+      "lotte_split_scope",
+      "lotte_split_amount"
+     ],
+     "detail": "분할은 현물출자 법원 인가가 끝나고 총괄계약 조건이 채워진 뒤 별도 이사회에서 결의한다."
+    },
+    {
+     "id": "structure_step3",
+     "state": "step3",
+     "caption": "여천NCC가 롯데의 새 회사를 흡수합병한다. 이때 롯데도 주주가 되고 세 회사가 {fact:stake_after_merger}를 갖는다.",
+     "factIds": [
+      "step3_merger",
+      "stake_after_merger",
+      "merger_date"
+     ],
+     "detail": "합병 완료일은 {fact:merger_date}이다."
+    },
+    {
+     "id": "structure_step4",
+     "state": "step4",
+     "caption": "세 회사가 통합법인을 함께 운영한다. 출범일은 아직 {fact:launch_date}이다.",
+     "factIds": [
+      "stake_after_merger",
+      "board_size",
+      "board_independent",
+      "ceo_undecided",
+      "name_undecided",
+      "launch_date"
+     ],
+     "detail": "이사회는 {fact:board_size}이고 대표이사는 {fact:ceo_undecided}이다. 사명도 {fact:name_undecided}이다. 채권단이 독립이사 {fact:board_independent}을 추천한다."
+    }
+   ],
+   "keyPoints": [
+    "한화와 DL이 여천NCC에 현금과 사업을 넣는다.",
+    "롯데케미칼은 여수사업을 물적분할해 새 회사로 만든다.",
+    "여천NCC가 합병하면 세 회사 지분은 {fact:stake_after_merger}이다."
+   ],
+   "bridge": "네 단계가 끝나면 주인이 셋이 된다. 누가 얼마나 갖고, 누가 결정할까."
+  },
+  {
+   "n": 5,
+   "id": "ownership",
+   "title": "누가 얼마나 갖나",
+   "kicker": "지분·지배구조",
+   "lede": "합병이 끝나면 롯데·한화·DL이 여천NCC 지분을 {fact:stake_after_merger}로 똑같이 갖는다. 배당은 실적 기여도에 따라 다르게 나눈다고 한국경제가 보도했다. 대표이사는 {fact:ceo_undecided}, 사명도 {fact:name_undecided}이다.",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "지분"
+    },
+    {
+     "type": "p",
+     "text": "지분은 세 단계로 바뀐다. 지금은 {fact:stake_now}다. 출자 뒤에도 한화와 DL이 같은 수의 신주 {fact:new_shares_each}를 받으므로 {fact:stake_after_contrib} 그대로다. 신주 값은 주당 {fact:issue_price}이다. 롯데가 주주로 들어오는 것은 합병 때다."
+    },
+    {
+     "type": "h",
+     "text": "이사회"
+    },
+    {
+     "type": "p",
+     "text": "통합법인 이사회는 {fact:board_size}으로 꾸린다고 한국경제·아주경제·EBN이 보도했다. 이들 보도에 따르면 세 회사가 두 자리씩 맡고, 산업은행 등 채권단이 추천하는 {term:독립이사}가 {fact:board_independent}이다. 세 회사 몫 여섯 자리를 사내이사·{term:기타비상무이사}·사외이사로 어떻게 채우는지는 매체마다 다르게 썼다."
+    },
+    {
+     "type": "p",
+     "text": "한국경제는 이사회 특별결의 요건을 {fact:board_special_resolution} 찬성으로 보도했다. 주주 한 곳이 반대해도 독립이사들이 찬성하면 통과할 수 있는 구조라는 설명이다."
+    },
+    {
+     "type": "h",
+     "text": "배당과 정해지지 않은 것"
+    },
+    {
+     "type": "p",
+     "text": "배당은 지분과 따로 간다. 한국경제는 세 회사가 실적 기여도를 반영해 배당을 차등 배분하기로 합의했다고 보도했다({term:차등배당}). 파이낸셜뉴스는 같은 날 이를 '거론되는 방안'이라고 썼고, 공시에는 없다."
+    },
+    {
+     "type": "p",
+     "text": "본사와 근무지도 {fact:hq_undecided}이다. 이투데이는 사명이 'DHL(Daelim Hanwha Lotte)'로 알려졌다고 보도했지만 이후 기사에는 나오지 않는다."
+    }
+   ],
+   "factIds": [
+    "stake_now",
+    "stake_after_contrib",
+    "stake_after_merger",
+    "board_size",
+    "board_independent",
+    "board_shareholder_seats",
+    "board_special_resolution",
+    "dividend_differential",
+    "ceo_undecided",
+    "name_undecided",
+    "hq_undecided"
+   ],
+   "keyPoints": [
+    "합병 뒤 세 회사 지분은 {fact:stake_after_merger}이다.",
+    "이사회는 {fact:board_size}으로 꾸린다고 한국경제가 보도했다.",
+    "대표이사는 {fact:ceo_undecided}이고 사명도 {fact:name_undecided}이다."
+   ],
+   "scenes": [
+    {
+     "id": "ownership_equity",
+     "state": "equity",
+     "caption": "지금은 {fact:stake_now}다. 합병하면 롯데케미칼, 한화솔루션, DL케미칼(옛 대림)이 {fact:stake_after_merger}를 갖는다.",
+     "factIds": [
+      "stake_now",
+      "stake_after_contrib",
+      "stake_after_merger"
+     ],
+     "detail": "출자 뒤에도 {fact:stake_after_contrib} 그대로다."
+    },
+    {
+     "id": "ownership_board",
+     "state": "board",
+     "caption": "이사회는 {fact:board_size}이고 독립이사는 {fact:board_independent}이다. 특별결의는 {fact:board_special_resolution} 찬성이 필요하다.",
+     "factIds": [
+      "board_size",
+      "board_shareholder_seats",
+      "board_independent",
+      "board_special_resolution"
+     ],
+     "detail": "세 회사 몫은 {fact:board_shareholder_seats}이다."
+    },
+    {
+     "id": "ownership_dividend",
+     "state": "dividend",
+     "caption": "세 회사 지분은 {fact:stake_after_merger}이지만 배당은 다르게 나눈다고 한다.",
+     "factIds": [
+      "stake_after_merger",
+      "dividend_differential"
+     ],
+     "detail": "{fact:dividend_differential}이라는 보도다. 공시에는 없고, 확정이 아니라 거론되는 방안이라는 보도도 있다."
+    },
+    {
+     "id": "ownership_undecided",
+     "state": "undecided",
+     "caption": "대표이사는 {fact:ceo_undecided}, 사명은 {fact:name_undecided}, 본사는 {fact:hq_undecided}이다.",
+     "factIds": [
+      "ceo_undecided",
+      "name_undecided",
+      "hq_undecided"
+     ]
+    }
+   ],
+   "bridge": "주인이 셋이 되려면 돈과 사업이 들어와야 한다. 그 돈은 어디로 갈까."
+  },
+  {
+   "n": 6,
+   "id": "money",
+   "title": "돈은 어디로 흐르나",
+   "kicker": "자금",
+   "lede": "한화솔루션({fact:hanwha_total})과 DL케미칼({fact:dl_total})이 여천NCC에 넣는 몫은 같다. 현금 {fact:cash_total}은 모두 여천NCC의 시장성 차입금을 갚는 데 쓰고, 나머지는 사업을 현물로 넘긴다.",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "출자금"
+    },
+    {
+     "type": "p",
+     "text": "현금은 한화가 {fact:hanwha_cash}, DL이 {fact:dl_cash}이고 {fact:cash_contrib_date}에 넣을 예정이다. 어떤 회사채나 기업어음을 갚는지는 공시에 없다."
+    },
+    {
+     "type": "p",
+     "text": "현물 평가액은 한화 {fact:hanwha_inkind}, DL {fact:dl_inkind}으로 같다. 넘기는 사업은 다른데 값이 같은 이유는 공시에 설명이 없다. 평가는 삼정회계법인이 했고, DL 공시는 {term:DCF} 방식이라고 적었다. 법원 인가 과정에서 금액이 조정될 수 있다."
+    },
+    {
+     "type": "p",
+     "text": "이 출자는 한화솔루션 자기자본의 {fact:hanwha_equity_ratio}다. DL 쪽 비율은 훨씬 크다. DL케미칼 자기자본 대비 {term:연결·별도 기준}으로 각각 {fact:dl_equity_ratio_consol}, {fact:dl_equity_ratio_sep}다. 같은 거래인데 분모가 달라 숫자가 둘이다."
+    },
+    {
+     "type": "h",
+     "text": "보증과 채권단"
+    },
+    {
+     "type": "p",
+     "text": "DL케미칼은 여천NCC가 산업은행에서 빌리는 돈에 {fact:dl_guarantee} 한도의 {term:자금보충약정}을 맺었다. 기간은 {fact:dl_guar_period}이다. 이 건까지 DL케미칼이 여천NCC에 선 보증은 세 건, 합계 {fact:dl_guar_yncc_sum}이다(계산값). 공시에 함께 나온 {fact:dl_guar_total_balance}은 DL케미칼 전체 보증 잔액이다. 대부분 해외 계열사 보증이라 여천NCC 보증 규모로 읽으면 틀린다."
+    },
+    {
+     "type": "p",
+     "text": "채권단도 돈을 댄다. 정부는 채권금융기관이 {fact:creditor_new_fund} 규모의 신규자금과 {term:협약채무 상환유예}를 지원한다고 밝혔다. 토요경제가 전한 산업은행 발표로는 신규자금이 여천NCC {fact:kdb_fund_yncc}, 롯데케미칼 {fact:kdb_fund_lotte}이다. 토요경제는 상환유예 규모를 두 회사 {fact:kdb_debt_deferral}, 합계 {fact:kdb_debt_deferral_total}으로, 기한을 {fact:kdb_deferral_until}로 전했다."
+    },
+    {
+     "type": "note",
+     "text": "정부는 산은 지원방안을 {fact:kdb_plan_confirm}이라고 밝혔지만, 확정 발표는 아직 확인되지 않았다."
+    },
+    {
+     "type": "h",
+     "text": "정부 지원과 회사 투자"
+    },
+    {
+     "type": "p",
+     "text": "정부 지원은 금융·세제·인허가·R&D를 합쳐 {fact:gov_support_total}이다. 금융은 채권단 신규자금과 무역보험공사 수입보험 {fact:ksure_import}을 더한 {fact:gov_fin_support}다. 나프타 무관세에 따른 원가 절감 {fact:naphtha_tariff}, R&D {fact:rd_support}, 지역경제·고용 지원 {fact:emp_support}도 들어 있다. 세제로는 과세이연 기간을 늘리고 이월결손금 공제한도를 높인다."
+    },
+    {
+     "type": "p",
+     "text": "회사들 몫도 있다. 정부는 기업 자구노력과 이행 투자를 {fact:self_help_total}로 밝혔다. 이행 투자 {fact:invest_total}은 한화솔루션과 DL케미칼이 할 계획이다. 노컷뉴스 등은 그 내역을 공급망 인프라 {fact:invest_infra}, 의료용 LDPE·POE 같은 고부가 전환 {fact:invest_highvalue}으로 보도했다."
+    }
+   ],
+   "factIds": [
+    "hanwha_cash",
+    "dl_cash",
+    "hanwha_inkind",
+    "dl_inkind",
+    "hanwha_total",
+    "dl_total",
+    "cash_total",
+    "dl_guarantee",
+    "creditor_new_fund",
+    "kdb_fund_yncc",
+    "kdb_fund_lotte",
+    "kdb_debt_deferral",
+    "gov_support_total",
+    "invest_total"
+   ],
+   "keyPoints": [
+    "한화와 DL이 각각 {fact:hanwha_total}을 여천NCC에 넣는다.",
+    "현금 {fact:cash_total}은 시장성 차입금을 갚는 데 쓴다.",
+    "정부는 채권단 신규자금을 {fact:creditor_new_fund}으로 밝혔다."
+   ],
+   "scenes": [
+    {
+     "id": "money_inflows",
+     "state": "inflows",
+     "caption": "한화와 DL(옛 대림)이 각각 {fact:hanwha_total}을 넣는다. 한 회사 몫은 현금 {fact:hanwha_cash}, 현물 {fact:hanwha_inkind}이다.",
+     "factIds": [
+      "hanwha_cash",
+      "dl_cash",
+      "hanwha_inkind",
+      "dl_inkind",
+      "hanwha_total",
+      "dl_total"
+     ]
+    },
+    {
+     "id": "money_repay",
+     "state": "repay",
+     "caption": "현금 {fact:cash_total}은 여천NCC의 시장성 차입금을 갚는 데 쓴다. 출자 예정일은 {fact:cash_contrib_date}이다.",
+     "factIds": [
+      "cash_total",
+      "cash_use",
+      "cash_contrib_date"
+     ]
+    },
+    {
+     "id": "money_guarantee",
+     "state": "guarantee",
+     "caption": "DL케미칼은 산업은행 대출에 {fact:dl_guarantee} 한도로 자금보충약정을 했다. 기간은 {fact:dl_guar_period}이다.",
+     "factIds": [
+      "dl_guarantee",
+      "dl_guar_period",
+      "dl_guar_yncc_sum"
+     ],
+     "detail": "여천NCC에 선 DL케미칼 보증은 세 건, 합계 {fact:dl_guar_yncc_sum}이다."
+    },
+    {
+     "id": "money_creditors",
+     "state": "creditors",
+     "caption": "채권단이 신규자금 {fact:creditor_new_fund}과 상환유예를 지원한다. 산업은행 몫은 여천NCC {fact:kdb_fund_yncc}, 롯데케미칼 {fact:kdb_fund_lotte}이다.",
+     "factIds": [
+      "creditor_new_fund",
+      "kdb_fund_yncc",
+      "kdb_fund_lotte",
+      "kdb_debt_deferral",
+      "kdb_deferral_until"
+     ],
+     "detail": "상환유예는 두 회사 {fact:kdb_debt_deferral}, 기한은 {fact:kdb_deferral_until}이다."
+    },
+    {
+     "id": "money_support",
+     "state": "support",
+     "caption": "정부 지원은 {fact:gov_support_total}이다. 회사 몫 자구노력과 투자는 {fact:self_help_total}이다.",
+     "factIds": [
+      "gov_support_total",
+      "gov_fin_support",
+      "ksure_import",
+      "naphtha_tariff",
+      "rd_support",
+      "emp_support",
+      "self_help_total",
+      "invest_total"
+     ],
+     "detail": "이행 투자 {fact:invest_total}은 한화솔루션과 DL케미칼이 하는 것으로 정부가 밝혔다."
+    }
+   ],
+   "bridge": "빚만 줄여서는 끝나지 않는다. 남는 설비도 함께 줄인다."
+  },
+  {
+   "n": 7,
+   "id": "capacity",
+   "title": "무엇을 줄이고 무엇을 키우나",
+   "kicker": "설비",
+   "lede": "여천NCC는 에틸렌 설비 두 곳, {fact:ethylene_cut} 규모를 사업재편기간 동안 멈춘다(정부 승인 내용). 한국경제·머니투데이는 이렇게 되면 여수 통합 대상 에틸렌이 {fact:ethylene_before}에서 {fact:ethylene_after}으로 줄어든다고 보도했다.",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "멈추는 공장"
+    },
+    {
+     "type": "p",
+     "text": "멈추는 곳은 2공장과 3공장이라고 한국경제·데일리안·머니투데이가 보도했다. 정부 원문은 어느 공장인지 적지 않았다. 회사가 밝힌 공장별 능력은 1공장 {fact:yncc_plant1_ethylene}, 2공장 {fact:yncc_plant2_ethylene}, 3공장 {fact:yncc_plant3_ethylene}이다. 2·3공장을 합치면 {fact:plant23_sum}으로, 정부가 밝힌 감축 규모와 반올림 차이만 난다. 두 공장이 멈추면 여천NCC에는 1공장 {fact:yncc_after_cut}만 남는다."
+    },
+    {
+     "type": "p",
+     "text": "3공장은 {fact:yncc_plant3_stop}부터 가동을 멈췄다(사업보고서). 2공장을 언제 멈출지는 {fact:plant2_halt_date}이다. 아주경제는 정부·채권단이 출범 전에 멈추길 요구하고, 일부 주주사와 여천NCC 구성원은 더 늦은 착수를 말한다고 보도했다. 노컷뉴스는 DL케미칼이 통합법인과 동시에 멈추길 바란다고 보도했다. 머니투데이는 2공장이 멈추면 원료를 받는 하위 업체들이 공급을 걱정한다고 전했다. 쿠키뉴스는 2공장 중단과 출범이 {fact:plant2_halt_kuki}라고 보도했다."
+    },
+    {
+     "type": "p",
+     "text": "데일리안·아이뉴스24 등은 업계를 인용해 가동률을 {fact:plant12_util_2026}로, 3공장은 {fact:plant3_util_2026}로 보도했다. 롯데케미칼 여수 NCC는 한국경제·머니투데이 보도로 {fact:lotte_yeosu_ethylene} 규모다. 롯데 공시에는 여수만의 능력이 없다."
+    },
+    {
+     "type": "h",
+     "text": "감축 합계"
+    },
+    {
+     "type": "p",
+     "text": "대산 1호에서 롯데 대산 NCC {fact:daesan_cut}을 줄이기로 한 것까지 더하면 승인된 감축은 {fact:cut_total_249}이다. 자율협약 목표 하한 {fact:selfreg_cut_min}에는 {fact:cut_gap_21}이 모자란다. 둘 다 정부 확정값으로 계산한 숫자다."
+    },
+    {
+     "type": "h",
+     "text": "키우는 사업"
+    },
+    {
+     "type": "p",
+     "text": "줄이는 대신 키우는 것은 고부가 제품이다. 정부 승인 내용에는 {fact:highvalue_products} 전환이 들어 있다."
+    }
+   ],
+   "factIds": [
+    "yncc_plant1_ethylene",
+    "yncc_plant2_ethylene",
+    "yncc_plant3_ethylene",
+    "lotte_yeosu_ethylene",
+    "ethylene_before",
+    "ethylene_cut",
+    "ethylene_after",
+    "daesan_cut",
+    "cut_total_249",
+    "cut_gap_21",
+    "selfreg_cut_min"
+   ],
+   "keyPoints": [
+    "멈추는 에틸렌 설비는 {fact:ethylene_cut}이다.",
+    "에틸렌이 {fact:ethylene_before}에서 {fact:ethylene_after}으로 준다고 한국경제가 보도했다.",
+    "대산 {fact:daesan_cut}까지 더한 감축은 {fact:cut_total_249}이다."
+   ],
+   "scenes": [
+    {
+     "id": "capacity_plants",
+     "state": "plants",
+     "caption": "여천NCC는 1공장 {fact:yncc_plant1_ethylene}, 2공장 {fact:yncc_plant2_ethylene}, 3공장 {fact:yncc_plant3_ethylene}이다. 롯데 여수 NCC는 {fact:lotte_yeosu_ethylene}이다.",
+     "factIds": [
+      "yncc_plant1_ethylene",
+      "yncc_plant2_ethylene",
+      "yncc_plant3_ethylene",
+      "lotte_yeosu_ethylene"
+     ]
+    },
+    {
+     "id": "capacity_cut",
+     "state": "cut",
+     "caption": "멈추는 설비는 두 곳이고 합계 {fact:ethylene_cut}이다. {fact:cut_plants}이라는 보도가 있다.",
+     "factIds": [
+      "ethylene_cut",
+      "cut_plants",
+      "yncc_plant2_ethylene",
+      "yncc_plant3_ethylene",
+      "plant2_halt_date",
+      "yncc_plant3_stop"
+     ],
+     "detail": "2공장 중단 시점은 {fact:plant2_halt_date}이고, 3공장은 {fact:yncc_plant3_stop}부터 멈췄다."
+    },
+    {
+     "id": "capacity_after",
+     "state": "after",
+     "caption": "통합 대상 에틸렌은 {fact:ethylene_before}에서 {fact:ethylene_after}으로 준다.",
+     "factIds": [
+      "ethylene_before",
+      "ethylene_cut",
+      "ethylene_after"
+     ],
+     "detail": "대산 {fact:daesan_cut}까지 더한 감축은 {fact:cut_total_249}이다. 업계 전체 목표와 견준 그림은 1장에 있다."
+    },
+    {
+     "id": "capacity_highvalue",
+     "state": "highvalue",
+     "caption": "정부 승인에는 {fact:highvalue_products} 전환이 들어 있다. 고부가 비중 목표는 {fact:highvalue_share_target}라는 보도가 있다.",
+     "factIds": [
+      "highvalue_products",
+      "highvalue_share_target",
+      "invest_highvalue"
+     ],
+     "detail": "고부가 전환 투자 내역으로 {fact:invest_highvalue}이 보도됐다."
+    }
+   ],
+   "bridge": "공장이 멈추면 거기서 일하던 사람은 어떻게 될까."
+  },
+  {
+   "n": 8,
+   "id": "people",
+   "title": "직원과 처우",
+   "kicker": "고용",
+   "lede": "고용 조건은 아직 공식 발표가 없다. {fact:board_date} 공시에는 고용·승계·전적이라는 말이 나오지 않는다. 롯데케미칼 관계자는 {fact:lotte_staffing_after_split}이라고 말했다(청년일보).",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "공시에 나온 인력 문구"
+    },
+    {
+     "type": "p",
+     "text": "이사회 결의 다음 날 나온 여천NCC 공시에는 한화솔루션과 DL케미칼의 해당 사업에서 자산·부채, 계약과 함께 '{fact:yncc_acq_people}'한다고 적혔다. 양수 기준일은 {fact:yncc_acq_date}이다. 롯데케미칼 직원에 관한 문구가 아니며, 승계 조건·인원·처우는 적혀 있지 않다."
+    },
+    {
+     "type": "h",
+     "text": "보도로 나온 말"
+    },
+    {
+     "type": "p",
+     "text": "보도로 나온 말은 몇 가지다. 한국경제는 {fact:succession_all_hk}이라고 썼다. 누가 한 말인지는 적지 않았고, 그 뒤 공식 확인은 없다. 딜사이트는 신설법인 지원부서 인력 논의 상황을 {fact:support_staff_not_discussed}으로 보도했다. 뉴시스는 임금·복지 체계 조정과 고용승계를 사업 재편의 난제로 꼽았다."
+    },
+    {
+     "type": "p",
+     "text": "여천NCC는 3공장 폐쇄를 두고 인위적 구조조정은 하지 않기로 했다고 한국경제가 보도했다. 다음뉴스를 거쳐 실린 한 기사는 3공장 인력 {fact:plant3_daywork_160}이 일근제로 바뀌어 설비 보존을 맡았다고 보도했다."
+    },
+    {
+     "type": "h",
+     "text": "숫자와 제도"
+    },
+    {
+     "type": "p",
+     "text": "직원 수는 공시로 확인된다. 여천NCC는 {fact:yncc_employees_q3}, 롯데케미칼은 {fact:lotte_employees_q3}이다. 롯데 여수공장만의 인원은 공시에 없다."
+    },
+    {
+     "type": "p",
+     "text": "법과 지역 장치도 있다. {term:기업활력법}은 사업재편계획에 노사협의와 고용조정 사항을 넣게 하고, 승인할 때 근로자 이익을 부당하게 침해하는지 볼 수 있게 한다. 여수는 {term:고용위기 선제대응지역}이고 지정 기간은 {fact:yeosu_emp_zone_ext}이다(고용노동부 고시)."
+    },
+    {
+     "type": "p",
+     "text": "노동계는 공정위 기업결합 심사 때 고용 유지와 하청 고용 보호 조건을 붙이라고 요구했다(민주노총·한국노총 전남본부 등, 디지털타임스·이투데이 보도). 여수상공회의소와 여수시는 가동률·고용 지표에 연동한 고용안정 지원을 요구했다(뉴시스)."
+    },
+    {
+     "type": "p",
+     "text": "연합뉴스·파이낸셜뉴스는 {fact:labor_pact_1217}에 경제사회노동위원회에서 석유화학 지역 고용 노사정 합의가 나왔다고 보도했다. 협력업체, 플랜트·건설, 화물운송 노동자 지원이 중심인 중간 합의다. 여수처럼 지정된 지역은 {fact:labor_pact_region}하기로 했다."
+    },
+    {
+     "type": "h",
+     "text": "대산 선례"
+    },
+    {
+     "type": "p",
+     "text": "비교할 선례는 대산 1호다. 머니투데이·아시아경제 보도에 따르면 롯데케미칼은 임직원 설명회에서 {fact:daesan_succession_100}, {fact:daesan_treatment_basis}를 밝혔다. 머니투데이는 직원 소속이 {fact:daesan_transfer_path} 옮겨 갔다고 보도했다. 합병 공시에 적힌 롯데대산석화 임직원은 {fact:daesan_headcount_724}이다."
+    },
+    {
+     "type": "note",
+     "text": "여수에는 아직 이런 처우 설명이 보도되지 않았다. 대산은 출범 전에 조건이 나왔고, 여수는 출범일과 고용 조건이 모두 공개되지 않았다. 이것이 사실로 본 차이다."
+    },
+    {
+     "type": "p",
+     "text": "헤럴드경제·산업종합저널·아이뉴스24는 공정위가 대산 1호를 승인하며 {fact:ftc_personnel_rule_daesan} 같은 인사 조건도 붙였다고 보도했다."
+    }
+   ],
+   "factIds": [
+    "labor_absent_in_filings",
+    "succession_all_hk",
+    "lotte_staffing_after_split",
+    "support_staff_not_discussed",
+    "wage_welfare_issue",
+    "yncc_employees_q3",
+    "lotte_employees_q3",
+    "daesan_succession_100",
+    "daesan_treatment_basis",
+    "ftc_personnel_rule_daesan"
+   ],
+   "keyPoints": [
+    "{fact:board_date} 공시에는 고용 조건이 담기지 않았다.",
+    "여천NCC 공시에 한화·DL '{fact:yncc_acq_people}'가 있다.",
+    "대산 1호는 {fact:daesan_succession_100}라고 머니투데이가 보도했다."
+   ],
+   "scenes": [
+    {
+     "id": "people_filings",
+     "state": "filings",
+     "caption": "{fact:board_date} 공시에는 고용 조건이 담기지 않았다. 롯데케미칼 관계자는 {fact:lotte_staffing_after_split}이라고 말했다.",
+     "factIds": [
+      "board_date",
+      "labor_absent_in_filings",
+      "lotte_staffing_after_split",
+      "support_staff_not_discussed",
+      "succession_all_hk",
+      "wage_welfare_issue"
+     ],
+     "detail": "'{fact:succession_all_hk}'이라는 보도가 있으나 공식 확인은 없다. 여천NCC 공시에는 한화·DL '{fact:yncc_acq_people}'도 적혔다. 롯데 직원 얘기는 아니다."
+    },
+    {
+     "id": "people_headcount",
+     "state": "headcount",
+     "caption": "롯데케미칼 직원은 {fact:lotte_employees_2025}에서 {fact:lotte_employees_q3}이 됐다. 그 사이 대산 사업장을 떼어 냈고, 줄어든 이유는 공시에 없다.",
+     "factIds": [
+      "yncc_employees_2025",
+      "yncc_employees_q3",
+      "lotte_employees_2025",
+      "lotte_employees_q3",
+      "daesan_transfer_path"
+     ],
+     "detail": "여천NCC는 {fact:yncc_employees_2025}에서 {fact:yncc_employees_q3}이 됐다. 롯데 여수공장만의 인원은 공시에 없다."
+    },
+    {
+     "id": "people_daesan",
+     "state": "daesan",
+     "caption": "먼저 합친 대산 1호는 {fact:daesan_succession_100}로 알려졌다. {fact:daesan_treatment_basis}도 보도됐다. 여수에는 아직 같은 설명이 없다.",
+     "factIds": [
+      "daesan_succession_100",
+      "daesan_treatment_basis",
+      "labor_absent_in_filings"
+     ],
+     "detail": "대산은 출범 전에 고용 조건이 알려졌다. 여수는 출범일과 고용 조건이 모두 나오지 않았다."
+    },
+    {
+     "id": "people_rules",
+     "state": "rules",
+     "caption": "보도에 따르면 공정위는 대산 1호에 임직원 겸임 금지 등 인사 조건을 붙였다.",
+     "factIds": [
+      "ftc_personnel_rule_daesan",
+      "union_conditions_ftc"
+     ],
+     "detail": "인사 조건은 {fact:ftc_personnel_rule_daesan}이다. 노동계는 여수 1호 심사에서 '{fact:union_conditions_ftc}'를 요구했다."
+    },
+    {
+     "id": "people_me",
+     "state": "me",
+     "caption": "롯데케미칼 기초소재사업부에서 누가 통합법인으로 옮기는지는 아직 공식 발표가 없다. {fact:board_date} 공시에도 고용 조건은 없다.",
+     "factIds": [
+      "labor_absent_in_filings",
+      "yeosu_emp_zone_ext",
+      "support_staff_not_discussed",
+      "lotte_split_scope"
+     ],
+     "detail": "여수는 고용위기 선제대응지역이고 지정 기간은 {fact:yeosu_emp_zone_ext}이다. 보도에 따르면 노사정은 지정 종료 뒤 지원도 협의하기로 했다."
+    }
+   ],
+   "bridge": "고용 조건도, 출범 날짜도 아직이다. 그 전에 넘어야 할 관문이 남았다."
+  },
+  {
+   "n": 9,
+   "id": "gates",
+   "title": "남은 관문과 앞으로",
+   "kicker": "관문",
+   "lede": "남은 관문은 법원 인가, 공정위 기업결합 심사, 롯데 물적분할 절차다. 셋 모두 날짜가 정해지지 않았다.",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "법원과 공정위"
+    },
+    {
+     "type": "p",
+     "text": "한화와 DL의 현물출자는 법원 인가를 받아야 한다. 공시는 인가 과정에서 현물 평가액 {fact:hanwha_inkind}이 조정될 수 있다고 적었다."
+    },
+    {
+     "type": "p",
+     "text": "국내외 기업결합 승인도 받아야 한다. 인베스트조선은 투자업계 말을 빌려 공정위 정식 신고가 아직 없고 사전심사 단계라고 보도했다. {term:석유화학 특별법}은 심사 특례를 뒀다. 내용은 '{fact:petro_act_art8}'이다. 기업활력법은 사업재편계획에 기업결합 신고서류를 넣으면 계획 접수일을 신고일로 본다."
+    },
+    {
+     "type": "p",
+     "text": "선례는 대산 1호다. 공정위 심사관은 {fact:daesan_ftc_report_0715}에 LDPE·EVA 시장 경쟁이 줄어든다는 우려를 담은 심사보고서를 보냈다(공정위 발표). 공정위는 {fact:daesan_ftc_decision}에 조건을 붙여 승인했다고 헤럴드경제·뉴스토마토 등이 보도했다({term:시정조치}). 이들 매체는 조건 기간을 {fact:daesan_ftc_term}으로 전했다."
+    },
+    {
+     "type": "p",
+     "text": "조건은 세 갈래로 보도됐다. 국내 가격 변동을 수출가격 변동에 맞추고, 국내 수요 물량을 공급하고, 가격·원가 같은 경쟁민감정보를 공유하지 않는다. 헤럴드경제는 우려 시장의 합산 점유율(판매량 기준)을 {fact:daesan_ftc_share}로 보도했다."
+    },
+    {
+     "type": "p",
+     "text": "공정위 전성복 국장은 롯데가 대산 합작사 지분과 여천NCC 지분을 함께 가지면 경쟁사끼리 지분으로 이어진다며 후속 결합을 면밀히 보겠다는 취지로 말했다(뉴스토마토·MTN 전언). MTN은 같은 기준이 여수 1호에도 적용된다고 보도했다."
+    },
+    {
+     "type": "h",
+     "text": "롯데 물적분할"
+    },
+    {
+     "type": "p",
+     "text": "롯데 물적분할은 별도 이사회 결의가 필요하고, 롯데 공시는 분할에 반대하는 주주의 주식매수청구권 행사 규모를 변수로 적었다. 대산 분할 때는 임시주주총회에서 의결권 있는 발행주식총수 기준 {fact:daesan_split_vote}가 찬성했고, 매수청구 예정가는 {fact:daesan_split_buyback}이었다. 그때는 청구 총액이 정한 금액을 넘으면 이사회가 분할을 철회할 수 있었다. 여수 분할 조건은 아직 공시되지 않았다."
+    },
+    {
+     "type": "h",
+     "text": "롯데케미칼 본체"
+    },
+    {
+     "type": "p",
+     "text": "롯데케미칼 본체 사정도 바뀌었다. NICE신용평가는 롯데케미칼 장기 {term:신용등급}을 {fact:lotte_rating_nice}으로 낮췄고, 한신평·한기평도 같은 수준으로 낮췄다(세계일보·매일신문 보도). 매일신문은 한신평 자료를 바탕으로, 등급이 A 이하로 내려가면 {term:기한이익상실} 등 조건이 걸리고 그 규모가 {fact:lotte_rating_trigger}이라고 보도했다. 롯데케미칼 연결 실적은 {fact:lotte_q3_2026}이다(분기보고서)."
+    },
+    {
+     "type": "p",
+     "text": "대산 때 롯데는 H&L {term:신종자본증권} 가운데 {fact:lotte_hl_guarantee}을 보증했다(공시). 여수 통합법인 채무를 롯데가 보증할지는 정해지지 않았다. 한국신용평가는 통합법인 채무에 보증이나 자금보충을 하면 롯데 연결 차입금이 줄어드는 효과가 제한된다고 봤다(파이낸셜뉴스)."
+    },
+    {
+     "type": "h",
+     "text": "업계의 다음 순서"
+    },
+    {
+     "type": "p",
+     "text": "정부는 화학산업 생태계 종합지원대책을 내놓겠다고 밝혔다. 여수 2호(LG화학·GS칼텍스)는 합작을 검토하는 단계라고 MTN이 보도했다."
+    }
+   ],
+   "factIds": [
+    "gate_court",
+    "gate_merger_filing",
+    "ftc_formal_filing_status",
+    "petro_act_art8",
+    "daesan_ftc_decision",
+    "daesan_ftc_term",
+    "ftc_yeosu_link",
+    "lotte_dissent_risk",
+    "lotte_rating_nice",
+    "lotte_rating_trigger",
+    "lotte_hl_guarantee"
+   ],
+   "keyPoints": [
+    "남은 관문은 법원 인가, 공정위 심사, 롯데 분할이다.",
+    "대산 1호는 {fact:daesan_ftc_decision}에 조건부 승인됐다고 헤럴드경제가 보도했다.",
+    "롯데 분할은 별도 이사회 결의가 필요하다."
+   ],
+   "scenes": [
+    {
+     "id": "gates_court",
+     "state": "court",
+     "caption": "현물출자에는 법원 인가가 {fact:gate_court}하다. 현물출자 예정일은 {fact:inkind_date}이고 바뀔 수 있다.",
+     "factIds": [
+      "gate_court",
+      "inkind_date"
+     ]
+    },
+    {
+     "id": "gates_ftc",
+     "state": "ftc",
+     "caption": "국내외 기업결합 승인도 {fact:gate_merger_filing}하다. 정식 신고는 {fact:ftc_formal_filing_status}이다.",
+     "factIds": [
+      "gate_merger_filing",
+      "ftc_prereview_0320",
+      "ftc_formal_filing_status",
+      "petro_act_art8",
+      "daesan_ftc_decision",
+      "daesan_ftc_term",
+      "ftc_yeosu_link"
+     ],
+     "detail": "대산 1호는 {fact:daesan_ftc_decision}에 조건부 승인됐고 조건 기간은 {fact:daesan_ftc_term}이다. 공정위는 '{fact:ftc_yeosu_link}'을 언급했다."
+    },
+    {
+     "id": "gates_split",
+     "state": "split",
+     "caption": "롯데 물적분할은 별도 이사회 결의가 필요하다. 그 날짜는 {fact:lotte_split_board_date}이다.",
+     "factIds": [
+      "lotte_split_board_date",
+      "lotte_dissent_risk",
+      "merger_date"
+     ],
+     "detail": "롯데 공시가 적은 변수는 '{fact:lotte_dissent_risk}'이다."
+    },
+    {
+     "id": "gates_launch",
+     "state": "launch",
+     "caption": "출범일은 {fact:launch_date}이다. 보도에는 {fact:launch_target_reported}로 나온다.",
+     "factIds": [
+      "launch_target_lotte_ir",
+      "launch_target_reported",
+      "launch_date",
+      "merger_date"
+     ],
+     "detail": "롯데케미칼은 실적 발표에서 {fact:launch_target_lotte_ir}를 말했다."
+    },
+    {
+     "id": "gates_lotte",
+     "state": "lotte",
+     "caption": "롯데케미칼 신용등급이 {fact:lotte_rating_nice}로 바뀌었다. 한신평·한기평도 {fact:lotte_rating_kis_kr}했다.",
+     "factIds": [
+      "lotte_rating_nice",
+      "lotte_rating_kis_kr",
+      "lotte_rating_trigger",
+      "lotte_net_debt_q3",
+      "lotte_hl_guarantee"
+     ],
+     "detail": "등급이 A 이하로 내려가면 {fact:lotte_rating_trigger}이 걸린다고 보도됐다. 대산 때 롯데는 H&L 채무 {fact:lotte_hl_guarantee}을 보증했다."
+    }
+   ],
+   "bridge": "다음 일정은 {fact:cash_contrib_date} 현금출자다."
+  },
+  {
+   "n": 10,
+   "id": "appendix",
+   "title": "부록",
+   "kicker": "부록",
+   "lede": "용어 풀이와 출처 전체 목록, 업데이트 기록을 모았다. 자료는 표지에 적힌 마지막 갱신 시각을 기준으로 한다.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "사실마다 상태를 붙였다. 확정은 공시·정부 원문·법령으로 확인한 것, 보도는 기사로만 확인한 것, 미정은 아직 정해지지 않았다고 확인된 것이다."
+    },
+    {
+     "type": "p",
+     "text": "계산값은 식과 원래 숫자의 출처를 함께 보여 준다. 공시와 기사가 다르면 공시를 따르고 차이를 적었다."
+    },
+    {
+     "type": "p",
+     "text": "회사 홈페이지 자료는 '회사 게재'로 표시했다. 공장별 에틸렌 능력처럼 공시에 없는 값이 여기서 나온다."
+    }
+   ],
+   "factIds": [
+    "filing_count_1210"
+   ],
+   "keyPoints": [
+    "사실마다 확정, 보도, 미정 상태를 붙였다.",
+    "공시와 기사가 다르면 공시를 따른다.",
+    "계산값은 식과 출처를 함께 보여 준다."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "d_lotte_1210",
+   "kind": "dart",
+   "outlet": "롯데케미칼",
+   "title": "투자판단 관련 주요경영사항(기업활력법에 따른 공동사업재편계획 이행 관련 총괄계약 체결 결정)",
+   "date": "2026-12-10",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800962",
+   "rcpNo": "20261210800962"
+  },
+  {
+   "id": "d_hws_acq_1210",
+   "kind": "dart",
+   "outlet": "한화솔루션",
+   "title": "타법인 주식 및 출자증권 취득결정",
+   "date": "2026-12-10",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800980",
+   "rcpNo": "20261210800980"
+  },
+  {
+   "id": "d_hws_inv_1210",
+   "kind": "dart",
+   "outlet": "한화솔루션",
+   "title": "투자판단 관련 주요경영사항(공동사업재편계획에 따른 총괄계약 및 주주간계약 체결)",
+   "date": "2026-12-10",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800950",
+   "rcpNo": "20261210800950"
+  },
+  {
+   "id": "d_dl_acq_1210",
+   "kind": "dart",
+   "outlet": "DL(자회사 DL케미칼)",
+   "title": "타법인 주식 및 출자증권 취득결정(자회사의 주요경영사항)",
+   "date": "2026-12-10",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800995",
+   "rcpNo": "20261210800995"
+  },
+  {
+   "id": "d_dl_inv_1210",
+   "kind": "dart",
+   "outlet": "DL(자회사 DL케미칼)",
+   "title": "투자판단 관련 주요경영사항(자회사의 주요경영사항)",
+   "date": "2026-12-10",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800957",
+   "rcpNo": "20261210800957"
+  },
+  {
+   "id": "d_dl_guar_1210",
+   "kind": "dart",
+   "outlet": "DL(자회사 DL케미칼)",
+   "title": "타인에 대한 채무보증 결정(자회사의 주요경영사항)",
+   "date": "2026-12-10",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210801007",
+   "rcpNo": "20261210801007"
+  },
+  {
+   "id": "d_dl_optr_1210",
+   "kind": "dart",
+   "outlet": "DL(종속회사 DL케미칼)",
+   "title": "영업양도 결정(종속회사의 주요경영사항)",
+   "date": "2026-12-10",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800991",
+   "rcpNo": "20261210800991"
+  },
+  {
+   "id": "d_dlc_acq_1210",
+   "kind": "dart",
+   "outlet": "DL케미칼",
+   "title": "타법인주식및출자증권취득결정",
+   "date": "2026-12-10",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000730",
+   "rcpNo": "20261210000730"
+  },
+  {
+   "id": "d_dlc_optr_1210",
+   "kind": "dart",
+   "outlet": "DL케미칼",
+   "title": "영업양도결정",
+   "date": "2026-12-10",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000736",
+   "rcpNo": "20261210000736"
+  },
+  {
+   "id": "d_dlc_disp_1210",
+   "kind": "dart",
+   "outlet": "DL케미칼",
+   "title": "비유동자산 처분결정",
+   "date": "2026-12-10",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000744",
+   "rcpNo": "20261210000744"
+  },
+  {
+   "id": "d_yncc_bond_1210",
+   "kind": "dart",
+   "outlet": "여천NCC",
+   "title": "상장채권 관련 기타 주요사항",
+   "date": "2026-12-10",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210700972",
+   "rcpNo": "20261210700972"
+  },
+  {
+   "id": "d_lholdings_1210",
+   "kind": "dart",
+   "outlet": "롯데지주",
+   "title": "투자판단 관련 주요경영사항(자회사의 주요경영사항)",
+   "date": "2026-12-10",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800982",
+   "rcpNo": "20261210800982"
+  },
+  {
+   "id": "d_lotte_0320",
+   "kind": "dart",
+   "outlet": "롯데케미칼",
+   "title": "투자판단 관련 주요경영사항(사업재편계획 승인 심사 신청)",
+   "date": "2026-03-20",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320800734",
+   "rcpNo": "20260320800734"
+  },
+  {
+   "id": "d_dl_0320",
+   "kind": "dart",
+   "outlet": "DL(자회사 DL케미칼)",
+   "title": "투자판단 관련 주요경영사항",
+   "date": "2026-03-20",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320800779",
+   "rcpNo": "20260320800779"
+  },
+  {
+   "id": "d_yncc_0320",
+   "kind": "dart",
+   "outlet": "여천NCC",
+   "title": "상장채권관련기타주요사항",
+   "date": "2026-03-20",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320700711",
+   "rcpNo": "20260320700711"
+  },
+  {
+   "id": "d_lotte_0722",
+   "kind": "dart",
+   "outlet": "롯데케미칼",
+   "title": "투자판단 관련 주요경영사항(사업재편계획 승인)",
+   "date": "2026-07-22",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260722800162",
+   "rcpNo": "20260722800162"
+  },
+  {
+   "id": "d_hws_0722",
+   "kind": "dart",
+   "outlet": "한화솔루션",
+   "title": "투자판단 관련 주요경영사항(사업재편계획 승인)",
+   "date": "2026-07-22",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260722800154",
+   "rcpNo": "20260722800154"
+  },
+  {
+   "id": "d_dl_0722",
+   "kind": "dart",
+   "outlet": "DL(자회사 DL케미칼)",
+   "title": "투자판단 관련 주요경영사항(사업재편계획 승인)",
+   "date": "2026-07-22",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260722800140",
+   "rcpNo": "20260722800140"
+  },
+  {
+   "id": "d_yncc_0722",
+   "kind": "dart",
+   "outlet": "여천NCC",
+   "title": "상장채권관련기타주요사항",
+   "date": "2026-07-22",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260722700146",
+   "rcpNo": "20260722700146"
+  },
+  {
+   "id": "d_yncc_ar2025",
+   "kind": "dart",
+   "outlet": "여천NCC",
+   "title": "사업보고서(2025.12)",
+   "date": "2026-03-31",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331002872",
+   "rcpNo": "20260331002872"
+  },
+  {
+   "id": "d_yncc_ar2024",
+   "kind": "dart",
+   "outlet": "여천NCC",
+   "title": "사업보고서(2024.12)",
+   "date": "2025-03-31",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250331003626",
+   "rcpNo": "20250331003626"
+  },
+  {
+   "id": "d_yncc_q3",
+   "kind": "dart",
+   "outlet": "여천NCC",
+   "title": "분기보고서(2026.09)",
+   "date": "2026-11-16",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000498",
+   "rcpNo": "20261116000498"
+  },
+  {
+   "id": "d_yncc_rights_2503",
+   "kind": "dart",
+   "outlet": "여천NCC",
+   "title": "주요사항보고서(유상증자결정)",
+   "date": "2025-03-31",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250331002138",
+   "rcpNo": "20250331002138"
+  },
+  {
+   "id": "d_yncc_rights_2511",
+   "kind": "dart",
+   "outlet": "여천NCC",
+   "title": "주요사항보고서(유상증자결정, 대여금 출자전환)",
+   "date": "2025-11-25",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251125000505",
+   "rcpNo": "20251125000505"
+  },
+  {
+   "id": "d_dlc_conv_2511",
+   "kind": "dart",
+   "outlet": "DL케미칼",
+   "title": "타법인주식및출자증권취득결정(출자전환)",
+   "date": "2025-11-20",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251120000292",
+   "rcpNo": "20251120000292"
+  },
+  {
+   "id": "d_dl_loan_2508",
+   "kind": "dart",
+   "outlet": "DL(자회사 DL케미칼)",
+   "title": "금전대여 결정(자회사의 주요경영사항)",
+   "date": "2025-08-14",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250814800941",
+   "rcpNo": "20250814800941"
+  },
+  {
+   "id": "d_lotte_ar2025",
+   "kind": "dart",
+   "outlet": "롯데케미칼",
+   "title": "사업보고서(2025.12)",
+   "date": "2026-03-12",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001296",
+   "rcpNo": "20260312001296"
+  },
+  {
+   "id": "d_lotte_q3",
+   "kind": "dart",
+   "outlet": "롯데케미칼",
+   "title": "분기보고서(2026.09)",
+   "date": "2026-11-13",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001597",
+   "rcpNo": "20261113001597"
+  },
+  {
+   "id": "d_lotte_shut_0327",
+   "kind": "dart",
+   "outlet": "롯데케미칼",
+   "title": "생산중단(여수공장 정기보수)",
+   "date": "2026-03-27",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327800885",
+   "rcpNo": "20260327800885"
+  },
+  {
+   "id": "d_lotte_shut_0526",
+   "kind": "dart",
+   "outlet": "롯데케미칼",
+   "title": "[기재정정]생산중단",
+   "date": "2026-05-26",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260526800542",
+   "rcpNo": "20260526800542"
+  },
+  {
+   "id": "d_lotte_split_0326",
+   "kind": "dart",
+   "outlet": "롯데케미칼",
+   "title": "주요사항보고서(회사분할결정, 대산공장)",
+   "date": "2026-03-26",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260326000976",
+   "rcpNo": "20260326000976"
+  },
+  {
+   "id": "d_lotte_egm_0430",
+   "kind": "dart",
+   "outlet": "롯데케미칼",
+   "title": "임시주주총회결과(대산 분할)",
+   "date": "2026-04-30",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260430801725",
+   "rcpNo": "20260430801725"
+  },
+  {
+   "id": "d_lotte_0225",
+   "kind": "dart",
+   "outlet": "롯데케미칼",
+   "title": "투자판단 관련 주요경영사항(대산 사업재편계획 승인)",
+   "date": "2026-02-25",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260225800137",
+   "rcpNo": "20260225800137"
+  },
+  {
+   "id": "d_lotte_guar_1208",
+   "kind": "dart",
+   "outlet": "롯데케미칼",
+   "title": "[기재정정]타인에대한채무보증결정(채무자 H&L어드밴스드)",
+   "date": "2026-12-08",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800596",
+   "rcpNo": "20261208800596"
+  },
+  {
+   "id": "d_hdc_merger_0610",
+   "kind": "dart",
+   "outlet": "에이치디현대케미칼",
+   "title": "주요사항보고서(회사합병결정)",
+   "date": "2026-06-10",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260610000578",
+   "rcpNo": "20260610000578"
+  },
+  {
+   "id": "d_hdc_merger_0615",
+   "kind": "dart",
+   "outlet": "에이치디현대케미칼",
+   "title": "[기재정정]주요사항보고서(회사합병결정)",
+   "date": "2026-06-15",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260615000396",
+   "rcpNo": "20260615000396"
+  },
+  {
+   "id": "d_hl_rights_0923",
+   "kind": "dart",
+   "outlet": "에이치앤엘어드밴스드",
+   "title": "주요사항보고서(유상증자결정)",
+   "date": "2026-09-23",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260923000183",
+   "rcpNo": "20260923000183"
+  },
+  {
+   "id": "d_hl_perp_1124",
+   "kind": "dart",
+   "outlet": "에이치앤엘어드밴스드",
+   "title": "신종자본증권 발행결정",
+   "date": "2026-11-24",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000190",
+   "rcpNo": "20261124000190"
+  },
+  {
+   "id": "d_hl_q3",
+   "kind": "dart",
+   "outlet": "에이치앤엘어드밴스드",
+   "title": "분기보고서(2026.09)",
+   "date": "2026-11-16",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000657",
+   "rcpNo": "20261116000657"
+  },
+  {
+   "id": "g_motir_250820",
+   "kind": "gov",
+   "outlet": "산업통상자원부(현 산업통상부)",
+   "title": "(참고자료) 석유화학산업 구조개편 민관이 함께 본격 시동",
+   "date": "2025-08-20",
+   "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/170824/view"
+  },
+  {
+   "id": "g_motir_251222",
+   "kind": "gov",
+   "outlet": "산업통상부",
+   "title": "3개 산단, 16개 기업 모두 사업재편안 제출",
+   "date": "2025-12-22",
+   "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/171375/view"
+  },
+  {
+   "id": "g_motir_260225",
+   "kind": "gov",
+   "outlet": "산업통상부",
+   "title": "석유화학산업 사업재편 1호 프로젝트 승인, 금융·세제·원가 등 2.1조원 이상 지원패키지 제공",
+   "date": "2026-02-25",
+   "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/171535/view"
+  },
+  {
+   "id": "g_fsc_260225",
+   "kind": "gov",
+   "outlet": "금융위원회",
+   "title": "석유화학산업 사업재편 1호 프로젝트 승인(보도참고자료)",
+   "date": "2026-02-25",
+   "url": "https://www.fsc.go.kr/no010101/86328"
+  },
+  {
+   "id": "g_motir_260320",
+   "kind": "gov",
+   "outlet": "산업통상부",
+   "title": "(참고자료) 여수 석유화학 산업 구조개편 시동",
+   "date": "2026-03-20",
+   "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/171622/view"
+  },
+  {
+   "id": "g_motir_260722",
+   "kind": "gov",
+   "outlet": "산업통상부",
+   "title": "대산 이어 여수도 석유화학 사업재편 본격화, 2호 프로젝트도 정부 전방위 지원",
+   "date": "2026-07-22",
+   "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172042/view"
+  },
+  {
+   "id": "g_motir_260722s",
+   "kind": "gov",
+   "outlet": "산업통상부",
+   "title": "대산 이어 여수도 석화 사업재편 본격화!(요약본)",
+   "date": "2026-07-22",
+   "url": "https://www.motir.go.kr/kor/article/ATCL8764a1224/155119187/view"
+  },
+  {
+   "id": "g_fsc_260722",
+   "kind": "gov",
+   "outlet": "금융위원회",
+   "title": "대산 이어 여수도 석유화학 사업재편 본격화(동일 제목)",
+   "date": "2026-07-22",
+   "url": "https://www.fsc.go.kr/po010101/87393?curPage=2"
+  },
+  {
+   "id": "g_ftc_260715",
+   "kind": "gov",
+   "outlet": "공정거래위원회",
+   "title": "석유화학 사업재편 관련 대산 1호 기업결합 건 심의절차 개시",
+   "date": "2026-07-15",
+   "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchViolt=020&nttSn=47733&rltnNttSn=46673"
+  },
+  {
+   "id": "g_motir_261123",
+   "kind": "gov",
+   "outlet": "산업통상부",
+   "title": "구조개편 완수를 위해 사업재편 이행과 진행 중인 사업재편 논의에 박차를 가해야",
+   "date": "2026-11-23",
+   "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172439/view"
+  },
+  {
+   "id": "g_moel_260825",
+   "kind": "gov",
+   "outlet": "고용노동부 여수지청",
+   "title": "고용위기 선제대응지역 지정기간 연장 공지(고시 제2026-64호)",
+   "date": "2026-08-25",
+   "url": "https://www.moel.go.kr/local/yeosu/news/notice/noticeView.do?bbs_seq=20260800755"
+  },
+  {
+   "id": "l_petro_act",
+   "kind": "law",
+   "outlet": "법제처 국가법령정보",
+   "title": "석유화학산업의 경쟁력 강화 및 지원에 관한 특별법(공포 2025-12-30, 시행 2026-04-21)",
+   "date": "2025-12-30",
+   "url": "https://www.law.go.kr/법령/석유화학산업의경쟁력강화및지원에관한특별법"
+  },
+  {
+   "id": "l_vitality_act",
+   "kind": "law",
+   "outlet": "법제처 국가법령정보",
+   "title": "기업 활력 제고를 위한 특별법(현행 시행 2026-10-22)",
+   "date": "2026-04-21",
+   "url": "https://www.law.go.kr/법령/기업활력제고를위한특별법"
+  },
+  {
+   "id": "c_yncc_capa",
+   "kind": "company",
+   "outlet": "여천NCC",
+   "title": "제품생산능력(한국석유화학협회 2021.12 자료 표기)",
+   "date": null,
+   "url": "https://www.yncc.co.kr/ko/product/capacity1.do"
+  },
+  {
+   "id": "c_yncc_overview",
+   "kind": "company",
+   "outlet": "여천NCC",
+   "title": "회사개요",
+   "date": null,
+   "url": "https://www.yncc.co.kr/ko/company/overview.do"
+  },
+  {
+   "id": "c_yncc_history",
+   "kind": "company",
+   "outlet": "여천NCC",
+   "title": "연혁",
+   "date": null,
+   "url": "https://www.yncc.co.kr/ko/company/history.do"
+  },
+  {
+   "id": "n_seoul_250821",
+   "kind": "news",
+   "outlet": "서울신문",
+   "title": "석화 NCC 감축 협약(1470만t 중 270만~370만t)",
+   "date": "2025-08-21",
+   "url": "https://m.seoul.co.kr/news/2025/08/21/20250821001005"
+  },
+  {
+   "id": "n_herald_250819",
+   "kind": "news",
+   "outlet": "헤럴드경제",
+   "title": "석화 NCC 감축 관련",
+   "date": "2025-08-19",
+   "url": "https://www.heraldk.com/article/2025081920313502749"
+  },
+  {
+   "id": "n_kt_250820",
+   "kind": "news",
+   "outlet": "코리아타임스",
+   "title": "Petrochemical companies accept 25% NCC capacity cut amid oversupply crisis",
+   "date": "2025-08-20",
+   "url": "https://www.koreatimes.co.kr/amp/business/companies/20250820/petrochemical-companies-accept-25-ncc-capacity-cut-amid-oversupply-crisis"
+  },
+  {
+   "id": "n_heraldk_250806",
+   "kind": "news",
+   "outlet": "헤럴드경제",
+   "title": "공장 돌릴수록 손해만...여천NCC 3공장 가동 중단",
+   "date": "2025-08-06",
+   "url": "https://www.heraldk.com/article/2025080601174596832"
+  },
+  {
+   "id": "n_hankook_250809",
+   "kind": "news",
+   "outlet": "한국일보",
+   "title": "여천NCC 자금난",
+   "date": "2025-08-09",
+   "url": "https://www.hankookilbo.com/news/article/A2025080818000003490"
+  },
+  {
+   "id": "n_dhk_250818",
+   "kind": "news",
+   "outlet": "데일리한국",
+   "title": "여천NCC 긴급 자금 지원",
+   "date": "2025-08-18",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1258786"
+  },
+  {
+   "id": "n_bloter_250819",
+   "kind": "news",
+   "outlet": "블로터",
+   "title": "여천NCC 3000억 대여",
+   "date": "2025-08-19",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=642254"
+  },
+  {
+   "id": "n_tf_2508",
+   "kind": "news",
+   "outlet": "더팩트",
+   "title": "호황때 배당금 챙겨놓고…한화·DL, 여천NCC 자금지원 갈등",
+   "date": "2025-08",
+   "url": "https://news.tf.co.kr/read/economy/2234906.htm"
+  },
+  {
+   "id": "n_dt_250810",
+   "kind": "news",
+   "outlet": "디지털타임스",
+   "title": "여천NCC 배당",
+   "date": "2025-08-10",
+   "url": "https://www.dt.co.kr/article/12010115"
+  },
+  {
+   "id": "n_greened_250812",
+   "kind": "news",
+   "outlet": "녹색경제",
+   "title": "한화·DL 공방(국세청 추징 등)",
+   "date": "2025-08-12",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=329831"
+  },
+  {
+   "id": "n_hk_251214",
+   "kind": "news",
+   "outlet": "한국경제",
+   "title": "[단독] 여천NCC 3공장 폐쇄…에틸렌 47만t 줄 듯",
+   "date": "2025-12-14",
+   "url": "https://www.hankyung.com/article/2025121426731"
+  },
+  {
+   "id": "n_hk_251218",
+   "kind": "news",
+   "outlet": "한국경제",
+   "title": "롯데케미칼-여천NCC 통합 방안",
+   "date": "2025-12-18",
+   "url": "https://www.hankyung.com/article/2025121828081"
+  },
+  {
+   "id": "n_fn_251228",
+   "kind": "news",
+   "outlet": "파이낸셜뉴스",
+   "title": "롯데케미칼 여수 사업재편안 추가 제출",
+   "date": "2025-12-28",
+   "url": "https://www.fnnews.com/news/202512281813598567"
+  },
+  {
+   "id": "n_daum_251201",
+   "kind": "news",
+   "outlet": "(다음뉴스 경유 기사)",
+   "title": "여천NCC 3공장 일근제 전환",
+   "date": "2025-12-01",
+   "url": "https://v.daum.net/v/20251201114712880"
+  },
+  {
+   "id": "n_union_251224",
+   "kind": "news",
+   "outlet": "노컷뉴스(네이트 전재)",
+   "title": "여수산단 사업재편 윤곽…노동계 \"고용 보호 방안 없어\"",
+   "date": "2025-12-24",
+   "url": "https://news.nate.com/view/20251224n25728"
+  },
+  {
+   "id": "n_tf_251223",
+   "kind": "news",
+   "outlet": "더팩트",
+   "title": "여수산단, 연 257만 톤 에틸렌 감산 가닥",
+   "date": "2025-12-23",
+   "url": "https://news.tf.co.kr/read/ogmeta/2275291.htm"
+  },
+  {
+   "id": "n_dealsite_260115",
+   "kind": "news",
+   "outlet": "딜사이트",
+   "title": "석유화학 구조조정 '발목 잡나'…산업부, 노란봉투법 논의 '촉각'",
+   "date": "2026-01-15",
+   "url": "https://dealsite.co.kr/articles/155034"
+  },
+  {
+   "id": "n_hk_260309",
+   "kind": "news",
+   "outlet": "한국경제",
+   "title": "[단독] '몸집' 60% 줄이는 여천NCC, 롯데와 합작사 세운다",
+   "date": "2026-03-09",
+   "url": "https://www.hankyung.com/article/2026030992021"
+  },
+  {
+   "id": "n_etoday_260318",
+   "kind": "news",
+   "outlet": "이투데이",
+   "title": "\"NCC 추가 감산 중단해야\"…여수 산단 노동자들 반발",
+   "date": "2026-03-18",
+   "url": "https://www.etoday.co.kr/news/view/2566826"
+  },
+  {
+   "id": "n_seoul_260320",
+   "kind": "news",
+   "outlet": "서울신문",
+   "title": "中 맞설 '여수 석유화학 구조개편' 나왔다",
+   "date": "2026-03-20",
+   "url": "https://m.seoul.co.kr/news/2026/03/20/20260320500255"
+  },
+  {
+   "id": "n_etoday_260320",
+   "kind": "news",
+   "outlet": "이투데이",
+   "title": "여수 1호 신청·공정위 사전심사(가칭 DHL 언급)",
+   "date": "2026-03-20",
+   "url": "https://www.etoday.co.kr/news/view/2567498"
+  },
+  {
+   "id": "n_dt_260406",
+   "kind": "news",
+   "outlet": "디지털타임스",
+   "title": "채권단, 4사 대상기업 선정",
+   "date": "2026-04-06",
+   "url": "https://www.dt.co.kr/article/12053963"
+  },
+  {
+   "id": "n_dt_260407",
+   "kind": "news",
+   "outlet": "디지털타임스",
+   "title": "\"수천명 일자리 무너진다\"…민노총·한국노총, 여수산단 석화 구조조정 총력 저지키로",
+   "date": "2026-04-07",
+   "url": "https://www.dt.co.kr/article/12056149"
+  },
+  {
+   "id": "n_dailian_260427",
+   "kind": "news",
+   "outlet": "데일리안",
+   "title": "여천NCC, 정부 지원에 공장 가동률 65%로 상향",
+   "date": "2026-04-27",
+   "url": "https://www.dailian.co.kr/news/view/1638388/"
+  },
+  {
+   "id": "n_dealsite_260427",
+   "kind": "news",
+   "outlet": "딜사이트",
+   "title": "여천NCC 재무·차입 구조",
+   "date": "2026-04-27",
+   "url": "https://dealsite.co.kr/articles/160746"
+  },
+  {
+   "id": "n_ws_260519",
+   "kind": "news",
+   "outlet": "노동자연대",
+   "title": "석유화학 노동자들이 구조조정에 맞서 고용 보장 요구하다",
+   "date": "2026-05-19",
+   "url": "https://ws.or.kr/article/39164"
+  },
+  {
+   "id": "n_invest_260526",
+   "kind": "news",
+   "outlet": "인베스트조선",
+   "title": "여수 1호 현물출자 가치 균형 쟁점",
+   "date": "2026-05-26",
+   "url": "https://www.investchosun.com/site/data/html_dir/2026/05/26/2026052680144.html"
+  },
+  {
+   "id": "n_dealsite_260625",
+   "kind": "news",
+   "outlet": "딜사이트",
+   "title": "여천NCC 등급 하향",
+   "date": "2026-06-26",
+   "url": "https://dealsite.co.kr/articles/164262"
+  },
+  {
+   "id": "n_bull_2606",
+   "kind": "news",
+   "outlet": "불스토리(연합인포맥스 경유)",
+   "title": "한기평, 여천NCC BBB+ 하향",
+   "date": "2026-06",
+   "url": "https://bullstory.io/blog/news-6f2b07a3a597370e-mqs6sg4v-1"
+  },
+  {
+   "id": "n_dealsite_260702",
+   "kind": "news",
+   "outlet": "딜사이트",
+   "title": "한화·DL, 여수 1호 프로젝트 '패 맞추기'",
+   "date": "2026-07-02",
+   "url": "https://dealsite.co.kr/articles/164586"
+  },
+  {
+   "id": "n_heraldk_260702",
+   "kind": "news",
+   "outlet": "헤럴드경제 미주판",
+   "title": "1년새 4000명 떠난 여수산단…더 깊어지는 석화 위기",
+   "date": "2026-07-02",
+   "url": "https://www.heraldk.com/article/2026070519421745563"
+  },
+  {
+   "id": "n_hk_260722",
+   "kind": "news",
+   "outlet": "한국경제",
+   "title": "여수, 롯데·한화·DL 석화 합작사 출범",
+   "date": "2026-07-22",
+   "url": "https://www.hankyung.com/article/2026072201401"
+  },
+  {
+   "id": "n_mt_260722",
+   "kind": "news",
+   "outlet": "머니투데이",
+   "title": "'나프타 40% 감축' 여수 산단 사업재편 본격화…정부 \"7000억 이상 패키지 지원\"",
+   "date": "2026-07-22",
+   "url": "https://www.mt.co.kr/article/2026072213495615360"
+  },
+  {
+   "id": "n_fn_260722",
+   "kind": "news",
+   "outlet": "파이낸셜뉴스",
+   "title": "산은, 여수 석화 사업구조 전환자금 4500억",
+   "date": "2026-07-22",
+   "url": "https://www.fnnews.com/news/202607221542286975"
+  },
+  {
+   "id": "n_fn_260722b",
+   "kind": "news",
+   "outlet": "파이낸셜뉴스",
+   "title": "한국신용평가 여천NCC·롯데케미칼 코멘트",
+   "date": "2026-07-22",
+   "url": "https://www.fnnews.com/news/202607221326500999"
+  },
+  {
+   "id": "n_nocut_260722",
+   "kind": "news",
+   "outlet": "노컷뉴스",
+   "title": "여수 1호 승인(투자 내역)",
+   "date": "2026-07-22",
+   "url": "https://nocutnews.co.kr/news/6551389"
+  },
+  {
+   "id": "n_dailian_260722",
+   "kind": "news",
+   "outlet": "데일리안",
+   "title": "[일지] 대산·여수 NCC 249만t 감축 승인",
+   "date": "2026-07-22",
+   "url": "https://www.dailian.co.kr/news/view/1669767"
+  },
+  {
+   "id": "n_newsis_260722",
+   "kind": "news",
+   "outlet": "뉴시스",
+   "title": "산업부, 여수 석화 사업재편 승인…금융 등 7000억 투입",
+   "date": "2026-07-22",
+   "url": "https://www.newsis.com/view/NISX20260722_0003717844"
+  },
+  {
+   "id": "n_newsis_260723",
+   "kind": "news",
+   "outlet": "뉴시스",
+   "title": "의료용 LDPE·POE 1500억 투자",
+   "date": "2026-07-23",
+   "url": "https://www.newsis.com/view/NISX20260722_0003718938"
+  },
+  {
+   "id": "n_sat_260723",
+   "kind": "news",
+   "outlet": "토요경제",
+   "title": "산업은행, 여수 석화사업 재편에 4500억원 신규 지원",
+   "date": "2026-07-23",
+   "url": "https://sateconomy.co.kr/news/view/1065572157221967"
+  },
+  {
+   "id": "n_newsis_260726",
+   "kind": "news",
+   "outlet": "뉴시스",
+   "title": "여수 석화 '1호 프로젝트' 정부 승인…\"후속·대규모 지원 절실\"",
+   "date": "2026-07-26",
+   "url": "https://mobile.newsis.com/view/NISX20260726_0003723362"
+  },
+  {
+   "id": "n_bloter_260813",
+   "kind": "news",
+   "outlet": "블로터",
+   "title": "여천NCC 지배구조·공급계약 분석",
+   "date": "2026-08-13",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=670845"
+  },
+  {
+   "id": "n_herald_260820",
+   "kind": "news",
+   "outlet": "헤럴드경제",
+   "title": "공정위 대산 1호 조건부 승인",
+   "date": "2026-08-20",
+   "url": "https://biz.heraldcorp.com/article/10846297"
+  },
+  {
+   "id": "n_ind_260820",
+   "kind": "news",
+   "outlet": "산업종합저널",
+   "title": "공정위 대산 1호 시정조치",
+   "date": "2026-08-20",
+   "url": "https://industryjournal.co.kr/news/247085"
+  },
+  {
+   "id": "n_inews_260820",
+   "kind": "news",
+   "outlet": "아이뉴스24",
+   "title": "'대산1호' 기업결합 조건부 승인…공정위 \"5년간 가격상한·정보차단\"",
+   "date": "2026-08-20",
+   "url": "https://www.inews24.com/view/1996648"
+  },
+  {
+   "id": "n_newstomato_260820",
+   "kind": "news",
+   "outlet": "뉴스토마토",
+   "title": "공정위 대산 1호 조건부 승인(전성복 국장 브리핑)",
+   "date": "2026-08-20",
+   "url": "https://newstomato.com/ReadNews.aspx?no=1310829"
+  },
+  {
+   "id": "n_mtn_260821",
+   "kind": "news",
+   "outlet": "MTN",
+   "title": "공정위 \"여수 1호에도 같은 기준\"",
+   "date": "2026-08-21",
+   "url": "https://news.mtn.co.kr/news-detail/2026082113375922082"
+  },
+  {
+   "id": "n_dailian_260821",
+   "kind": "news",
+   "outlet": "데일리안",
+   "title": "대산 1호 승인됐지만…공급 제한에 석화 재편 효과 희석되나",
+   "date": "2026-08-21",
+   "url": "https://www.dailian.co.kr/news/view/1680781/"
+  },
+  {
+   "id": "n_mt_260901",
+   "kind": "news",
+   "outlet": "머니투데이",
+   "title": "여천NCC 2공장 중단 예정·다운스트림 우려",
+   "date": "2026-09-01",
+   "url": "https://www.mt.co.kr/industry/2026/09/01/2026090114034772722"
+  },
+  {
+   "id": "n_nocut_261030",
+   "kind": "news",
+   "outlet": "노컷뉴스",
+   "title": "DL케미칼, 2공장 통합법인과 동시 중단 희망",
+   "date": "2026-10-30",
+   "url": "https://www.nocutnews.co.kr/news/6599413"
+  },
+  {
+   "id": "n_mt_261106",
+   "kind": "news",
+   "outlet": "머니투데이",
+   "title": "롯데케미칼 3분기 실적·여수 상반기 출범 목표",
+   "date": "2026-11-06",
+   "url": "https://www.mt.co.kr/article/2026110617041519405"
+  },
+  {
+   "id": "n_newsis_261127",
+   "kind": "news",
+   "outlet": "뉴시스(네이트 전재)",
+   "title": "'여수산단 사업재편 지연'에 협력업체·노동자 고용 위기 심화",
+   "date": "2026-11-27",
+   "url": "https://news.nate.com/view/20261127n23823"
+  },
+  {
+   "id": "n_kuki_261128",
+   "kind": "news",
+   "outlet": "쿠키뉴스",
+   "title": "롯데 \"내년 상반기 출범\" 목표",
+   "date": "2026-11-27",
+   "url": "https://www.kukinews.com/article/view/kuk202611270138"
+  },
+  {
+   "id": "n_segye_261128",
+   "kind": "news",
+   "outlet": "세계일보",
+   "title": "NICE신용평가, 롯데케미칼 A+로 하향",
+   "date": "2026-11-28",
+   "url": "https://www.segye.com/newsView/20261127512827"
+  },
+  {
+   "id": "n_invest_261202",
+   "kind": "news",
+   "outlet": "인베스트조선",
+   "title": "산업부, 내년 4월 1일 출범 목표로 연내 이사회 주문",
+   "date": "2026-12-02",
+   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/02/2026120280155.html"
+  },
+  {
+   "id": "n_imaeil_261203",
+   "kind": "news",
+   "outlet": "매일신문",
+   "title": "롯데케미칼 신용등급 하향·기한이익상실 조건",
+   "date": "2026-12-03",
+   "url": "https://imaeil.com/page/view/2026120309165748272"
+  },
+  {
+   "id": "n_hk_261206",
+   "kind": "news",
+   "outlet": "한국경제",
+   "title": "[단독] '여수 1호' 석화재편 타결…차등배당·독립이사가 묘수",
+   "date": "2026-12-06",
+   "url": "https://www.hankyung.com/article/2026120623651"
+  },
+  {
+   "id": "n_ebn_261206",
+   "kind": "news",
+   "outlet": "EBN",
+   "title": "여수 1호 이사회·배당 구조",
+   "date": "2026-12-06",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734054"
+  },
+  {
+   "id": "n_fn_261206",
+   "kind": "news",
+   "outlet": "파이낸셜뉴스",
+   "title": "여수 1호 출범 목표 내년 4월",
+   "date": "2026-12-06",
+   "url": "https://www.fnnews.com/news/202612061304220721"
+  },
+  {
+   "id": "n_mtn_261207",
+   "kind": "news",
+   "outlet": "MTN",
+   "title": "여수 1호 10일 이사회, 18일께 MOU",
+   "date": "2026-12-07",
+   "url": "https://news.mtn.co.kr/article/2026120715371011159"
+  },
+  {
+   "id": "n_dbltv_261207",
+   "kind": "news",
+   "outlet": "뉴스탑전남",
+   "title": "여수산단 석유화학 구조조정 첫발…롯데·한화·DL 통합법인 출범 '속도'",
+   "date": "2026-12-07",
+   "url": "https://www.dbltv.com/news/articleView.html?idxno=45238"
+  },
+  {
+   "id": "n_dailian_261209",
+   "kind": "news",
+   "outlet": "데일리안",
+   "title": "여천NCC 가동률·투자 내역",
+   "date": "2026-12-09",
+   "url": "https://www.dailian.co.kr/news/view/1725164/"
+  },
+  {
+   "id": "n_aju_261210",
+   "kind": "news",
+   "outlet": "아주경제",
+   "title": "통합 여천NCC 설립 본궤도…한화·DL·롯데 이사회 문턱 넘었다",
+   "date": "2026-12-10",
+   "url": "https://www.ajunews.com/view/20261210163656915"
+  },
+  {
+   "id": "n_inews_261210",
+   "kind": "news",
+   "outlet": "아이뉴스24",
+   "title": "여수 석화 1호 재편(종합)",
+   "date": "2026-12-10",
+   "url": "https://m.inews24.com/v/2036249"
+  },
+  {
+   "id": "n_inews_261210b",
+   "kind": "news",
+   "outlet": "아이뉴스24",
+   "title": "여수 석화 1호 재편 첫발",
+   "date": "2026-12-10",
+   "url": "https://m.inews24.com/v/2036257"
+  },
+  {
+   "id": "n_investing_261210",
+   "kind": "news",
+   "outlet": "FinancialPost(investing.com)",
+   "title": "여천NCC 가동률",
+   "date": "2026-12-10",
+   "url": "https://kr.investing.com/news/stock-market-news/article-2205716"
+  },
+  {
+   "id": "n_invest_261210",
+   "kind": "news",
+   "outlet": "인베스트조선",
+   "title": "여수 1호 이사회 결의",
+   "date": "2026-12-10",
+   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080201.html"
+  },
+  {
+   "id": "n_etoday_261210",
+   "kind": "news",
+   "outlet": "이투데이",
+   "title": "여수 1호 석화 사업재편 본격화…롯데·한화·DL 통합법인 설립",
+   "date": "2026-12-10",
+   "url": "https://www.etoday.co.kr/news/view/2659579"
+  },
+  {
+   "id": "n_youth_261210",
+   "kind": "news",
+   "outlet": "청년일보",
+   "title": "롯데·한화·DL케미칼 3사, 오늘 이사회 개최…여수 NCC 통합작업 '본격시동'",
+   "date": "2026-12-10",
+   "url": "https://www.youthdaily.co.kr/news/article.html?no=230993"
+  },
+  {
+   "id": "n_seoul_261211",
+   "kind": "news",
+   "outlet": "서울신문(영문)",
+   "title": "Yeosu integration, April 2027",
+   "date": "2026-12-11",
+   "url": "https://seoul.co.kr/news/economy/industry/2026/12/11/20261211032005"
+  },
+  {
+   "id": "n_pwc_2505",
+   "kind": "news",
+   "outlet": "삼일PwC경영연구원",
+   "title": "K-석유화학, 생존과 성장 전략(보고서)",
+   "date": "2025-05",
+   "url": "https://www.pwc.com/kr/ko/insights/industry-focus/samilpwc_k-petrochemistry.pdf"
+  },
+  {
+   "id": "n_heraldbiz_261127",
+   "kind": "news",
+   "outlet": "헤럴드경제",
+   "title": "중국산 에틸렌 수입 급증",
+   "date": "2026-11-27",
+   "url": "https://biz.heraldcorp.com/article/10951438"
+  },
+  {
+   "id": "n_ibt_19029",
+   "kind": "news",
+   "outlet": "IB토마토",
+   "title": "여천NCC 손상차손·한화솔루션 차입",
+   "date": "2026-07",
+   "url": "https://www.ibtomato.com/mobile/mExternalView.aspx?no=19029&type=1"
+  },
+  {
+   "id": "n_sbs_260415",
+   "kind": "news",
+   "outlet": "SBS Biz",
+   "title": "감산의 대가…국내 최대 여수산단 4천명 사라졌다",
+   "date": "2026-04-15",
+   "url": "https://biz.sbs.co.kr/amp/article/20000304507"
+  },
+  {
+   "id": "n_sbs_260901",
+   "kind": "news",
+   "outlet": "SBS Biz",
+   "title": "롯데케미칼 2심도 불법파견 인정",
+   "date": "2026-09-01",
+   "url": "https://biz.sbs.co.kr/amp/article/20000332090"
+  },
+  {
+   "id": "n_mtn_260601",
+   "kind": "news",
+   "outlet": "MTN",
+   "title": "롯데케미칼 '롯데대산석화' 출범…석화 구조조정 1호 본격화",
+   "date": "2026-06-01",
+   "url": "https://news.mtn.co.kr/news-detail/2026060116453557136"
+  },
+  {
+   "id": "n_mt_260412",
+   "kind": "news",
+   "outlet": "머니투데이",
+   "title": "[단독]석화 재편 1호 롯데케미칼, 임직원에 '기본급 5배' 위로금",
+   "date": "2026-04-12",
+   "url": "https://www.mt.co.kr/industry/2026/04/12/2026041015401139285"
+  },
+  {
+   "id": "n_asiae_260413",
+   "kind": "news",
+   "outlet": "아시아경제",
+   "title": "롯데케미칼 대산 임직원 처우",
+   "date": "2026-04-13",
+   "url": "https://view.asiae.co.kr/article/2026041307535912683"
+  },
+  {
+   "id": "n_newsway_260402",
+   "kind": "news",
+   "outlet": "뉴스웨이",
+   "title": "[단독]롯데·HD현대 '대산 1호', 5년 뒤 완전 홀로서기 설계",
+   "date": "2026-04-02",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026040210345443146"
+  },
+  {
+   "id": "n_inews_260524",
+   "kind": "news",
+   "outlet": "아이뉴스24",
+   "title": "롯데·HD현대 대산 석화 통합 막바지…인력 융합은 숙제",
+   "date": "2026-05-24",
+   "url": "https://inews24.com/view/1970940"
+  },
+  {
+   "id": "n_dailian_260901",
+   "kind": "news",
+   "outlet": "데일리안",
+   "title": "H&L 출범에도 감산 일정 '미정'",
+   "date": "2026-09-01",
+   "url": "https://www.dailian.co.kr/news/view/1685024"
+  },
+  {
+   "id": "n_ftoday_260909",
+   "kind": "news",
+   "outlet": "파이낸셜투데이",
+   "title": "대산 1호 출범…'성과 검증' 단계로",
+   "date": "2026-09-09",
+   "url": "https://www.ftoday.co.kr/news/articleView.html?idxno=365080"
+  },
+  {
+   "id": "n_etoday_260904",
+   "kind": "news",
+   "outlet": "이투데이",
+   "title": "H&L 어드밴스드 공식 출범",
+   "date": "2026-09-04",
+   "url": "https://www.etoday.co.kr/news/view/2621935"
+  },
+  {
+   "id": "n_kuki_261110",
+   "kind": "news",
+   "outlet": "쿠키뉴스",
+   "title": "110만톤 감산 실행한 대산…석화 재편 1호의 다음 과제는",
+   "date": "2026-11-10",
+   "url": "https://www.kukinews.com/article/view/kuk202611100180"
+  },
+  {
+   "id": "n_etoday_261021",
+   "kind": "news",
+   "outlet": "이투데이",
+   "title": "H&L어드밴스드 첫 신입 공채",
+   "date": "2026-10-21",
+   "url": "https://www.etoday.co.kr/news/view/2638157"
+  },
+  {
+   "id": "d_yncc_acq_hanwha_1211",
+   "kind": "dart",
+   "outlet": "여천NCC",
+   "title": "주요사항보고서(영업양수 결정) 한화솔루션 여수 PE·석유수지 사업",
+   "date": "2026-12-11",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000418",
+   "rcpNo": "20261211000418"
+  },
+  {
+   "id": "d_yncc_acq_dl_1211",
+   "kind": "dart",
+   "outlet": "여천NCC",
+   "title": "주요사항보고서(영업양수 결정) DL케미칼 PE 사업부",
+   "date": "2026-12-11",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000375",
+   "rcpNo": "20261211000375"
+  },
+  {
+   "id": "n_yna_261217",
+   "kind": "news",
+   "outlet": "연합뉴스",
+   "title": "석유화학 고용안정에 노사정 합의…협력사·화물기사까지 지원(종합)",
+   "date": "2026-12-17",
+   "url": "https://www.yna.co.kr/view/AKR20261217092451530"
+  },
+  {
+   "id": "n_fn_261217",
+   "kind": "news",
+   "outlet": "파이낸셜뉴스",
+   "title": "\"석유화학 화물차주 폐업 땐 전직장려수당\"…첫 업종별 합의",
+   "date": "2026-12-17",
+   "url": "https://www.fnnews.com/news/202612171030359203"
+  },
+  {
+   "id": "n_etoday_261214",
+   "kind": "news",
+   "outlet": "이투데이",
+   "title": "여수 석화 사업재편 업무협약 예정 보도",
+   "date": "2026-12-14",
+   "url": "https://www.etoday.co.kr/news/view/2659795"
+  },
+  {
+   "id": "n_asiaa_261217",
+   "kind": "news",
+   "outlet": "아시아에이",
+   "title": "여수 석화 사업재편 업무협약 예정 보도",
+   "date": "2026-12-17",
+   "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=276567"
+  },
+  {
+   "id": "n_kuki_261216",
+   "kind": "news",
+   "outlet": "쿠키뉴스",
+   "title": "여천NCC 2공장 가동 중단·통합법인 출범 목표 보도",
+   "date": "2026-12-16",
+   "url": "https://www.kukinews.com/article/view/kuk202612160196"
+  },
+  {
+   "id": "n_srtimes_261211",
+   "kind": "news",
+   "outlet": "SR타임스",
+   "title": "롯데케미칼 여수 통합법인 출범 목표 보도",
+   "date": "2026-12-11",
+   "url": "https://www.srtimes.kr/news/articleView.html?idxno=220107"
+  },
+  {
+   "id": "n_dailian_250821",
+   "kind": "news",
+   "outlet": "데일리안",
+   "title": "피 안 묻힌 정부, 칼자루는 석화 업계에…'폭탄돌리기' 시작",
+   "date": "2025-08-21",
+   "url": "https://www.dailian.co.kr/news/view/1538226"
+  },
+  {
+   "id": "n_viva_250820",
+   "kind": "news",
+   "outlet": "브릿지경제",
+   "title": "석화 공장 가동률 60%→80% 목표...업계, 실효성엔 '물음표'",
+   "date": "2025-08-20",
+   "url": "https://viva100.com/article/20250820501127"
+  },
+  {
+   "id": "n_newstomato_251126",
+   "kind": "news",
+   "outlet": "뉴스토마토",
+   "title": "석화 구조조정 1호 대산서…여수·울산도 속도",
+   "date": "2025-11-26",
+   "url": "https://newstomato.com/ReadNews.aspx?no=1282956"
+  },
+  {
+   "id": "n_mtn_250618",
+   "kind": "news",
+   "outlet": "머니투데이방송",
+   "title": "NCC 통합하는 석화업계, 더 큰 빅딜 이어질까",
+   "date": "2025-06-18",
+   "url": "https://news.mtn.co.kr/news-detail/2025061813244999870"
+  },
+  {
+   "id": "n_newsis_251231",
+   "kind": "news",
+   "outlet": "뉴시스",
+   "title": "롯데, 사업 구조 재편으로 중장기 경쟁력 강화",
+   "date": "2025-12-31",
+   "url": "https://www.newsis.com/view/NISX20251231_0003460560"
+  },
+  {
+   "id": "n_dealsite_261123",
+   "kind": "news",
+   "outlet": "딜사이트",
+   "title": "롯데월드타워 담보 해지…롯데케미칼 EOD 상실 이후 2년만",
+   "date": "2026-11-23",
+   "url": "https://dealsite.co.kr/articles/173344"
+  },
+  {
+   "id": "n_asiae_261222",
+   "kind": "news",
+   "outlet": "아시아경제",
+   "title": "원·달러 환율, 6.9원 오른 1339.3원 (오후 3시30분)",
+   "date": "2026-12-22",
+   "url": "https://view.asiae.co.kr/article/2026122215364503609"
+  }
+ ],
+ "facts": [
+  {
+   "id": "stage_now",
+   "chapter": 0,
+   "label": "지금 단계",
+   "value": "4사 이사회 결의·공시 완료, MOU 대기",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_lotte_1210",
+    "d_hws_inv_1210",
+    "d_dl_inv_1210",
+    "d_yncc_bond_1210"
+   ]
+  },
+  {
+   "id": "launch_date",
+   "chapter": 0,
+   "label": "통합법인 출범일",
+   "value": null,
+   "status": "미정",
+   "sources": [
+    "d_lotte_1210",
+    "d_dl_acq_1210",
+    "d_hws_acq_1210",
+    "n_fn_261206",
+    "n_aju_261210",
+    "n_invest_261202",
+    "n_mt_261106",
+    "n_kuki_261128",
+    "n_invest_261210",
+    "n_seoul_261211"
+   ],
+   "display": "미정",
+   "noteUser": "공시에 출범 날짜는 없다. 보도마다 목표 시점이 다르다.",
+   "short": "출범"
+  },
+  {
+   "id": "next_event",
+   "chapter": 0,
+   "label": "다음 일정",
+   "value": "업무협약(MOU) 체결 2026-12-18",
+   "date": "2026-12-18",
+   "status": "보도",
+   "sources": [
+    "n_hk_261206",
+    "n_mtn_261207",
+    "n_etoday_261210"
+   ]
+  },
+  {
+   "id": "final_structure_1line",
+   "chapter": 0,
+   "label": "한 줄 구조",
+   "value": "여천NCC가 롯데케미칼 여수사업 분할신설회사를 흡수합병, 롯데·한화·DL이 각 3분의 1 보유·공동 운영",
+   "status": "확정",
+   "sources": [
+    "d_lotte_1210",
+    "d_hws_acq_1210",
+    "d_dl_acq_1210"
+   ]
+  },
+  {
+   "id": "china_ethylene_capa_2024",
+   "chapter": 1,
+   "label": "중국 에틸렌 생산능력",
+   "value": 51746,
+   "unit": "천톤",
+   "date": "2024",
+   "status": "확정",
+   "sources": [
+    "d_lotte_ar2025"
+   ],
+   "display": "5,175만 톤",
+   "noteUser": "공시 값 5,174.6만 톤을 반올림했다."
+  },
+  {
+   "id": "korea_ethylene_capa_2024",
+   "chapter": 1,
+   "label": "한국 에틸렌 생산능력",
+   "value": 12950,
+   "unit": "천톤",
+   "date": "2024",
+   "status": "확정",
+   "sources": [
+    "d_lotte_ar2025"
+   ],
+   "display": "1,295만 톤"
+  },
+  {
+   "id": "china_ethylene_imports_2026",
+   "chapter": 1,
+   "label": "중국산 에틸렌 수입(1~10월)",
+   "value": 2277,
+   "unit": "억원",
+   "date": "2026-10",
+   "status": "보도",
+   "sources": [
+    "n_heraldbiz_261127",
+    "n_asiae_261222"
+   ],
+   "display": "약 2,300억원",
+   "noteUser": "기사에 나온 1.7억 달러에 2026년 12월 22일 서울 외환시장 마감 환율 1달러 1,339.3원을 곱한 값이다(2,277억원). 달러 값이 1.7억으로 어림돼 있어 약 2,300억원으로 적었다. 기사 제목에는 2억 달러로 나온다."
+  },
+  {
+   "id": "selfreg_date",
+   "chapter": 1,
+   "label": "민관 자율협약(구조개편 시동)",
+   "value": "2025-08-20",
+   "date": "2025-08-20",
+   "status": "확정",
+   "sources": [
+    "g_motir_250820"
+   ],
+   "display": "2025년 8월 20일"
+  },
+  {
+   "id": "selfreg_cut_target",
+   "chapter": 1,
+   "label": "NCC 감축 목표",
+   "value": "270~370만",
+   "unit": "톤",
+   "date": "2025-08-20",
+   "status": "확정",
+   "sources": [
+    "g_motir_250820"
+   ],
+   "display": "270~370만 톤"
+  },
+  {
+   "id": "selfreg_firms",
+   "chapter": 1,
+   "label": "협약 참여 기업 수",
+   "value": 10,
+   "unit": "개사",
+   "date": "2025-08-20",
+   "status": "보도",
+   "sources": [
+    "n_seoul_250821",
+    "n_kt_250820"
+   ],
+   "display": "10개사",
+   "noteUser": "정부 보도자료에는 기업 수가 없고 부총리 발언에서 나온 숫자다."
+  },
+  {
+   "id": "national_ncc_1470",
+   "chapter": 1,
+   "label": "국내 NCC 규모(기사 표기)",
+   "value": 1470,
+   "unit": "만 톤",
+   "date": "2025-08-21",
+   "status": "보도",
+   "sources": [
+    "n_seoul_250821",
+    "n_herald_250819"
+   ],
+   "display": "1,470만 톤",
+   "noteUser": "정부 원문에 없는 숫자다. 협회 자료와 기준이 다르다."
+  },
+  {
+   "id": "national_cut_share",
+   "chapter": 1,
+   "label": "감축 비율(기사 표기)",
+   "value": "18~25",
+   "unit": "%",
+   "date": "2025-08-21",
+   "status": "보도",
+   "sources": [
+    "n_seoul_250821"
+   ],
+   "display": "18~25%",
+   "noteUser": "정부 원문에 없는 참고 계산이다."
+  },
+  {
+   "id": "gov_3principles",
+   "chapter": 1,
+   "label": "정부 지원 3원칙",
+   "value": "3개 산단 동시 추진 / 충분한 자구노력과 타당한 계획 / 종합지원 패키지",
+   "date": "2025-08-20",
+   "status": "확정",
+   "sources": [
+    "g_motir_250820"
+   ]
+  },
+  {
+   "id": "plan_deadline_2025",
+   "chapter": 1,
+   "label": "사업재편계획 마련 시한",
+   "value": "2025년 연말",
+   "date": "2025-08-20",
+   "status": "확정",
+   "sources": [
+    "g_motir_250820"
+   ]
+  },
+  {
+   "id": "plans_submitted_16",
+   "chapter": 1,
+   "label": "사업재편안 제출 기업",
+   "value": 16,
+   "unit": "개 기업",
+   "date": "2025-12-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_251222"
+   ],
+   "display": "16개 기업"
+  },
+  {
+   "id": "yeosu_crisis_zone",
+   "chapter": 1,
+   "label": "여수 산업위기선제대응지역 지정",
+   "value": "2025-05-01",
+   "date": "2025-05-01",
+   "status": "확정",
+   "sources": [
+    "g_motir_250820"
+   ],
+   "display": "2025년 5월 1일"
+  },
+  {
+   "id": "yncc_ni_2022",
+   "chapter": 1,
+   "label": "여천NCC 당기순이익 2022",
+   "value": -347723965309,
+   "unit": "원",
+   "date": "FY2022",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2024"
+   ],
+   "display": "-3,477억원"
+  },
+  {
+   "id": "yncc_ni_2023",
+   "chapter": 1,
+   "label": "여천NCC 당기순이익 2023",
+   "value": -240231,
+   "unit": "백만원",
+   "date": "FY2023",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ],
+   "display": "-2,402억원"
+  },
+  {
+   "id": "yncc_ni_2024",
+   "chapter": 1,
+   "label": "여천NCC 당기순이익 2024",
+   "value": -236036,
+   "unit": "백만원",
+   "date": "FY2024",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ],
+   "display": "-2,360억원"
+  },
+  {
+   "id": "yncc_ni_2025",
+   "chapter": 1,
+   "label": "여천NCC 당기순이익 2025",
+   "value": -358683,
+   "unit": "백만원",
+   "date": "FY2025",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025",
+    "d_hws_acq_1210"
+   ],
+   "display": "-3,587억원"
+  },
+  {
+   "id": "yncc_loss_streak",
+   "chapter": 1,
+   "label": "연속 순손실 연수",
+   "value": 4,
+   "unit": "년",
+   "date": "2022~2025",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2024",
+    "d_yncc_ar2025"
+   ],
+   "display": "4년",
+   "noteUser": "일부 브리핑의 '3년 연속'은 2023~2025년만 센 것이다."
+  },
+  {
+   "id": "yncc_op_2025",
+   "chapter": 1,
+   "label": "여천NCC 영업손실 2025",
+   "value": -251426,
+   "unit": "백만원",
+   "date": "FY2025",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ],
+   "display": "-2,514억원"
+  },
+  {
+   "id": "yncc_rev_2025",
+   "chapter": 1,
+   "label": "여천NCC 매출 2025",
+   "value": 5576618,
+   "unit": "백만원",
+   "date": "FY2025",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ],
+   "display": "5조 5,766억원"
+  },
+  {
+   "id": "yncc_ni_9m2026",
+   "chapter": 1,
+   "label": "여천NCC 순손실 2026년 1~9월",
+   "value": -157826,
+   "unit": "백만원",
+   "date": "2026-09-30",
+   "status": "확정",
+   "sources": [
+    "d_yncc_q3"
+   ],
+   "display": "-1,578억원(2026년 1~9월)",
+   "noteUser": "올해 1~9월 누적이다."
+  },
+  {
+   "id": "yncc_rights_2503",
+   "chapter": 1,
+   "label": "2025년 3월 주주배정 유상증자",
+   "value": 199999939160,
+   "unit": "원",
+   "date": "2025-03-28",
+   "status": "확정",
+   "sources": [
+    "d_yncc_rights_2503"
+   ],
+   "display": "약 2,000억원"
+  },
+  {
+   "id": "yncc_cash_need_aug2025",
+   "chapter": 1,
+   "label": "2025-08-21 무렵 필요 자금",
+   "value": 3100,
+   "unit": "억원",
+   "date": "2025-08",
+   "status": "보도",
+   "sources": [
+    "n_hankook_250809"
+   ],
+   "display": "3,100억원",
+   "noteUser": "매일일보는 시기별로 나눠 다르게 보도했다."
+  },
+  {
+   "id": "dl_loan_2508",
+   "chapter": 1,
+   "label": "DL케미칼 여천NCC 긴급 대여",
+   "value": 150000000000,
+   "unit": "원",
+   "date": "2025-08-20",
+   "status": "확정",
+   "sources": [
+    "d_dl_loan_2508"
+   ],
+   "display": "1,500억원"
+  },
+  {
+   "id": "hanwha_loan_2508",
+   "chapter": 1,
+   "label": "한화솔루션 여천NCC 긴급 대여",
+   "value": 1500,
+   "unit": "억원",
+   "date": "2025-08",
+   "status": "확정",
+   "sources": [
+    "d_yncc_rights_2511",
+    "d_yncc_ar2025",
+    "n_hankook_250809",
+    "n_dhk_250818",
+    "n_bloter_250819"
+   ],
+   "display": "1,500억원",
+   "noteUser": "한화 쪽 대여 공시는 없고 여천NCC 공시로 확인했다."
+  },
+  {
+   "id": "yncc_loan_conversion",
+   "chapter": 1,
+   "label": "주주사 대여금 출자전환",
+   "value": 300000000000,
+   "unit": "원",
+   "date": "2025-11-26",
+   "status": "확정",
+   "sources": [
+    "d_yncc_rights_2511",
+    "d_dlc_conv_2511"
+   ],
+   "display": "3,000억원"
+  },
+  {
+   "id": "yncc_plant3_stop",
+   "chapter": 1,
+   "label": "여천NCC 3공장 가동 정지 시작",
+   "value": "2025-08-08",
+   "date": "2025-08-08",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025",
+    "n_heraldk_250806"
+   ],
+   "display": "2025년 8월 8일"
+  },
+  {
+   "id": "yncc_rating_bbb",
+   "chapter": 1,
+   "label": "여천NCC 회사채 등급",
+   "value": "BBB+",
+   "date": "2026-06-12",
+   "status": "보도",
+   "sources": [
+    "n_bull_2606",
+    "n_dealsite_260625"
+   ],
+   "noteUser": "평가사 원문은 확인하지 못한 기사 기준이다."
+  },
+  {
+   "id": "yeosu_emp_2026q1",
+   "chapter": 1,
+   "label": "여수국가산단 고용인원",
+   "value": 20645,
+   "unit": "명",
+   "date": "2026-Q1",
+   "status": "보도",
+   "sources": [
+    "n_heraldk_260702",
+    "n_sbs_260415"
+   ],
+   "display": "20,645명(2026년 1분기)",
+   "noteUser": "SBS Biz는 다른 기준의 연간 수치를 보도했다."
+  },
+  {
+   "id": "selfreg_cut_min",
+   "chapter": 1,
+   "label": "NCC 감축 목표 하한",
+   "value": 270,
+   "unit": "만 톤",
+   "date": "2025-08-20",
+   "status": "확정",
+   "sources": [
+    "g_motir_250820"
+   ],
+   "display": "270만 톤",
+   "short": "목표 하한"
+  },
+  {
+   "id": "selfreg_cut_max",
+   "chapter": 1,
+   "label": "NCC 감축 목표 상한",
+   "value": 370,
+   "unit": "만 톤",
+   "date": "2025-08-20",
+   "status": "확정",
+   "sources": [
+    "g_motir_250820"
+   ],
+   "display": "370만 톤"
+  },
+  {
+   "id": "yncc_founded",
+   "chapter": 2,
+   "label": "설립일",
+   "value": "1999-12-28",
+   "date": "1999-12-28",
+   "status": "확정",
+   "sources": [
+    "c_yncc_overview",
+    "c_yncc_history"
+   ],
+   "display": "1999년 12월 28일",
+   "noteUser": "회사가 홈페이지에 게재한 정보다.",
+   "short": "설립"
+  },
+  {
+   "id": "yncc_shareholders",
+   "chapter": 2,
+   "label": "현재 주주",
+   "value": "한화솔루션 50 / DL케미칼 50",
+   "unit": "%",
+   "date": "2026-09-30",
+   "status": "확정",
+   "sources": [
+    "d_yncc_q3"
+   ],
+   "display": "한화솔루션 50% / DL케미칼 50%"
+  },
+  {
+   "id": "yncc_shares_total",
+   "chapter": 2,
+   "label": "발행주식총수",
+   "value": 41031332,
+   "unit": "주",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210"
+   ],
+   "display": "41,031,332주"
+  },
+  {
+   "id": "yncc_capital",
+   "chapter": 2,
+   "label": "자본금",
+   "value": 205156660000,
+   "unit": "원",
+   "date": "2025-12-31",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210",
+    "d_yncc_ar2025"
+   ],
+   "display": "2,052억원"
+  },
+  {
+   "id": "yncc_ceo",
+   "chapter": 2,
+   "label": "대표자",
+   "value": "지병섭, 김명헌",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210"
+   ]
+  },
+  {
+   "id": "yncc_ethylene_capa",
+   "chapter": 2,
+   "label": "에틸렌 생산능력(전체)",
+   "value": 2285000,
+   "unit": "톤",
+   "date": "2025",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025",
+    "c_yncc_capa"
+   ],
+   "display": "228만 5,000톤",
+   "noteUser": "기사마다 반올림해 조금씩 다르게 적었다."
+  },
+  {
+   "id": "yncc_plant1_ethylene",
+   "chapter": 2,
+   "label": "1공장 에틸렌",
+   "value": 900000,
+   "unit": "톤",
+   "date": "2021-12",
+   "status": "확정",
+   "sources": [
+    "c_yncc_capa"
+   ],
+   "display": "90만 톤",
+   "noteUser": "공장별 능력은 공시에 없고 회사 게재 자료 값이다.",
+   "short": "1공장"
+  },
+  {
+   "id": "yncc_plant2_ethylene",
+   "chapter": 2,
+   "label": "2공장 에틸렌",
+   "value": 915000,
+   "unit": "톤",
+   "date": "2021-12",
+   "status": "확정",
+   "sources": [
+    "c_yncc_capa"
+   ],
+   "display": "91만 5,000톤",
+   "noteUser": "일부 언론은 반올림해 다르게 보도했다.",
+   "short": "2공장"
+  },
+  {
+   "id": "yncc_plant3_ethylene",
+   "chapter": 2,
+   "label": "3공장 에틸렌",
+   "value": 470000,
+   "unit": "톤",
+   "date": "2021-12",
+   "status": "확정",
+   "sources": [
+    "c_yncc_capa"
+   ],
+   "display": "47만 톤",
+   "short": "3공장"
+  },
+  {
+   "id": "yncc_plant_sum_check",
+   "chapter": 2,
+   "label": "공장별 합계 검산",
+   "value": 2285000,
+   "unit": "톤",
+   "status": "확정",
+   "sources": [
+    "c_yncc_capa",
+    "d_yncc_ar2025"
+   ],
+   "display": "228만 5,000톤",
+   "calc": "yncc_plant1_ethylene + yncc_plant2_ethylene + yncc_plant3_ethylene"
+  },
+  {
+   "id": "yncc_propylene_capa",
+   "chapter": 2,
+   "label": "프로필렌 생산능력",
+   "value": 1289000,
+   "unit": "톤",
+   "date": "2025",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ],
+   "display": "128만 9,000톤"
+  },
+  {
+   "id": "yncc_ethylene_output_2025",
+   "chapter": 2,
+   "label": "에틸렌 생산실적 2025",
+   "value": 1750157,
+   "unit": "톤",
+   "date": "FY2025",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ],
+   "display": "175만 157톤"
+  },
+  {
+   "id": "yncc_util_2025",
+   "chapter": 2,
+   "label": "2025 평균가동률(NCC#1/#2/#3)",
+   "value": "92.84 / 84.29 / 87.30",
+   "unit": "%",
+   "date": "FY2025",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ],
+   "display": "1공장 92.84% / 2공장 84.29% / 3공장 87.30%"
+  },
+  {
+   "id": "yncc_rank",
+   "chapter": 2,
+   "label": "국내 에틸렌 생산능력 순위(회사 단위)",
+   "value": 3,
+   "unit": "위",
+   "date": "2024-06",
+   "status": "보도",
+   "sources": [
+    "n_pwc_2505"
+   ],
+   "display": "3위",
+   "noteUser": "협회 자료 순위다. 일부 기사는 '국내 최대'라고 썼다."
+  },
+  {
+   "id": "yncc_offtake",
+   "chapter": 2,
+   "label": "주주사 에틸렌 공급 물량",
+   "value": "한화 140만 / DL 73만5,000",
+   "unit": "톤",
+   "date": "2025-12-14",
+   "status": "보도",
+   "sources": [
+    "n_hk_251214"
+   ],
+   "display": "한화 140만 톤 / DL 73만 5,000톤"
+  },
+  {
+   "id": "yncc_customers_9m2026",
+   "chapter": 2,
+   "label": "대주주 매출(2026년 1~9월)",
+   "value": "DL케미칼 751,904 / 한화솔루션 1,074,013",
+   "unit": "백만원",
+   "date": "2026-09-30",
+   "status": "확정",
+   "sources": [
+    "d_yncc_q3"
+   ],
+   "display": "DL케미칼 7,519억원 / 한화솔루션 1조 740억원(2026년 1~9월)"
+  },
+  {
+   "id": "yncc_abs",
+   "chapter": 2,
+   "label": "장래매출채권 유동화(한화솔루션 대상 매출채권)",
+   "value": 100000,
+   "unit": "백만원",
+   "date": "2026-09-30",
+   "status": "확정",
+   "sources": [
+    "d_yncc_q3"
+   ],
+   "display": "1,000억원"
+  },
+  {
+   "id": "yncc_dividend_total",
+   "chapter": 2,
+   "label": "설립 후 누적 배당",
+   "value": 44300,
+   "unit": "억원",
+   "date": "1999~2020",
+   "status": "보도",
+   "sources": [
+    "n_tf_2508",
+    "n_dt_250810"
+   ],
+   "display": "4조 4,300억원",
+   "noteUser": "매체마다 집계가 조금 다르다.",
+   "short": "누적 배당"
+  },
+  {
+   "id": "yncc_dividend_years",
+   "chapter": 2,
+   "label": "배당 연도",
+   "value": "2003~2020(2008 제외)",
+   "date": "2003~2020",
+   "status": "보도",
+   "sources": [
+    "n_tf_2508"
+   ]
+  },
+  {
+   "id": "yncc_no_dividend_2325",
+   "chapter": 2,
+   "label": "2023~2025 현금배당",
+   "value": "없음",
+   "date": "FY2023~2025",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ]
+  },
+  {
+   "id": "yncc_assets_2025",
+   "chapter": 2,
+   "label": "자산총계 2025년 말",
+   "value": 2939535,
+   "unit": "백만원",
+   "date": "2025-12-31",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ],
+   "display": "2조 9,395억원"
+  },
+  {
+   "id": "yncc_liab_2025",
+   "chapter": 2,
+   "label": "부채총계 2025년 말",
+   "value": 2078414,
+   "unit": "백만원",
+   "date": "2025-12-31",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ],
+   "display": "2조 784억원"
+  },
+  {
+   "id": "yncc_equity_2025",
+   "chapter": 2,
+   "label": "자본총계 2025년 말",
+   "value": 861121,
+   "unit": "백만원",
+   "date": "2025-12-31",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ],
+   "display": "8,611억원"
+  },
+  {
+   "id": "yncc_debt_ratio_2025",
+   "chapter": 2,
+   "label": "부채비율 2025년 말",
+   "value": 241.4,
+   "unit": "%",
+   "date": "2025-12-31",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ],
+   "display": "241.4%"
+  },
+  {
+   "id": "yncc_current_ratio_2025",
+   "chapter": 2,
+   "label": "유동비율 2025년 말",
+   "value": 61.3,
+   "unit": "%",
+   "date": "2025-12-31",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ],
+   "display": "61.3%"
+  },
+  {
+   "id": "yncc_borrowings_2025",
+   "chapter": 2,
+   "label": "총차입금 2025년 말",
+   "value": 1734187,
+   "unit": "백만원",
+   "date": "2025-12-31",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ],
+   "display": "1조 7,342억원"
+  },
+  {
+   "id": "yncc_equity_q3",
+   "chapter": 2,
+   "label": "자본총계 2026-09-30",
+   "value": 703295,
+   "unit": "백만원",
+   "date": "2026-09-30",
+   "status": "확정",
+   "sources": [
+    "d_yncc_q3"
+   ],
+   "display": "7,033억원"
+  },
+  {
+   "id": "yncc_liab_q3",
+   "chapter": 2,
+   "label": "부채총계 2026-09-30",
+   "value": 1999651,
+   "unit": "백만원",
+   "date": "2026-09-30",
+   "status": "확정",
+   "sources": [
+    "d_yncc_q3"
+   ],
+   "display": "1조 9,997억원"
+  },
+  {
+   "id": "yncc_debt_ratio_q3",
+   "chapter": 2,
+   "label": "부채비율 2026-09-30(계산)",
+   "value": 284.33,
+   "unit": "%",
+   "date": "2026-09-30",
+   "status": "확정",
+   "sources": [
+    "d_yncc_q3"
+   ],
+   "display": "284.3%(2026년 9월 말)",
+   "calc": "yncc_liab_q3 / yncc_equity_q3 * 100",
+   "noteUser": "공시에 비율이 없어 부채와 자본으로 직접 계산했다."
+  },
+  {
+   "id": "yncc_cash_q3",
+   "chapter": 2,
+   "label": "현금 2026-09-30",
+   "value": 150111,
+   "unit": "백만원",
+   "date": "2026-09-30",
+   "status": "확정",
+   "sources": [
+    "d_yncc_q3"
+   ],
+   "display": "1,501억원"
+  },
+  {
+   "id": "yncc_borrowings_q3",
+   "chapter": 2,
+   "label": "총차입금 2026-09-30",
+   "value": 1594108,
+   "unit": "백만원",
+   "date": "2026-09-30",
+   "status": "확정",
+   "sources": [
+    "d_yncc_q3"
+   ],
+   "display": "1조 5,941억원"
+  },
+  {
+   "id": "yncc_bond_covenant",
+   "chapter": 2,
+   "label": "사채 재무약정",
+   "value": "부채비율 500% 이하",
+   "date": "2025-12-31",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ]
+  },
+  {
+   "id": "yncc_early_redemption",
+   "chapter": 2,
+   "label": "등급 하향에 따른 사모사채 조기상환",
+   "value": 400,
+   "unit": "억원",
+   "date": "2026-06-22",
+   "status": "보도",
+   "sources": [
+    "n_ibt_19029",
+    "n_fn_260722b"
+   ],
+   "display": "400억원"
+  },
+  {
+   "id": "yncc_employees_2025",
+   "chapter": 2,
+   "label": "직원 수 2025년 말",
+   "value": 928,
+   "unit": "명",
+   "date": "2025-12-31",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ],
+   "display": "928명"
+  },
+  {
+   "id": "yncc_employees_q3",
+   "chapter": 2,
+   "label": "직원 수 2026-09-30",
+   "value": 830,
+   "unit": "명",
+   "date": "2026-09-30",
+   "status": "확정",
+   "sources": [
+    "d_yncc_q3"
+   ],
+   "display": "830명(2026년 9월 말)"
+  },
+  {
+   "id": "yncc_avg_pay_2025",
+   "chapter": 2,
+   "label": "1인 평균급여 2025",
+   "value": 106,
+   "unit": "백만원",
+   "date": "FY2025",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ],
+   "display": "1억 600만원"
+  },
+  {
+   "id": "yncc_plant3_bookvalue",
+   "chapter": 2,
+   "label": "3사업장 건물·구축물 기말 장부가",
+   "value": 0,
+   "unit": "백만원",
+   "date": "2025-12-31",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025"
+   ],
+   "display": "0원",
+   "noteUser": "손상차손 액수는 매체마다 다르게 보도했다."
+  },
+  {
+   "id": "yncc_board_current",
+   "chapter": 2,
+   "label": "현 여천NCC 이사회",
+   "value": 6,
+   "unit": "명",
+   "date": "2026-08-13",
+   "status": "보도",
+   "sources": [
+    "n_bloter_260813"
+   ],
+   "display": "6명"
+  },
+  {
+   "id": "yncc_supply_contract",
+   "chapter": 2,
+   "label": "주주사 공급계약 적용 기간",
+   "value": "2025-01~2027-12",
+   "date": "2026-08-13",
+   "status": "보도",
+   "sources": [
+    "n_bloter_260813"
+   ],
+   "display": "2025년 1월 ~ 2027년 12월"
+  },
+  {
+   "id": "valuation_dispute_2605",
+   "chapter": 3,
+   "label": "현물출자 가치 균형 쟁점",
+   "value": "각사 유리한 자산·부채 조합 시도로 협상 길어짐",
+   "date": "2026-05-26",
+   "status": "보도",
+   "sources": [
+    "n_invest_260526"
+   ]
+  },
+  {
+   "id": "hanwha_dl_dispute_2508",
+   "chapter": 3,
+   "label": "한화·DL 지원 방식 갈등",
+   "value": "이사회 DL·한화 3:3 동수, 단독 투입 불가",
+   "date": "2025-08",
+   "status": "보도",
+   "sources": [
+    "n_hankook_250809",
+    "n_greened_250812"
+   ]
+  },
+  {
+   "id": "yncc_submit_1219",
+   "chapter": 3,
+   "label": "여천NCC 정부 제출안에 롯데 통합 방안 포함",
+   "value": "2025-12-19",
+   "date": "2025-12-19",
+   "status": "보도",
+   "sources": [
+    "n_hk_251218"
+   ],
+   "display": "2025년 12월 19일"
+  },
+  {
+   "id": "lotte_submit_1228",
+   "chapter": 3,
+   "label": "롯데케미칼 여수 중복설비 통합안 추가 제출",
+   "value": "2025-12-28",
+   "date": "2025-12-28",
+   "status": "보도",
+   "sources": [
+    "n_fn_251228"
+   ],
+   "display": "2025년 12월 28일"
+  },
+  {
+   "id": "application_date",
+   "chapter": 3,
+   "label": "4사 공동 사업재편계획 승인 심사 신청",
+   "value": "2026-03-20",
+   "date": "2026-03-20",
+   "status": "확정",
+   "sources": [
+    "d_lotte_0320",
+    "d_dl_0320",
+    "d_yncc_0320",
+    "g_motir_260320"
+   ],
+   "display": "2026년 3월 20일",
+   "short": "신청"
+  },
+  {
+   "id": "ftc_prereview_0320",
+   "chapter": 3,
+   "label": "공정위 기업결합 사전심사 개시",
+   "value": "2026-03-20",
+   "date": "2026-03-20",
+   "status": "보도",
+   "sources": [
+    "n_seoul_260320",
+    "n_etoday_260320"
+   ],
+   "display": "2026년 3월 20일"
+  },
+  {
+   "id": "creditor_select_0403",
+   "chapter": 3,
+   "label": "채권단 4사 대상기업 선정",
+   "value": "2026-04-03",
+   "date": "2026-04-03",
+   "status": "보도",
+   "sources": [
+    "n_dt_260406"
+   ],
+   "display": "2026년 4월 3일"
+  },
+  {
+   "id": "approval_date",
+   "chapter": 3,
+   "label": "사업재편계획 승인(심의위원회)",
+   "value": "2026-07-20",
+   "date": "2026-07-20",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722",
+    "d_lotte_0722",
+    "d_hws_0722",
+    "d_dl_0722"
+   ],
+   "display": "2026년 7월 20일",
+   "short": "승인"
+  },
+  {
+   "id": "approval_announce",
+   "chapter": 3,
+   "label": "승인 발표(정부 보도자료)",
+   "value": "2026-07-22",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722",
+    "g_motir_260722s",
+    "d_lotte_0722",
+    "n_newsis_260722"
+   ],
+   "display": "2026년 7월 22일",
+   "noteUser": "정부 원문의 승인일은 20일이고 22일은 발표일이다."
+  },
+  {
+   "id": "kdb_meeting_0722",
+   "chapter": 3,
+   "label": "산은 채권금융기관 회의",
+   "value": "2026-07-22",
+   "date": "2026-07-22",
+   "status": "보도",
+   "sources": [
+    "n_sat_260723"
+   ],
+   "display": "2026년 7월 22일"
+  },
+  {
+   "id": "board_date",
+   "chapter": 3,
+   "label": "4사 이사회 결의·공시",
+   "value": "2026-12-10",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_lotte_1210",
+    "d_hws_inv_1210",
+    "d_dl_inv_1210",
+    "d_yncc_bond_1210",
+    "n_inews_261210",
+    "n_aju_261210"
+   ],
+   "display": "2026년 12월 10일",
+   "noteUser": "아주경제는 '본계약 체결'로 썼지만 공시는 '체결하기로 결의'다.",
+   "short": "이사회 결의"
+  },
+  {
+   "id": "dl_egm_1210",
+   "chapter": 3,
+   "label": "DL케미칼 임시주총 영업양도 승인",
+   "value": "2026-12-10",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_dl_optr_1210"
+   ],
+   "display": "2026년 12월 10일"
+  },
+  {
+   "id": "mou_1218",
+   "chapter": 3,
+   "label": "업무협약(MOU) 체결 예정",
+   "value": "2026-12-18",
+   "date": "2026-12-18",
+   "status": "보도",
+   "sources": [
+    "n_hk_261206",
+    "n_mtn_261207",
+    "n_etoday_261210"
+   ],
+   "display": "2026년 12월 18일",
+   "noteUser": "공시에 없는 보도 일정이다. 12월 22일까지 나온 기사와 공시에서 체결 소식을 찾지 못했다.",
+   "short": "MOU"
+  },
+  {
+   "id": "dl_guar_start",
+   "chapter": 3,
+   "label": "DL케미칼 채무보증 기간 시작",
+   "value": "2026-12-18",
+   "date": "2026-12-18",
+   "status": "확정",
+   "sources": [
+    "d_dl_guar_1210"
+   ],
+   "display": "2026년 12월 18일"
+  },
+  {
+   "id": "cash_contrib_date",
+   "chapter": 3,
+   "label": "현금출자 예정일",
+   "value": "2027-01-31",
+   "date": "2027-01-31",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210",
+    "d_dl_acq_1210"
+   ],
+   "display": "2027년 1월 31일",
+   "noteUser": "공시에 적힌 예정일이다.",
+   "short": "현금출자"
+  },
+  {
+   "id": "inkind_date",
+   "chapter": 3,
+   "label": "현물출자(주식 취득) 예정일",
+   "value": "2027-03-31",
+   "date": "2027-03-31",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210",
+    "d_dl_acq_1210",
+    "d_dl_optr_1210"
+   ],
+   "display": "2027년 3월 31일",
+   "noteUser": "예정일이다. 법원 인가와 기업결합 승인에 따라 바뀔 수 있다.",
+   "short": "현물출자"
+  },
+  {
+   "id": "lotte_split_board_date",
+   "chapter": 3,
+   "label": "롯데 물적분할 별도 이사회",
+   "value": null,
+   "status": "미정",
+   "sources": [
+    "d_lotte_1210"
+   ],
+   "display": "미정",
+   "short": "롯데 분할"
+  },
+  {
+   "id": "merger_date",
+   "chapter": 3,
+   "label": "여천NCC-분할신설회사 합병 완료일",
+   "value": null,
+   "status": "미정",
+   "sources": [
+    "d_lotte_1210"
+   ],
+   "display": "미정",
+   "noteUser": "공시에 날짜가 없다."
+  },
+  {
+   "id": "restructuring_period",
+   "chapter": 3,
+   "label": "사업재편기간",
+   "value": 3,
+   "unit": "년",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722"
+   ],
+   "display": "3년"
+  },
+  {
+   "id": "launch_target_reported",
+   "chapter": 3,
+   "label": "출범 목표 시점(보도)",
+   "value": "2027년 4월 목표",
+   "date": "2026-12-02",
+   "status": "보도",
+   "sources": [
+    "n_invest_261202",
+    "n_fn_261206",
+    "n_mtn_261207",
+    "n_aju_261210",
+    "n_seoul_261211"
+   ],
+   "short": "출범 목표"
+  },
+  {
+   "id": "launch_target_lotte_ir",
+   "chapter": 3,
+   "label": "출범 목표 시점(롯데케미칼 실적 발표)",
+   "value": "2027년 상반기 목표",
+   "date": "2026-11-06",
+   "status": "보도",
+   "sources": [
+    "n_mt_261106",
+    "n_kuki_261128"
+   ]
+  },
+  {
+   "id": "step1_contribution",
+   "chapter": 4,
+   "label": "1단계",
+   "value": "한화솔루션·DL케미칼이 여천NCC에 현금+현물 출자, 여천NCC 신주(주주배정 기명식 보통주) 취득",
+   "date": "2027-01-31 / 2027-03-31",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210",
+    "d_dl_acq_1210"
+   ]
+  },
+  {
+   "id": "step2_split",
+   "chapter": 4,
+   "label": "2단계",
+   "value": "롯데케미칼 여수사업 물적분할(분할신설회사 설립)",
+   "status": "확정",
+   "sources": [
+    "d_lotte_1210"
+   ]
+  },
+  {
+   "id": "step3_merger",
+   "chapter": 4,
+   "label": "3단계",
+   "value": "여천NCC가 롯데케미칼 분할신설회사 흡수합병",
+   "status": "확정",
+   "sources": [
+    "d_lotte_1210",
+    "d_hws_inv_1210",
+    "d_dl_acq_1210"
+   ]
+  },
+  {
+   "id": "step4_joint",
+   "chapter": 4,
+   "label": "4단계",
+   "value": "3사 각 3분의 1 보유, 공동 운영",
+   "status": "확정",
+   "sources": [
+    "d_lotte_1210",
+    "d_hws_inv_1210"
+   ]
+  },
+  {
+   "id": "lotte_split_scope",
+   "chapter": 4,
+   "label": "롯데 물적분할 대상",
+   "value": "여수 공장의 NCC와 PE·PP 등 기초소재 사업",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722",
+    "d_lotte_0320"
+   ]
+  },
+  {
+   "id": "hanwha_inkind_scope",
+   "chapter": 4,
+   "label": "한화 현물출자 대상",
+   "value": "여수 PE 및 석유수지사업",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210",
+    "d_hws_inv_1210"
+   ]
+  },
+  {
+   "id": "dl_inkind_scope",
+   "chapter": 4,
+   "label": "DL 현물출자 대상",
+   "value": "PE사업부문(관련 자산·부채)",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_dl_inv_1210",
+    "d_dl_optr_1210"
+   ]
+  },
+  {
+   "id": "dl_pe_revenue_2025",
+   "chapter": 4,
+   "label": "DL PE사업부문 매출 2025",
+   "value": 675140751169,
+   "unit": "원",
+   "date": "FY2025",
+   "status": "확정",
+   "sources": [
+    "d_dl_optr_1210"
+   ],
+   "display": "6,751억원"
+  },
+  {
+   "id": "dl_pe_liab",
+   "chapter": 4,
+   "label": "DL PE사업부문 부채",
+   "value": 79644,
+   "unit": "백만원",
+   "date": "2025-12-31",
+   "status": "확정",
+   "sources": [
+    "d_dlc_optr_1210"
+   ],
+   "display": "796억원"
+  },
+  {
+   "id": "dl_transfer_asset_ratio",
+   "chapter": 4,
+   "label": "DL 연결 자산 대비 양도자산 비중",
+   "value": 7.4,
+   "unit": "%",
+   "date": "2025-12-31",
+   "status": "확정",
+   "sources": [
+    "d_dl_optr_1210"
+   ],
+   "display": "7.40%",
+   "noteUser": "DL 연결 자산 기준이다. DL케미칼 자체 기준은 비율이 다르다."
+  },
+  {
+   "id": "court_approval_required",
+   "chapter": 4,
+   "label": "현물출자 법원 인가 필요",
+   "value": "인가 과정에서 9,017억원 조정 가능",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210",
+    "d_dl_acq_1210"
+   ]
+  },
+  {
+   "id": "lotte_split_amount",
+   "chapter": 4,
+   "label": "롯데 분할 금액·분할기일·분할비율",
+   "value": null,
+   "status": "미정",
+   "sources": [
+    "d_lotte_1210"
+   ],
+   "display": "미정",
+   "noteUser": "공시에 분할 금액이 없다."
+  },
+  {
+   "id": "lotte_dissent_risk",
+   "chapter": 4,
+   "label": "롯데 공시 리스크 문구",
+   "value": "국내외 인허가·심사 결과, 분할 관련 주식매수청구권 행사 규모 등이 내용·일정·완료 여부에 영향",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_lotte_1210"
+   ]
+  },
+  {
+   "id": "hanwha_dl_risk_text",
+   "chapter": 4,
+   "label": "한화·DL 공시 리스크 문구",
+   "value": "국내외 관계기관 인허가·심사 결과 등에 따라 내용·일정·완료 여부 변동 가능",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_hws_inv_1210",
+    "d_dl_inv_1210"
+   ]
+  },
+  {
+   "id": "lholdings_filing",
+   "chapter": 4,
+   "label": "롯데지주 동일 내용 공시",
+   "value": "2026-12-10",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_lholdings_1210"
+   ],
+   "display": "2026년 12월 10일"
+  },
+  {
+   "id": "stake_now",
+   "chapter": 5,
+   "label": "현재 지분",
+   "value": "한화 50 : DL 50",
+   "unit": "%",
+   "date": "2026-09-30",
+   "status": "확정",
+   "sources": [
+    "d_yncc_q3"
+   ],
+   "display": "한화 50% : DL 50%"
+  },
+  {
+   "id": "stake_after_contrib",
+   "chapter": 5,
+   "label": "출자 후 소유(합병 전)",
+   "value": "각 82,652,512주, 50.00",
+   "unit": "%",
+   "date": "2027-03-31 예정",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210",
+    "d_dl_acq_1210"
+   ],
+   "display": "한화·DL 각 50%"
+  },
+  {
+   "id": "stake_after_merger",
+   "chapter": 5,
+   "label": "합병 후 지분",
+   "value": "롯데·한화·DL 각 33.33",
+   "unit": "%",
+   "date": "합병 완료 시(미정)",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210",
+    "d_dl_acq_1210",
+    "d_lotte_1210"
+   ],
+   "display": "각 33.33%",
+   "noteUser": "롯데 공시는 '3분의 1씩'이라고 적었다."
+  },
+  {
+   "id": "dividend_differential",
+   "chapter": 5,
+   "label": "배당 방식",
+   "value": "지분 균등, 배당은 실적 기여도 반영 차등",
+   "date": "2026-12-06",
+   "status": "보도",
+   "sources": [
+    "n_hk_261206",
+    "n_ebn_261206"
+   ],
+   "noteUser": "파이낸셜뉴스는 확정이 아니라 거론되는 방안이라고 썼다."
+  },
+  {
+   "id": "board_size",
+   "chapter": 5,
+   "label": "통합법인 이사회",
+   "value": 8,
+   "unit": "석",
+   "date": "2026-12-06",
+   "status": "보도",
+   "sources": [
+    "n_hk_261206",
+    "n_aju_261210",
+    "n_ebn_261206"
+   ],
+   "display": "8석",
+   "noteUser": "공시에는 없고 보도로만 나왔다.",
+   "short": "이사회"
+  },
+  {
+   "id": "board_independent",
+   "chapter": 5,
+   "label": "채권단 측 독립이사",
+   "value": 2,
+   "unit": "명",
+   "date": "2026-12-06",
+   "status": "보도",
+   "sources": [
+    "n_hk_261206",
+    "n_aju_261210"
+   ],
+   "display": "2명",
+   "short": "독립이사"
+  },
+  {
+   "id": "board_shareholder_seats",
+   "chapter": 5,
+   "label": "주주 측 6석 구성",
+   "value": "3사 각 2석(구성 표현 매체별 상이)",
+   "date": "2026-12-06",
+   "status": "보도",
+   "sources": [
+    "n_ebn_261206",
+    "n_aju_261210"
+   ],
+   "noteUser": "매체마다 이사 구성을 다르게 표현했다."
+  },
+  {
+   "id": "board_special_resolution",
+   "chapter": 5,
+   "label": "이사회 특별결의 요건",
+   "value": 75,
+   "unit": "%",
+   "date": "2026-12-06",
+   "status": "보도",
+   "sources": [
+    "n_hk_261206"
+   ],
+   "display": "75% 이상",
+   "noteUser": "주주 한 곳이 반대해도 독립이사가 찬성하면 통과하는 구조라는 설명이다."
+  },
+  {
+   "id": "ceo_undecided",
+   "chapter": 5,
+   "label": "대표이사(CEO)·CFO",
+   "value": null,
+   "date": "2026-12-10",
+   "status": "미정",
+   "sources": [
+    "n_aju_261210"
+   ],
+   "display": "미정",
+   "short": "대표이사"
+  },
+  {
+   "id": "name_undecided",
+   "chapter": 5,
+   "label": "통합법인 사명",
+   "value": null,
+   "date": "2026-12-10",
+   "status": "미정",
+   "sources": [
+    "n_etoday_260320",
+    "d_lotte_1210"
+   ],
+   "display": "미정",
+   "noteUser": "이투데이는 'DHL'로 알려졌다고 썼지만 이후 보도에 없다.",
+   "short": "사명"
+  },
+  {
+   "id": "hq_undecided",
+   "chapter": 5,
+   "label": "본사·근무지",
+   "value": null,
+   "date": "2026-12-10",
+   "status": "미정",
+   "sources": [
+    "n_aju_261210"
+   ],
+   "display": "미정",
+   "short": "본사"
+  },
+  {
+   "id": "hanwha_cash",
+   "chapter": 6,
+   "label": "한화 현금출자",
+   "value": 2725,
+   "unit": "억원",
+   "date": "2027-01-31 예정",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210",
+    "d_hws_0722",
+    "g_motir_260722"
+   ],
+   "display": "2,725억원",
+   "short": "한화 현금"
+  },
+  {
+   "id": "dl_cash",
+   "chapter": 6,
+   "label": "DL 현금출자",
+   "value": 2725,
+   "unit": "억원",
+   "date": "2027-01-31 예정",
+   "status": "확정",
+   "sources": [
+    "d_dl_acq_1210",
+    "d_dl_0722",
+    "g_motir_260722"
+   ],
+   "display": "2,725억원",
+   "short": "DL 현금"
+  },
+  {
+   "id": "cash_total",
+   "chapter": 6,
+   "label": "현금출자 합계",
+   "value": 5450,
+   "unit": "억원",
+   "date": "2027-01-31 예정",
+   "status": "확정",
+   "sources": [
+    "d_hws_0722",
+    "d_dl_0722",
+    "d_yncc_0722",
+    "g_motir_260722"
+   ],
+   "display": "5,450억원",
+   "calc": "hanwha_cash + dl_cash",
+   "noteUser": "한 기사에 다른 합계가 있지만 기사 안의 오기다.",
+   "short": "현금 합계"
+  },
+  {
+   "id": "cash_use",
+   "chapter": 6,
+   "label": "현금출자 용도",
+   "value": "여천NCC 시장성 차입금 5,450억원 상환",
+   "status": "확정",
+   "sources": [
+    "d_hws_0722",
+    "d_dl_0722",
+    "d_yncc_0722"
+   ]
+  },
+  {
+   "id": "hanwha_inkind",
+   "chapter": 6,
+   "label": "한화 현물출자",
+   "value": 9017,
+   "unit": "억원",
+   "date": "2027-03-31 예정",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210"
+   ],
+   "display": "9,017억원",
+   "noteUser": "삼정회계법인의 평가금액이다.",
+   "short": "한화 현물"
+  },
+  {
+   "id": "dl_inkind",
+   "chapter": 6,
+   "label": "DL 현물출자",
+   "value": 9017,
+   "unit": "억원",
+   "date": "2027-03-31 예정",
+   "status": "확정",
+   "sources": [
+    "d_dl_acq_1210",
+    "d_dl_optr_1210"
+   ],
+   "display": "9,017억원",
+   "short": "DL 현물"
+  },
+  {
+   "id": "inkind_same_value",
+   "chapter": 6,
+   "label": "두 회사 현물 평가액 동일",
+   "value": "9,017억원으로 같음(대상 사업은 다름)",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210",
+    "d_dl_acq_1210"
+   ],
+   "noteUser": "같은 금액인 이유는 공시에 설명이 없다."
+  },
+  {
+   "id": "hanwha_total",
+   "chapter": 6,
+   "label": "한화 취득금액",
+   "value": 11742,
+   "unit": "억원",
+   "date": "2027-03-31 예정",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210"
+   ],
+   "display": "1조 1,742억원",
+   "calc": "hanwha_cash + hanwha_inkind"
+  },
+  {
+   "id": "dl_total",
+   "chapter": 6,
+   "label": "DL 취득금액",
+   "value": 11742,
+   "unit": "억원",
+   "date": "2027-03-31 예정",
+   "status": "확정",
+   "sources": [
+    "d_dl_acq_1210",
+    "d_dlc_acq_1210"
+   ],
+   "display": "1조 1,742억원",
+   "calc": "dl_cash + dl_inkind"
+  },
+  {
+   "id": "both_total",
+   "chapter": 6,
+   "label": "한화+DL 출자 합계",
+   "value": 23484,
+   "unit": "억원",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210",
+    "d_dl_acq_1210"
+   ],
+   "display": "2조 3,484억원",
+   "calc": "hanwha_total + dl_total"
+  },
+  {
+   "id": "new_shares_each",
+   "chapter": 6,
+   "label": "회사별 취득 신주",
+   "value": 62136846,
+   "unit": "주",
+   "date": "2027-03-31 예정",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210",
+    "d_dl_acq_1210"
+   ],
+   "display": "62,136,846주"
+  },
+  {
+   "id": "issue_price",
+   "chapter": 6,
+   "label": "1주당 발행가액",
+   "value": 18897,
+   "unit": "원",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210",
+    "d_dl_acq_1210"
+   ],
+   "display": "18,897원"
+  },
+  {
+   "id": "hanwha_equity_ratio",
+   "chapter": 6,
+   "label": "한화 자기자본 대비 취득금액",
+   "value": 10.5,
+   "unit": "%",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210"
+   ],
+   "display": "10.50%"
+  },
+  {
+   "id": "dl_equity_ratio_consol",
+   "chapter": 6,
+   "label": "DL케미칼 자기자본 대비(연결 기준)",
+   "value": 63.56,
+   "unit": "%",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_dl_acq_1210"
+   ],
+   "display": "63.56%",
+   "noteUser": "DL케미칼 연결 기준이다. 별도 기준과 분모가 다르다."
+  },
+  {
+   "id": "dl_equity_ratio_sep",
+   "chapter": 6,
+   "label": "DL케미칼 자기자본 대비(별도 기준)",
+   "value": 52.69,
+   "unit": "%",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_dlc_acq_1210"
+   ],
+   "display": "52.69%",
+   "noteUser": "별도 기준이다. 같은 거래라도 분모가 달라 숫자가 다르다."
+  },
+  {
+   "id": "dl_guarantee",
+   "chapter": 6,
+   "label": "DL 채무보증(자금보충약정) 금액",
+   "value": 100000000000,
+   "unit": "원",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_dl_guar_1210"
+   ],
+   "display": "1,000억원",
+   "noteUser": "여천NCC의 산업은행 차입에 대한 자금보충약정 한도다.",
+   "short": "DL 보증"
+  },
+  {
+   "id": "dl_guar_period",
+   "chapter": 6,
+   "label": "DL 채무보증 기간",
+   "value": "2026-12-18 ~ 2029-12-18",
+   "date": "2026-12-18",
+   "status": "확정",
+   "sources": [
+    "d_dl_guar_1210"
+   ],
+   "display": "2026년 12월 18일 ~ 2029년 12월 18일"
+  },
+  {
+   "id": "dl_guar_total_balance",
+   "chapter": 6,
+   "label": "DL케미칼 채무보증 총잔액(전체)",
+   "value": 2574713000000,
+   "unit": "원",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_dl_guar_1210"
+   ],
+   "display": "2조 5,747억원",
+   "noteUser": "여천NCC 건만이 아닌 DL케미칼 전체 채무보증 합계다."
+  },
+  {
+   "id": "dl_guar_yncc_sum",
+   "chapter": 6,
+   "label": "DL케미칼의 여천NCC 보증 합계",
+   "value": 260000000000,
+   "unit": "원",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_dl_guar_1210"
+   ],
+   "display": "2,600억원",
+   "calc": "dl_guarantee + dl_guar_meritz + dl_guar_im",
+   "noteUser": "계산값이다. 한화솔루션의 보증은 확인되지 않았다."
+  },
+  {
+   "id": "gov_support_total",
+   "chapter": 6,
+   "label": "정부 지원 총액",
+   "value": "7천억원 이상",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722"
+   ],
+   "short": "정부 지원"
+  },
+  {
+   "id": "gov_fin_support",
+   "chapter": 6,
+   "label": "금융지원",
+   "value": "6,500억원+α",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722"
+   ]
+  },
+  {
+   "id": "creditor_new_fund",
+   "chapter": 6,
+   "label": "채권금융기관 신규자금",
+   "value": 4500,
+   "unit": "억원",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722",
+    "g_fsc_260722"
+   ],
+   "display": "4,500억원",
+   "short": "채권단"
+  },
+  {
+   "id": "kdb_new_fund_split",
+   "chapter": 6,
+   "label": "신규자금 배분",
+   "value": "여천NCC 최대 3,000 / 롯데케미칼 최대 1,500",
+   "unit": "억원",
+   "date": "2026-07-23",
+   "status": "보도",
+   "sources": [
+    "n_sat_260723",
+    "n_hk_260722"
+   ],
+   "display": "여천NCC 최대 3,000억원 / 롯데케미칼 최대 1,500억원",
+   "noteUser": "산업은행 발표를 토요경제가 전했다. 한국경제 표현은 다르다."
+  },
+  {
+   "id": "kdb_debt_deferral",
+   "chapter": 6,
+   "label": "협약채권 상환유예(회사별)",
+   "value": 22000,
+   "unit": "억원",
+   "date": "2026-07-22",
+   "status": "보도",
+   "sources": [
+    "n_sat_260723",
+    "n_hk_260722",
+    "n_fn_260722"
+   ],
+   "display": "각 약 2조 2,000억원",
+   "noteUser": "정부 원문에는 금액이 없고 산업은행 발표를 전한 보도다.",
+   "short": "상환유예"
+  },
+  {
+   "id": "kdb_debt_deferral_total",
+   "chapter": 6,
+   "label": "상환유예 합계",
+   "value": 44000,
+   "unit": "억원",
+   "date": "2026-07-22",
+   "status": "보도",
+   "sources": [
+    "n_sat_260723"
+   ],
+   "display": "4조 4,000억원"
+  },
+  {
+   "id": "kdb_deferral_until",
+   "chapter": 6,
+   "label": "상환유예 기한",
+   "value": "2029년 말",
+   "date": "2026-07-22",
+   "status": "보도",
+   "sources": [
+    "n_sat_260723",
+    "n_hk_260722"
+   ]
+  },
+  {
+   "id": "kdb_plan_confirm",
+   "chapter": 6,
+   "label": "산은 지원방안 확정 시점",
+   "value": "8월 중 확정 예정",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722"
+   ],
+   "noteUser": "확정 발표 원문은 찾지 못했다."
+  },
+  {
+   "id": "ksure_import",
+   "chapter": 6,
+   "label": "무역보험공사 수입보험",
+   "value": 2000,
+   "unit": "억원",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722"
+   ],
+   "display": "2,000억원"
+  },
+  {
+   "id": "tax_support",
+   "chapter": 6,
+   "label": "세제 지원",
+   "value": "과세이연 4년 거치 3년 분할→5년 거치 5년 분할, 이월결손금 공제한도 80%→100%, 취득세·등록면허세 75~100% 감면",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722"
+   ]
+  },
+  {
+   "id": "naphtha_tariff",
+   "chapter": 6,
+   "label": "나프타 무관세 원가절감",
+   "value": 156,
+   "unit": "억원",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722"
+   ],
+   "display": "156억원"
+  },
+  {
+   "id": "rd_support",
+   "chapter": 6,
+   "label": "산업 고도화 R&D",
+   "value": "340억원+α",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722"
+   ]
+  },
+  {
+   "id": "emp_support",
+   "chapter": 6,
+   "label": "지역경제·고용 지원",
+   "value": 13,
+   "unit": "억원",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722"
+   ],
+   "display": "13억원"
+  },
+  {
+   "id": "self_help_total",
+   "chapter": 6,
+   "label": "기업 자구노력·이행 투자",
+   "value": "8천억원 규모",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722"
+   ],
+   "noteUser": "정부 원문 표현은 '총 8천억원 규모'다.",
+   "short": "자구노력"
+  },
+  {
+   "id": "invest_total",
+   "chapter": 6,
+   "label": "이행 투자",
+   "value": 2532,
+   "unit": "억원",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722",
+    "g_motir_260722s"
+   ],
+   "display": "2,532억원",
+   "noteUser": "투자 주체는 정부 원문상 한화솔루션과 DL케미칼이다.",
+   "short": "이행 투자"
+  },
+  {
+   "id": "invest_infra",
+   "chapter": 6,
+   "label": "투자 내역: 공급망 인프라",
+   "value": 1032,
+   "unit": "억원",
+   "date": "2026-07-22",
+   "status": "보도",
+   "sources": [
+    "n_nocut_260722",
+    "n_mtn_261207",
+    "n_dailian_261209"
+   ],
+   "display": "1,032억원",
+   "noteUser": "정부 원문에는 총액만 있고 내역은 노컷뉴스 보도다."
+  },
+  {
+   "id": "invest_highvalue",
+   "chapter": 6,
+   "label": "투자 내역: 고부가 전환",
+   "value": 1500,
+   "unit": "억원",
+   "date": "2026-07-22",
+   "status": "보도",
+   "sources": [
+    "n_nocut_260722",
+    "n_newsis_260723",
+    "n_mtn_261207"
+   ],
+   "display": "1,500억원"
+  },
+  {
+   "id": "lotte_cf_effect",
+   "chapter": 6,
+   "label": "롯데 기대 현금흐름 개선(프로젝트당)",
+   "value": 3000,
+   "unit": "억원",
+   "date": "2026-11-06",
+   "status": "보도",
+   "sources": [
+    "n_mt_261106"
+   ],
+   "display": "약 3,000억원"
+  },
+  {
+   "id": "market_debt_breakdown",
+   "chapter": 6,
+   "label": "상환 대상 시장성 차입금 구성",
+   "value": null,
+   "status": "미정",
+   "sources": [
+    "d_hws_0722",
+    "d_dl_0722"
+   ],
+   "display": "미정"
+  },
+  {
+   "id": "dl_guar_meritz",
+   "chapter": 6,
+   "label": "DL케미칼의 여천NCC 보증: 메리츠증권 SPC",
+   "value": 105000000000,
+   "unit": "원",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_dl_guar_1210"
+   ],
+   "display": "1,050억원"
+  },
+  {
+   "id": "dl_guar_im",
+   "chapter": 6,
+   "label": "DL케미칼의 여천NCC 보증: IM증권 SPC",
+   "value": 55000000000,
+   "unit": "원",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_dl_guar_1210"
+   ],
+   "display": "550억원"
+  },
+  {
+   "id": "kdb_fund_yncc",
+   "chapter": 6,
+   "label": "산은 신규자금: 여천NCC 몫",
+   "value": 3000,
+   "unit": "억원",
+   "date": "2026-07-23",
+   "status": "보도",
+   "sources": [
+    "n_sat_260723",
+    "n_hk_260722"
+   ],
+   "display": "최대 3,000억원",
+   "noteUser": "한국경제는 '통합 신설법인에 지원'이라고 썼다.",
+   "short": "산은 여천NCC"
+  },
+  {
+   "id": "kdb_fund_lotte",
+   "chapter": 6,
+   "label": "산은 신규자금: 롯데케미칼 몫",
+   "value": 1500,
+   "unit": "억원",
+   "date": "2026-07-23",
+   "status": "보도",
+   "sources": [
+    "n_sat_260723"
+   ],
+   "display": "최대 1,500억원",
+   "short": "산은 롯데"
+  },
+  {
+   "id": "ethylene_cut",
+   "chapter": 7,
+   "label": "에틸렌 감축(여천NCC 설비 2개소)",
+   "value": 139,
+   "unit": "만 톤",
+   "date": "2026-07-20",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722"
+   ],
+   "display": "139만 톤",
+   "short": "감축"
+  },
+  {
+   "id": "ethylene_before",
+   "chapter": 7,
+   "label": "여수 통합 대상 에틸렌(여천NCC+롯데 여수)",
+   "value": 352,
+   "unit": "만 톤",
+   "date": "2026-07-22",
+   "status": "보도",
+   "sources": [
+    "n_hk_260722",
+    "n_mt_260722"
+   ],
+   "display": "352만 톤",
+   "noteUser": "정부 원문에 없고 보도로만 나온 숫자다.",
+   "short": "감축 전"
+  },
+  {
+   "id": "ethylene_after",
+   "chapter": 7,
+   "label": "감축 후 에틸렌",
+   "value": 213,
+   "unit": "만 톤",
+   "date": "2026-07-22",
+   "status": "보도",
+   "sources": [
+    "n_hk_260722",
+    "n_mt_260722"
+   ],
+   "display": "213만 톤",
+   "calc": "ethylene_before - ethylene_cut",
+   "noteUser": "보도된 이전 값에서 뺀 숫자라 보도로 표시했다.",
+   "short": "감축 후"
+  },
+  {
+   "id": "cut_plants",
+   "chapter": 7,
+   "label": "가동중단 설비 이름",
+   "value": "여천NCC 2공장·3공장",
+   "date": "2026-07-22",
+   "status": "보도",
+   "sources": [
+    "n_hk_260722",
+    "n_dailian_260722",
+    "n_mt_260722"
+   ],
+   "noteUser": "정부 원문은 '설비 2개소'로만 적었다."
+  },
+  {
+   "id": "plant23_sum",
+   "chapter": 7,
+   "label": "2공장+3공장 능력",
+   "value": 1385000,
+   "unit": "톤",
+   "status": "확정",
+   "sources": [
+    "c_yncc_capa"
+   ],
+   "display": "138만 5,000톤",
+   "calc": "yncc_plant2_ethylene + yncc_plant3_ethylene"
+  },
+  {
+   "id": "yncc_after_cut",
+   "chapter": 7,
+   "label": "감축 후 여천NCC 에틸렌(1공장)",
+   "value": 900000,
+   "unit": "톤",
+   "status": "확정",
+   "sources": [
+    "d_yncc_ar2025",
+    "c_yncc_capa"
+   ],
+   "display": "90만 톤",
+   "calc": "yncc_ethylene_capa - plant23_sum"
+  },
+  {
+   "id": "lotte_yeosu_ethylene",
+   "chapter": 7,
+   "label": "롯데 여수 NCC 에틸렌",
+   "value": 123,
+   "unit": "만 톤",
+   "date": "2025-12-14",
+   "status": "보도",
+   "sources": [
+    "n_hk_251214",
+    "n_mt_260722"
+   ],
+   "display": "123만 톤",
+   "noteUser": "롯데 공시에 여수만의 능력은 없다. 보도 기준이다.",
+   "short": "롯데 여수"
+  },
+  {
+   "id": "lotte_total_ethylene",
+   "chapter": 7,
+   "label": "롯데케미칼 에틸렌 CAPA(국내)",
+   "value": 2330,
+   "unit": "천톤",
+   "date": "2024",
+   "status": "확정",
+   "sources": [
+    "d_lotte_ar2025"
+   ],
+   "display": "233만 톤"
+  },
+  {
+   "id": "daesan_cut",
+   "chapter": 7,
+   "label": "대산 1호 감축(롯데 대산 NCC)",
+   "value": 110,
+   "unit": "만 톤",
+   "date": "2026-02-23",
+   "status": "확정",
+   "sources": [
+    "g_motir_260225",
+    "g_fsc_260225",
+    "d_lotte_0225"
+   ],
+   "display": "110만 톤",
+   "short": "대산 감축"
+  },
+  {
+   "id": "cut_total_249",
+   "chapter": 7,
+   "label": "승인된 감축 합계(대산+여수)",
+   "value": 249,
+   "unit": "만 톤",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_260225",
+    "g_motir_260722"
+   ],
+   "display": "249만 톤",
+   "calc": "daesan_cut + ethylene_cut",
+   "noteUser": "정부 원문에 합계는 없고 더해서 계산한 값이다.",
+   "short": "감축 합계"
+  },
+  {
+   "id": "cut_gap_21",
+   "chapter": 7,
+   "label": "목표 하한까지 남은 양",
+   "value": 21,
+   "unit": "만 톤",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_250820",
+    "g_motir_260225",
+    "g_motir_260722"
+   ],
+   "display": "21만 톤",
+   "calc": "selfreg_cut_min - cut_total_249",
+   "short": "부족분"
+  },
+  {
+   "id": "plant3_util_2026",
+   "chapter": 7,
+   "label": "3공장 가동률(2026년 1~9월)",
+   "value": 0,
+   "unit": "%",
+   "date": "2026-09",
+   "status": "보도",
+   "sources": [
+    "n_inews_261210b",
+    "n_investing_261210"
+   ],
+   "display": "0%(2026년 1~9월)",
+   "noteUser": "업계 전언이다. 정지 시작은 공시로 확인된다."
+  },
+  {
+   "id": "plant12_util_2026",
+   "chapter": 7,
+   "label": "1공장·2공장 가동률(2026년 1~9월)",
+   "value": "72.26 / 75",
+   "unit": "%",
+   "date": "2026-09",
+   "status": "보도",
+   "sources": [
+    "n_investing_261210",
+    "n_dailian_261209"
+   ],
+   "display": "1공장 72.26% / 2공장 75%(2026년 1~9월)"
+  },
+  {
+   "id": "plant2_halt_date",
+   "chapter": 7,
+   "label": "2공장 가동 중단 시점",
+   "value": null,
+   "status": "미정",
+   "sources": [
+    "g_motir_260722",
+    "n_aju_261210",
+    "n_inews_261210b",
+    "n_mt_260901",
+    "n_nocut_261030"
+   ],
+   "display": "미정",
+   "noteUser": "정부 원문은 사업재편기간 동안이라고만 썼고 보도가 엇갈린다."
+  },
+  {
+   "id": "plant2_halt_plan_quote",
+   "chapter": 7,
+   "label": "2공장 추가 정지 예정(회사 관계자)",
+   "value": "3공장에 이어 2공장도 가동 정지, 이후 1공장과 롯데 공장만 운영",
+   "date": "2026-04-27",
+   "status": "보도",
+   "sources": [
+    "n_dealsite_260427"
+   ]
+  },
+  {
+   "id": "yncc_util_apr2026",
+   "chapter": 7,
+   "label": "여천NCC 가동률 상향",
+   "value": "55→60→65",
+   "unit": "%",
+   "date": "2026-04-27",
+   "status": "보도",
+   "sources": [
+    "n_dailian_260427"
+   ],
+   "display": "55% → 60% → 65%"
+  },
+  {
+   "id": "downstream_concern",
+   "chapter": 7,
+   "label": "2공장 중단 시 원료 공급 우려",
+   "value": "하위 다운스트림 최소 10곳 우려, 6개사 전남도에 대책 요청",
+   "date": "2026-09-01",
+   "status": "보도",
+   "sources": [
+    "n_mt_260901"
+   ]
+  },
+  {
+   "id": "highvalue_products",
+   "chapter": 7,
+   "label": "고부가 전환 제품",
+   "value": "의료용 LDPE, 의료·식품·위생 등 점접착제용 POE",
+   "date": "2026-07-22",
+   "status": "확정",
+   "sources": [
+    "g_motir_260722"
+   ],
+   "display": "의료용 LDPE와 점접착제용 POE",
+   "short": "고부가"
+  },
+  {
+   "id": "highvalue_share_target",
+   "chapter": 7,
+   "label": "고부가 비중 목표",
+   "value": "30~50",
+   "unit": "%",
+   "date": "2026-07-23",
+   "status": "보도",
+   "sources": [
+    "n_newsis_260723"
+   ],
+   "display": "30~50%",
+   "noteUser": "발언 주체가 분명하지 않은 보도다."
+  },
+  {
+   "id": "profit_turn_2029",
+   "chapter": 7,
+   "label": "통합법인 흑자 전환 예상",
+   "value": 2029,
+   "unit": "년",
+   "date": "2026-07-22",
+   "status": "보도",
+   "sources": [
+    "n_hk_260722",
+    "n_newsis_260723"
+   ],
+   "display": "2029년"
+  },
+  {
+   "id": "lotte_yeosu_shutdown_2026",
+   "chapter": 7,
+   "label": "롯데 여수공장 전체 정기보수 생산중단",
+   "value": "2026-03-27 ~ 2026-05-27",
+   "date": "2026-03-27",
+   "status": "확정",
+   "sources": [
+    "d_lotte_shut_0327",
+    "d_lotte_shut_0526"
+   ],
+   "display": "2026년 3월 27일 ~ 5월 27일"
+  },
+  {
+   "id": "dec2025_plan_257",
+   "chapter": 7,
+   "label": "2025-12 여수 제출 조합(당시)",
+   "value": "최소 257만",
+   "unit": "톤",
+   "date": "2025-12-23",
+   "status": "보도",
+   "sources": [
+    "n_tf_251223"
+   ],
+   "display": "최소 257만 톤"
+  },
+  {
+   "id": "labor_absent_in_filings",
+   "chapter": 8,
+   "label": "12/10 공시의 고용 문구",
+   "value": "없음",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_lotte_1210",
+    "d_hws_acq_1210",
+    "d_hws_inv_1210",
+    "d_dl_acq_1210",
+    "d_dl_inv_1210"
+   ]
+  },
+  {
+   "id": "succession_all_hk",
+   "chapter": 8,
+   "label": "기존 직원 전원 승계 방침",
+   "value": "여천NCC와 롯데케미칼 기존 직원은 합작법인이 전원 승계할 방침",
+   "date": "2026-03-09",
+   "status": "보도",
+   "sources": [
+    "n_hk_260309"
+   ],
+   "display": "기존 직원은 합작법인이 전원 승계할 방침",
+   "noteUser": "발언 주체가 적혀 있지 않고 이후 공식 확인이 없다."
+  },
+  {
+   "id": "no_forced_restructuring",
+   "chapter": 8,
+   "label": "3공장 폐쇄 관련 인위적 구조조정 없음",
+   "value": "인위적인 인력 구조조정은 하지 않기로",
+   "date": "2025-12-14",
+   "status": "보도",
+   "sources": [
+    "n_hk_251214"
+   ]
+  },
+  {
+   "id": "lotte_staffing_after_split",
+   "chapter": 8,
+   "label": "롯데 인력 배치 검토 시점",
+   "value": "\"인력 배치는 향후 분할 이후에 검토될 부분\"",
+   "date": "2026-12-10",
+   "status": "보도",
+   "sources": [
+    "n_youth_261210"
+   ],
+   "noteUser": "익명의 롯데케미칼 관계자 발언이다."
+  },
+  {
+   "id": "support_staff_not_discussed",
+   "chapter": 8,
+   "label": "신설법인 지원부서 인력 논의",
+   "value": "논의 안 됨(7월 시점)",
+   "date": "2026-07-02",
+   "status": "보도",
+   "sources": [
+    "n_dealsite_260702"
+   ],
+   "display": "논의 안 됨(2026년 7월 시점)"
+  },
+  {
+   "id": "employment_plan_unknown",
+   "chapter": 8,
+   "label": "구체적 고용 유지 방안",
+   "value": "알려지지 않음",
+   "date": "2026-12-07",
+   "status": "보도",
+   "sources": [
+    "n_dbltv_261207"
+   ]
+  },
+  {
+   "id": "wage_welfare_issue",
+   "chapter": 8,
+   "label": "임금·복지 체계 조정과 고용승계",
+   "value": "사업 재편의 주요 난제로 꼽힘",
+   "date": "2026-11-27",
+   "status": "보도",
+   "sources": [
+    "n_newsis_261127"
+   ]
+  },
+  {
+   "id": "reassign_first_dealsite",
+   "chapter": 8,
+   "label": "여천NCC 구조조정 방식(예상)",
+   "value": "인력 재배치 최우선, 희망퇴직 고려, 정리해고는 최후 수단",
+   "date": "2026-01-15",
+   "status": "보도",
+   "sources": [
+    "n_dealsite_260115"
+   ]
+  },
+  {
+   "id": "plant3_daywork_160",
+   "chapter": 8,
+   "label": "3공장 인력 일근제 전환",
+   "value": 160,
+   "unit": "명",
+   "date": "2025-12-01",
+   "status": "보도",
+   "sources": [
+    "n_daum_251201"
+   ],
+   "display": "160명"
+  },
+  {
+   "id": "lotte_employees_2025",
+   "chapter": 8,
+   "label": "롯데케미칼 직원 수 2025년 말",
+   "value": 4349,
+   "unit": "명",
+   "date": "2025-12-31",
+   "status": "확정",
+   "sources": [
+    "d_lotte_ar2025"
+   ],
+   "display": "4,349명",
+   "noteUser": "여수공장만의 인원은 공시에 없다."
+  },
+  {
+   "id": "lotte_employees_q3",
+   "chapter": 8,
+   "label": "롯데케미칼 직원 수 2026-09-30",
+   "value": 3439,
+   "unit": "명",
+   "date": "2026-09-30",
+   "status": "확정",
+   "sources": [
+    "d_lotte_q3"
+   ],
+   "display": "3,439명(2026년 9월 말)",
+   "noteUser": "여수공장만의 인원은 공시에 없다."
+  },
+  {
+   "id": "union_conditions_ftc",
+   "chapter": 8,
+   "label": "노동계 요구",
+   "value": "공정위 기업결합 심사 때 고용 유지·하청 고용 보호 조건 부과, 4자 거버넌스",
+   "date": "2026-04-07",
+   "status": "보도",
+   "sources": [
+    "n_dt_260407",
+    "n_etoday_260318",
+    "n_union_251224"
+   ]
+  },
+  {
+   "id": "union_may16",
+   "chapter": 8,
+   "label": "화섬식품노조 여수 결의대회",
+   "value": "2026-05-16",
+   "date": "2026-05-16",
+   "status": "보도",
+   "sources": [
+    "n_ws_260519"
+   ],
+   "display": "2026년 5월 16일"
+  },
+  {
+   "id": "yeosu_emp_zone_ext",
+   "chapter": 8,
+   "label": "여수 고용위기 선제대응지역 연장",
+   "value": "2025-08-28 ~ 2027-08-27",
+   "date": "2026-08-25",
+   "status": "확정",
+   "sources": [
+    "g_moel_260825"
+   ],
+   "display": "2025년 8월 28일 ~ 2027년 8월 27일"
+  },
+  {
+   "id": "law_labor_items",
+   "chapter": 8,
+   "label": "기업활력법상 노사 관련 조항",
+   "value": "계획서에 \"노사협의 및 고용조정 등에 관한 사항\" 포함(제9조), 승인 시 \"근로자의 이익을 부당하게 침해하는지\" 고려 가능(제10조)",
+   "status": "확정",
+   "sources": [
+    "l_vitality_act"
+   ]
+  },
+  {
+   "id": "yeosu_local_asks",
+   "chapter": 8,
+   "label": "여수시·여수상의 요구",
+   "value": "생산·가동률·고용 지표에 연동한 고용안정 지원체계 등",
+   "date": "2026-07-26",
+   "status": "보도",
+   "sources": [
+    "n_newsis_260726"
+   ]
+  },
+  {
+   "id": "lotte_illegal_dispatch",
+   "chapter": 8,
+   "label": "롯데케미칼 하청 불법파견 2심",
+   "value": 34,
+   "unit": "명",
+   "date": "2026-08-27",
+   "status": "보도",
+   "sources": [
+    "n_sbs_260901"
+   ],
+   "display": "34명"
+  },
+  {
+   "id": "daesan_succession_100",
+   "chapter": 8,
+   "label": "대산: 고용 승계",
+   "value": "100% 고용 승계, 인위적 구조조정 없이 근로관계 그대로 승계",
+   "date": "2026-04-12",
+   "status": "보도",
+   "sources": [
+    "n_mt_260412",
+    "n_asiae_260413",
+    "n_mtn_260601",
+    "n_inews_260524"
+   ],
+   "display": "고용 100% 승계",
+   "noteUser": "롯데케미칼 임직원 설명회 내용을 전한 보도다."
+  },
+  {
+   "id": "daesan_treatment_basis",
+   "chapter": 8,
+   "label": "대산: 처우 기준",
+   "value": "급여·수당·복리후생·승진 체계 롯데케미칼 기준 유지, 연차·근속 인정",
+   "date": "2026-04-12",
+   "status": "보도",
+   "sources": [
+    "n_mt_260412",
+    "n_asiae_260413"
+   ],
+   "display": "롯데케미칼 기준 처우 유지와 연차·근속 인정",
+   "noteUser": "유지 기간은 어느 기사에도 없다."
+  },
+  {
+   "id": "daesan_transfer_path",
+   "chapter": 8,
+   "label": "대산: 소속 이동 경로",
+   "value": "6/1 분할법인 롯데대산석화 → 9/1 합작법인 편입",
+   "date": "2026-04-12",
+   "status": "보도",
+   "sources": [
+    "n_mt_260412"
+   ],
+   "display": "분할법인 롯데대산석화를 거쳐 합작법인으로"
+  },
+  {
+   "id": "daesan_headcount_724",
+   "chapter": 8,
+   "label": "대산: 롯데대산석화 임직원",
+   "value": 724,
+   "unit": "명",
+   "date": "2026-06-02",
+   "status": "확정",
+   "sources": [
+    "d_hdc_merger_0610"
+   ],
+   "display": "724명"
+  },
+  {
+   "id": "daesan_seoul_office",
+   "chapter": 8,
+   "label": "대산: 서울 근무자",
+   "value": "강남구 도곡동 사무실 이전 검토",
+   "date": "2026-04-12",
+   "status": "보도",
+   "sources": [
+    "n_mt_260412",
+    "n_asiae_260413"
+   ]
+  },
+  {
+   "id": "daesan_hiring",
+   "chapter": 8,
+   "label": "H&L 신입 공채",
+   "value": "경영관리직·전문직 각 두 자릿수, 근무지 서울사무소·대산사업장",
+   "date": "2026-10-21",
+   "status": "보도",
+   "sources": [
+    "n_etoday_261021"
+   ]
+  },
+  {
+   "id": "ftc_personnel_rule_daesan",
+   "chapter": 8,
+   "label": "대산 시정조치: 인사 제한",
+   "value": "임직원 겸임 금지, H&L→롯데 복귀 임직원 1년간 LDPE·EVA 부서 배치·파견 제한",
+   "date": "2026-08-20",
+   "status": "보도",
+   "sources": [
+    "n_herald_260820",
+    "n_ind_260820",
+    "n_inews_260820"
+   ],
+   "display": "임직원 겸임 금지와 롯데 복귀 임직원 LDPE·EVA 부서 배치 1년 제한",
+   "noteUser": "공정위 발표를 기사로 확인했고 원문은 보지 못했다."
+  },
+  {
+   "id": "daesan_approval_date",
+   "chapter": 8,
+   "label": "대산 1호 사업재편 승인",
+   "value": "2026-02-23",
+   "date": "2026-02-23",
+   "status": "확정",
+   "sources": [
+    "g_motir_260225",
+    "d_lotte_0225"
+   ],
+   "display": "2026년 2월 23일"
+  },
+  {
+   "id": "daesan_structure",
+   "chapter": 8,
+   "label": "대산 1호 구조",
+   "value": "HD현대케미칼이 롯데대산석화(롯데 대산공장 물적분할)를 흡수합병",
+   "status": "확정",
+   "sources": [
+    "d_hdc_merger_0610",
+    "d_hdc_merger_0615"
+   ]
+  },
+  {
+   "id": "daesan_parties",
+   "chapter": 8,
+   "label": "대산 1호 참여사 수",
+   "value": 2,
+   "unit": "개사",
+   "status": "확정",
+   "sources": [
+    "d_hdc_merger_0610"
+   ],
+   "display": "2개사"
+  },
+  {
+   "id": "yeosu_parties",
+   "chapter": 8,
+   "label": "여수 1호 최종 주주 수",
+   "value": 3,
+   "unit": "개사",
+   "status": "확정",
+   "sources": [
+    "d_lotte_1210",
+    "d_hws_acq_1210"
+   ],
+   "display": "3개사"
+  },
+  {
+   "id": "daesan_final_stake",
+   "chapter": 8,
+   "label": "대산 1호 최종 지분",
+   "value": "HD현대오일뱅크 50 / 롯데케미칼 50",
+   "unit": "%",
+   "status": "확정",
+   "sources": [
+    "d_hdc_merger_0610"
+   ],
+   "display": "HD현대오일뱅크·롯데케미칼 각 50%"
+  },
+  {
+   "id": "daesan_capital_each",
+   "chapter": 8,
+   "label": "대산 1호 회사별 출자(유상증자 참여)",
+   "value": 6000,
+   "unit": "억원",
+   "date": "2026-09-22",
+   "status": "확정",
+   "sources": [
+    "d_hl_rights_0923"
+   ],
+   "display": "6,000억원"
+  },
+  {
+   "id": "daesan_rights_total",
+   "chapter": 8,
+   "label": "대산 1호 유상증자 합계",
+   "value": 12000,
+   "unit": "억원",
+   "date": "2026-09-22",
+   "status": "확정",
+   "sources": [
+    "d_hl_rights_0923"
+   ],
+   "display": "1조 2,000억원"
+  },
+  {
+   "id": "daesan_cut_timing",
+   "chapter": 8,
+   "label": "대산 감축 실행 시점",
+   "value": "보도 엇갈림: 출범과 동시에 중단(H&L 관계자) / 3년 단계적, 일정 미공개(데일리안)",
+   "status": "보도",
+   "sources": [
+    "n_kuki_261110",
+    "n_dailian_260901"
+   ],
+   "noteUser": "중단 시점은 매체마다 말이 다르다."
+  },
+  {
+   "id": "daesan_gov_support",
+   "chapter": 8,
+   "label": "대산 1호 정부 지원",
+   "value": "2.1조원 이상",
+   "date": "2026-02-25",
+   "status": "확정",
+   "sources": [
+    "g_motir_260225"
+   ]
+  },
+  {
+   "id": "daesan_fin_support",
+   "chapter": 8,
+   "label": "대산 1호 금융 지원",
+   "value": "신규자금 최대 1조원 + 영구채 전환 최대 1조원",
+   "date": "2026-02-25",
+   "status": "확정",
+   "sources": [
+    "g_fsc_260225"
+   ]
+  },
+  {
+   "id": "daesan_deferral_until",
+   "chapter": 8,
+   "label": "대산 1호 상환유예 기한",
+   "value": "2029년 3월(사업재편 기간 끝)",
+   "status": "보도",
+   "sources": [
+    "n_ftoday_260909"
+   ]
+  },
+  {
+   "id": "daesan_launch_date",
+   "chapter": 8,
+   "label": "대산 H&L어드밴스드 합병기일(출범)",
+   "value": "2026-09-01",
+   "date": "2026-09-01",
+   "status": "확정",
+   "sources": [
+    "d_hl_q3"
+   ],
+   "display": "2026년 9월 1일"
+  },
+  {
+   "id": "daesan_ceo",
+   "chapter": 8,
+   "label": "H&L어드밴스드 대표이사",
+   "value": "공동대표 조남수·천양식",
+   "status": "확정",
+   "sources": [
+    "d_hl_q3"
+   ]
+  },
+  {
+   "id": "daesan_name",
+   "chapter": 8,
+   "label": "대산 합작사 사명",
+   "value": "에이치앤엘어드밴스드",
+   "status": "확정",
+   "sources": [
+    "d_hl_q3"
+   ]
+  },
+  {
+   "id": "daesan_board",
+   "chapter": 8,
+   "label": "H&L어드밴스드 이사회",
+   "value": "사내이사 2·기타비상무이사 2(동수), 감사 2",
+   "status": "확정",
+   "sources": [
+    "d_hl_q3"
+   ]
+  },
+  {
+   "id": "daesan_hd_staff",
+   "chapter": 8,
+   "label": "대산: HD현대 측 인력",
+   "value": "본사 소속 유지·파견",
+   "status": "보도",
+   "sources": [
+    "n_newsway_260402"
+   ]
+  },
+  {
+   "id": "daesan_debt_transfer",
+   "chapter": 8,
+   "label": "대산: 합작사로 옮긴 차입금",
+   "value": 16000,
+   "unit": "억원",
+   "status": "보도",
+   "sources": [
+    "n_ftoday_260909"
+   ],
+   "display": "약 1조 6,000억원"
+  },
+  {
+   "id": "gate_court",
+   "chapter": 9,
+   "label": "관문: 현물출자 법원 인가",
+   "value": "필요",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210",
+    "d_dl_acq_1210",
+    "d_lotte_1210"
+   ],
+   "short": "법원 인가"
+  },
+  {
+   "id": "gate_merger_filing",
+   "chapter": 9,
+   "label": "관문: 국내외 기업결합신고 승인",
+   "value": "필요",
+   "status": "확정",
+   "sources": [
+    "d_hws_acq_1210",
+    "d_dl_acq_1210"
+   ],
+   "short": "공정위"
+  },
+  {
+   "id": "ftc_formal_filing_status",
+   "chapter": 9,
+   "label": "여수 1호 공정위 정식 신고",
+   "value": "12/2 기준 없음(임의적 사전심사 단계)",
+   "date": "2026-12-02",
+   "status": "보도",
+   "sources": [
+    "n_invest_261202"
+   ],
+   "noteUser": "투자업계 전언이다."
+  },
+  {
+   "id": "petro_act_art8",
+   "chapter": 9,
+   "label": "특별법 기업결합 심사 특례",
+   "value": "신고일부터 30일 이내 심사(60일 범위 연장 가능)",
+   "date": "2026-04-21 시행",
+   "status": "확정",
+   "sources": [
+    "l_petro_act"
+   ]
+  },
+  {
+   "id": "vitality_art9_6",
+   "chapter": 9,
+   "label": "기업활력법 제9조 6항",
+   "value": "계획에 기업결합신고서류 포함 시 계획 접수일을 신고일로 봄",
+   "status": "확정",
+   "sources": [
+    "l_vitality_act"
+   ]
+  },
+  {
+   "id": "vitality_art20",
+   "chapter": 9,
+   "label": "기업활력법 주식매수청구 특례",
+   "value": "결의일부터 10일 이내 청구, 승인기업은 6개월(상장사 3개월) 내 매수",
+   "status": "확정",
+   "sources": [
+    "l_vitality_act"
+   ]
+  },
+  {
+   "id": "daesan_ftc_report_0715",
+   "chapter": 9,
+   "label": "대산 1호 공정위 심사보고서 송부",
+   "value": "2026-07-15",
+   "date": "2026-07-15",
+   "status": "확정",
+   "sources": [
+    "g_ftc_260715"
+   ],
+   "display": "2026년 7월 15일"
+  },
+  {
+   "id": "daesan_ftc_decision",
+   "chapter": 9,
+   "label": "대산 1호 공정위 조건부 승인",
+   "value": "2026-08-20",
+   "date": "2026-08-20",
+   "status": "보도",
+   "sources": [
+    "n_herald_260820",
+    "n_newstomato_260820",
+    "n_ind_260820"
+   ],
+   "display": "2026년 8월 20일",
+   "noteUser": "공정위 발표를 기사로 확인했고 원문은 보지 못했다."
+  },
+  {
+   "id": "daesan_ftc_term",
+   "chapter": 9,
+   "label": "대산 시정조치 기간",
+   "value": 5,
+   "unit": "년",
+   "date": "2026-08-20",
+   "status": "보도",
+   "sources": [
+    "n_ind_260820",
+    "n_herald_260820"
+   ],
+   "display": "5년"
+  },
+  {
+   "id": "daesan_ftc_price",
+   "chapter": 9,
+   "label": "대산 시정조치: 가격",
+   "value": "국내 가격 변동률을 직전 3개월 수출가격 변동률에 연동",
+   "date": "2026-08-20",
+   "status": "보도",
+   "sources": [
+    "n_herald_260820",
+    "n_ind_260820"
+   ]
+  },
+  {
+   "id": "daesan_ftc_supply",
+   "chapter": 9,
+   "label": "대산 시정조치: 공급",
+   "value": "결합 당시 생산 중 모든 그레이드, 국내 수요 요청 물량 공급",
+   "date": "2026-08-20",
+   "status": "보도",
+   "sources": [
+    "n_herald_260820"
+   ]
+  },
+  {
+   "id": "daesan_ftc_info",
+   "chapter": 9,
+   "label": "대산 시정조치: 정보",
+   "value": "가격·수량·원가·재고 등 경쟁민감정보 공유 금지, 방화벽",
+   "date": "2026-08-20",
+   "status": "보도",
+   "sources": [
+    "n_herald_260820",
+    "n_inews_260820"
+   ],
+   "noteUser": "범위 서술이 매체마다 다르다."
+  },
+  {
+   "id": "daesan_ftc_share",
+   "chapter": 9,
+   "label": "대산 우려 시장 점유율(3사 합산, 판매량)",
+   "value": "LDPE 82 / EVA 95",
+   "unit": "%",
+   "date": "2026-08-20",
+   "status": "보도",
+   "sources": [
+    "n_herald_260820",
+    "n_ind_260820"
+   ],
+   "display": "LDPE 82% / EVA 95%",
+   "noteUser": "일부 문장은 다른 표현을 썼다."
+  },
+  {
+   "id": "ftc_yeosu_link",
+   "chapter": 9,
+   "label": "공정위의 여수 1호 언급",
+   "value": "롯데가 대산 50%·여천NCC 3분의 1 보유 시 경쟁사 간 지분 연결, 후속 결합 면밀 검토",
+   "date": "2026-08-20",
+   "status": "보도",
+   "sources": [
+    "n_newstomato_260820",
+    "n_mtn_260821",
+    "n_dailian_260821"
+   ],
+   "noteUser": "공정위 국장 발언을 전한 보도다."
+  },
+  {
+   "id": "daesan_split_buyback",
+   "chapter": 9,
+   "label": "대산 분할 때 주식매수청구 예정가",
+   "value": 81130,
+   "unit": "원",
+   "date": "2026-03-26",
+   "status": "확정",
+   "sources": [
+    "d_lotte_split_0326"
+   ],
+   "display": "81,130원"
+  },
+  {
+   "id": "daesan_split_vote",
+   "chapter": 9,
+   "label": "대산 분할 임시주총 찬성률",
+   "value": 69.6,
+   "unit": "%",
+   "date": "2026-04-30",
+   "status": "확정",
+   "sources": [
+    "d_lotte_egm_0430",
+    "d_lotte_q3"
+   ],
+   "display": "69.6%"
+  },
+  {
+   "id": "lotte_rating_nice",
+   "chapter": 9,
+   "label": "롯데케미칼 신용등급(NICE)",
+   "value": "AA-(부정적) → A+(안정적)",
+   "date": "2026-11-27",
+   "status": "보도",
+   "sources": [
+    "n_segye_261128"
+   ],
+   "noteUser": "평가사 원문은 확인하지 못한 기사 기준이다.",
+   "short": "신용등급"
+  },
+  {
+   "id": "lotte_rating_kis_kr",
+   "chapter": 9,
+   "label": "롯데케미칼 신용등급(한신평·한기평)",
+   "value": "동일 수준으로 하향",
+   "date": "2026-12-01",
+   "status": "보도",
+   "sources": [
+    "n_imaeil_261203"
+   ]
+  },
+  {
+   "id": "lotte_rating_trigger",
+   "chapter": 9,
+   "label": "등급 A 이하 시 조건",
+   "value": "기한이익상실 사유 1조8,825억, 추가 담보 3조6,322억",
+   "unit": "원",
+   "date": "2026-12-03",
+   "status": "보도",
+   "sources": [
+    "n_imaeil_261203"
+   ],
+   "display": "기한이익상실 사유 1조 8,825억원, 추가 담보 3조 6,322억원",
+   "noteUser": "한신평 자료를 바탕으로 한 매일신문 보도다."
+  },
+  {
+   "id": "lotte_net_debt_q3",
+   "chapter": 9,
+   "label": "롯데케미칼 연결 순차입금",
+   "value": 65724,
+   "unit": "억원",
+   "date": "2026-09-30",
+   "status": "보도",
+   "sources": [
+    "n_segye_261128",
+    "n_imaeil_261203"
+   ],
+   "display": "6조 5,724억원",
+   "noteUser": "NICE와 한신평 기준 숫자가 다르다."
+  },
+  {
+   "id": "lotte_q3_2026",
+   "chapter": 9,
+   "label": "롯데케미칼 3분기 연결",
+   "value": "매출 5,395,112,478,907 / 영업이익 -281,389,730,473 / 당기순이익 -289,792,574,268",
+   "unit": "원",
+   "date": "2026-07~09",
+   "status": "확정",
+   "sources": [
+    "d_lotte_q3"
+   ],
+   "display": "2026년 3분기 매출 5조 3,951억원 / 영업이익 -2,814억원 / 당기순이익 -2,898억원"
+  },
+  {
+   "id": "lotte_h1_2026",
+   "chapter": 9,
+   "label": "롯데케미칼 2026 상반기 영업이익",
+   "value": 1836,
+   "unit": "억원",
+   "date": "2026-06-30",
+   "status": "보도",
+   "sources": [
+    "n_mt_261106"
+   ],
+   "display": "1,836억원"
+  },
+  {
+   "id": "lotte_basic_chem_share",
+   "chapter": 9,
+   "label": "롯데케미칼 기초화학 매출 비중",
+   "value": 68.5,
+   "unit": "%",
+   "date": "2026-09-30",
+   "status": "확정",
+   "sources": [
+    "d_lotte_q3"
+   ],
+   "display": "68.5%"
+  },
+  {
+   "id": "lotte_hl_guarantee",
+   "chapter": 9,
+   "label": "롯데의 H&L 채무보증(대산 선례)",
+   "value": 5000,
+   "unit": "억원",
+   "date": "2026-11-20",
+   "status": "확정",
+   "sources": [
+    "d_lotte_guar_1208",
+    "d_hl_perp_1124"
+   ],
+   "display": "5,000억원",
+   "noteUser": "H&L 신종자본증권 채무에 대한 보증이다.",
+   "short": "H&L 보증"
+  },
+  {
+   "id": "kis_comment",
+   "chapter": 9,
+   "label": "한신평 코멘트",
+   "value": "통합법인 채무에 보증·자금보충 시 연결 차입금 감소 효과 제한, 부진 시 지분법손실 확대 가능",
+   "date": "2026-07-22",
+   "status": "보도",
+   "sources": [
+    "n_fn_260722b"
+   ]
+  },
+  {
+   "id": "chem_policy",
+   "chapter": 9,
+   "label": "정부 「화학산업 생태계 종합지원대책」 마련",
+   "value": "발표 예정",
+   "date": "2026-11-23",
+   "status": "확정",
+   "sources": [
+    "g_motir_261123"
+   ]
+  },
+  {
+   "id": "yeosu2_status",
+   "chapter": 9,
+   "label": "여수 2호(LG화학·GS칼텍스)",
+   "value": "합작 검토 중",
+   "date": "2026-12-07",
+   "status": "보도",
+   "sources": [
+    "n_mtn_261207"
+   ]
+  },
+  {
+   "id": "petro_act_promulgated",
+   "chapter": 9,
+   "label": "석유화학 특별법 공포일",
+   "value": "2025-12-30",
+   "date": "2025-12-30",
+   "status": "확정",
+   "sources": [
+    "l_petro_act"
+   ],
+   "display": "2025년 12월 30일"
+  },
+  {
+   "id": "petro_act_effective",
+   "chapter": 9,
+   "label": "석유화학 특별법 시행일",
+   "value": "2026-04-21",
+   "date": "2026-04-21",
+   "status": "확정",
+   "sources": [
+    "l_petro_act"
+   ],
+   "display": "2026년 4월 21일"
+  },
+  {
+   "id": "filing_count_1210",
+   "chapter": 10,
+   "label": "12/10 여수 1호 관련 공시 수(확인분)",
+   "value": 12,
+   "unit": "건",
+   "date": "2026-12-10",
+   "status": "확정",
+   "sources": [
+    "d_lotte_1210",
+    "d_hws_acq_1210",
+    "d_hws_inv_1210",
+    "d_dl_acq_1210",
+    "d_dl_inv_1210",
+    "d_dl_guar_1210",
+    "d_dl_optr_1210",
+    "d_dlc_acq_1210",
+    "d_dlc_optr_1210",
+    "d_dlc_disp_1210",
+    "d_yncc_bond_1210",
+    "d_lholdings_1210"
+   ],
+   "display": "12건"
+  },
+  {
+   "id": "yncc_acq_people",
+   "chapter": 8,
+   "label": "여천NCC 영업양수 대상: 한화·DL 사업의 인력",
+   "value": "인력 등 양수",
+   "date": "2026-12-11",
+   "status": "확정",
+   "sources": [
+    "d_yncc_acq_hanwha_1211",
+    "d_yncc_acq_dl_1211"
+   ],
+   "noteUser": "한화·DL 사업에 관한 문구다. 롯데케미칼 직원 이야기는 아니다.",
+   "short": "인력 양수"
+  },
+  {
+   "id": "yncc_acq_date",
+   "chapter": 8,
+   "label": "한화·DL 사업 양수 기준일(예정)",
+   "value": "2027-03-31",
+   "date": "2027-03-31",
+   "status": "확정",
+   "sources": [
+    "d_yncc_acq_hanwha_1211",
+    "d_yncc_acq_dl_1211"
+   ],
+   "display": "2027년 3월 31일",
+   "noteUser": "거래를 마치는 예정일이다. 인허가 사정에 따라 바뀔 수 있다.",
+   "short": "양수 기준일"
+  },
+  {
+   "id": "labor_pact_1217",
+   "chapter": 8,
+   "label": "석유화학 지역 고용 노사정 합의(중간 합의)",
+   "value": "2026-12-17",
+   "date": "2026-12-17",
+   "status": "보도",
+   "sources": [
+    "n_yna_261217",
+    "n_fn_261217"
+   ],
+   "display": "2026년 12월 17일",
+   "noteUser": "협력업체·플랜트·화물 노동자 지원이 중심인 중간 합의다.",
+   "short": "노사정 합의"
+  },
+  {
+   "id": "labor_pact_region",
+   "chapter": 8,
+   "label": "노사정 합의의 여수 관련 내용",
+   "value": "선제대응지역 지정이 끝난 뒤에도 필요한 지원을 협의",
+   "date": "2026-12-17",
+   "status": "보도",
+   "sources": [
+    "n_yna_261217",
+    "n_fn_261217"
+   ],
+   "noteUser": "요건을 갖추면 '정의로운 전환 특별지구' 지정도 검토한다."
+  },
+  {
+   "id": "mou_1218_result",
+   "chapter": 3,
+   "label": "12/18 업무협약 체결 여부",
+   "value": null,
+   "date": "2026-12-18",
+   "status": "미정",
+   "sources": [
+    "n_etoday_261214",
+    "n_asiaa_261217"
+   ],
+   "display": "미확인",
+   "noteUser": "12월 22일까지 나온 기사와 공시에서 체결 소식을 찾지 못했다."
+  },
+  {
+   "id": "plant2_halt_kuki",
+   "chapter": 7,
+   "label": "2공장 가동 중단·출범 목표(쿠키뉴스)",
+   "value": "2027년 4월 목표",
+   "date": "2026-12-16",
+   "status": "보도",
+   "sources": [
+    "n_kuki_261216"
+   ],
+   "noteUser": "기자 서술이며 누구의 말인지는 적혀 있지 않다."
+  },
+  {
+   "id": "launch_lotte_quote_1211",
+   "chapter": 3,
+   "label": "출범 목표 시점(롯데케미칼 관계자, 12/11)",
+   "value": "2027년 상반기 목표",
+   "date": "2026-12-11",
+   "status": "보도",
+   "sources": [
+    "n_srtimes_261211"
+   ],
+   "noteUser": "롯데케미칼 관계자 말을 전한 보도다."
+  },
+  {
+   "id": "chicken_share",
+   "chapter": 1,
+   "label": "공장을 못 줄인 까닭",
+   "value": "점유율 지키려고 가동률을 못 낮췄다",
+   "date": "2025-08-21",
+   "status": "보도",
+   "sources": [
+    "n_dailian_250821"
+   ],
+   "noteUser": "데일리안 기자의 설명을 짧게 옮겼다."
+  },
+  {
+   "id": "util_h1_2025",
+   "chapter": 1,
+   "label": "국내 NCC 평균 가동률(2025년 상반기)",
+   "value": "60% 초중반대",
+   "date": "2025-08-20",
+   "status": "보도",
+   "sources": [
+    "n_viva_250820"
+   ],
+   "noteUser": "기사는 수익이 나려면 70%는 넘겨야 한다고 적었다."
+  },
+  {
+   "id": "util_after_cut",
+   "chapter": 1,
+   "label": "감축 뒤 가동률 전망",
+   "value": "80%",
+   "date": "2025-08-20",
+   "status": "보도",
+   "sources": [
+    "n_viva_250820"
+   ],
+   "noteUser": "전망이며 확정된 약속이 아니다."
+  },
+  {
+   "id": "gov_endure_quote",
+   "chapter": 1,
+   "label": "정부가 업계에 한 말",
+   "value": "버티기 전략에서 벗어",
+   "date": "2025-08-20",
+   "status": "확정",
+   "sources": [
+    "g_motir_250820"
+   ],
+   "noteUser": "원문은 '그간의 버티기 전략에서 벗어나'이다."
+  },
+  {
+   "id": "gov_free_ride",
+   "chapter": 1,
+   "label": "무임승차에 대한 정부 태도",
+   "value": "무임승차 기업에는 단호하게 대응",
+   "date": "2025-08-20",
+   "status": "확정",
+   "sources": [
+    "g_motir_250820"
+   ],
+   "noteUser": "산업부 장관이 자율협약식에서 한 말이다."
+  },
+  {
+   "id": "hd_daesan_ethylene",
+   "chapter": 1,
+   "label": "HD현대케미칼 대산 NCC",
+   "value": 85,
+   "date": "2025-11-26",
+   "status": "보도",
+   "sources": [
+    "n_newstomato_251126"
+   ],
+   "unit": "만 톤",
+   "display": "85만 톤"
+  },
+  {
+   "id": "merge_enough",
+   "chapter": 1,
+   "label": "한 공장으로 되는 까닭",
+   "value": "한쪽 NCC로도 두 회사 원료가 충분",
+   "date": "2025-11-26",
+   "status": "보도",
+   "sources": [
+    "n_newstomato_251126"
+   ],
+   "noteUser": "업계 분석을 전한 기사다. 대산 1호 이야기다."
+  },
+  {
+   "id": "merge_counter",
+   "chapter": 1,
+   "label": "통합 효과에 대한 반론",
+   "value": "원가의 약 70%가 나프타 값",
+   "date": "2025-06-18",
+   "status": "보도",
+   "sources": [
+    "n_mtn_250618"
+   ],
+   "noteUser": "나프타 값은 시장에서 정해져 다른 비용을 줄여도 수익성이 크게 나아지지 않는다는 전문가 의견이다."
+  },
+  {
+   "id": "lotte_first_plan",
+   "chapter": 1,
+   "label": "롯데케미칼의 재편안 제출",
+   "value": "업계에서 가장 먼저",
+   "date": "2025-12-31",
+   "status": "보도",
+   "sources": [
+    "n_newsis_251231"
+   ],
+   "noteUser": "정부가 정한 기한보다 한 달 앞서 대산 재편안을 냈다고 보도됐다."
+  },
+  {
+   "id": "lotte_tower_release",
+   "chapter": 1,
+   "label": "롯데월드타워 담보 해지",
+   "value": "2026년 11월",
+   "date": "2026-11-23",
+   "status": "보도",
+   "sources": [
+    "n_dealsite_261123"
+   ],
+   "noteUser": "롯데케미칼 회사채 문제로 담보로 넣은 지 2년 만이다."
+  },
+  {
+   "id": "chicken_eyes",
+   "chapter": 1,
+   "label": "회사들의 눈치 보기",
+   "value": "먼저 희생하지 않으려고 눈치를 본다",
+   "date": "2025-08-21",
+   "status": "보도",
+   "sources": [
+    "n_dailian_250821",
+    "n_viva_250820"
+   ],
+   "noteUser": "정부 대책을 비판한 업계의 말을 전한 보도다."
+  },
+  {
+   "id": "merge_saving",
+   "chapter": 1,
+   "label": "통합의 비용 절감",
+   "value": "나프타 구매비와 에너지비, 인건비가 준다",
+   "date": "2025-11-26",
+   "status": "보도",
+   "sources": [
+    "n_newstomato_251126"
+   ],
+   "noteUser": "업계 분석을 전한 기사다."
+  }
+ ],
+ "timeline": [
+  {
+   "id": "t_yncc_founded",
+   "date": "1999-12-28",
+   "label": "여천NCC 설립(한화·대림 NCC 통합)",
+   "status": "완료",
+   "factIds": [
+    "yncc_founded"
+   ],
+   "sources": [
+    "c_yncc_history"
+   ]
+  },
+  {
+   "id": "t_rights_2503",
+   "date": "2025-03-28",
+   "label": "여천NCC 주주배정 유상증자 {fact:yncc_rights_2503} 납입",
+   "status": "완료",
+   "factIds": [
+    "yncc_rights_2503"
+   ],
+   "sources": [
+    "d_yncc_rights_2503"
+   ]
+  },
+  {
+   "id": "t_crisis_zone",
+   "date": "2025-05-01",
+   "label": "여수 산업위기선제대응지역 지정",
+   "status": "완료",
+   "factIds": [
+    "yeosu_crisis_zone"
+   ],
+   "sources": [
+    "g_motir_250820"
+   ]
+  },
+  {
+   "id": "t_plant3_stop",
+   "date": "2025-08-08",
+   "label": "여천NCC 3공장 가동 정지",
+   "status": "완료",
+   "factIds": [
+    "yncc_plant3_stop"
+   ],
+   "sources": [
+    "d_yncc_ar2025"
+   ]
+  },
+  {
+   "id": "t_selfreg",
+   "date": "2025-08-20",
+   "label": "민관 자율협약, NCC {fact:selfreg_cut_target} 감축 목표",
+   "status": "완료",
+   "factIds": [
+    "selfreg_date",
+    "selfreg_cut_target"
+   ],
+   "sources": [
+    "g_motir_250820"
+   ]
+  },
+  {
+   "id": "t_loans",
+   "date": "2025-08-20",
+   "label": "주주사 긴급 대여(DL {fact:dl_loan_2508}, 한화 {fact:hanwha_loan_2508})",
+   "status": "완료",
+   "factIds": [
+    "dl_loan_2508",
+    "hanwha_loan_2508"
+   ],
+   "sources": [
+    "d_dl_loan_2508",
+    "d_yncc_rights_2511"
+   ]
+  },
+  {
+   "id": "t_conversion",
+   "date": "2025-11-26",
+   "label": "주주 대여금 {fact:yncc_loan_conversion} 출자전환",
+   "status": "완료",
+   "factIds": [
+    "yncc_loan_conversion"
+   ],
+   "sources": [
+    "d_yncc_rights_2511"
+   ]
+  },
+  {
+   "id": "t_plans_16",
+   "date": "2025-12-22",
+   "label": "{fact:plans_submitted_16} 사업재편안 제출 완료(정부 발표)",
+   "status": "완료",
+   "factIds": [
+    "plans_submitted_16"
+   ],
+   "sources": [
+    "g_motir_251222"
+   ]
+  },
+  {
+   "id": "t_petro_act",
+   "date": "2025-12-30",
+   "label": "석유화학 특별법 공포(시행 {fact:petro_act_effective})",
+   "status": "완료",
+   "factIds": [
+    "petro_act_promulgated",
+    "petro_act_effective"
+   ],
+   "sources": [
+    "l_petro_act"
+   ]
+  },
+  {
+   "id": "t_daesan_approval",
+   "date": "2026-02-23",
+   "label": "대산 1호 승인(감축 {fact:daesan_cut})",
+   "status": "완료",
+   "factIds": [
+    "daesan_approval_date",
+    "daesan_cut"
+   ],
+   "sources": [
+    "g_motir_260225"
+   ]
+  },
+  {
+   "id": "t_application",
+   "date": "2026-03-20",
+   "label": "네 회사 공동 사업재편계획 승인 심사 신청",
+   "status": "완료",
+   "factIds": [
+    "application_date"
+   ],
+   "sources": [
+    "d_lotte_0320"
+   ]
+  },
+  {
+   "id": "t_ftc_prereview",
+   "date": "2026-03-20",
+   "label": "공정위 여수 1호 사전심사 개시(보도)",
+   "status": "완료",
+   "factIds": [
+    "ftc_prereview_0320"
+   ],
+   "sources": [
+    "n_seoul_260320"
+   ],
+   "detail": "서울신문·이투데이 보도로만 확인된다."
+  },
+  {
+   "id": "t_creditor_select",
+   "date": "2026-04-03",
+   "label": "채권단, 네 회사 지원 대상 선정(보도)",
+   "status": "완료",
+   "factIds": [
+    "creditor_select_0403"
+   ],
+   "sources": [
+    "n_dt_260406"
+   ],
+   "detail": "디지털타임스 보도(채권단 관계자)"
+  },
+  {
+   "id": "t_yncc_rating",
+   "date": "2026-06-12",
+   "label": "여천NCC 회사채 등급 {fact:yncc_rating_bbb}로 하향(보도)",
+   "status": "완료",
+   "factIds": [
+    "yncc_rating_bbb"
+   ],
+   "sources": [
+    "n_bull_2606"
+   ],
+   "detail": "한신평·한기평 하향을 기사로 확인"
+  },
+  {
+   "id": "t_approval",
+   "date": "2026-07-20",
+   "label": "사업재편계획 승인(정부 심의위원회)",
+   "status": "완료",
+   "factIds": [
+    "approval_date"
+   ],
+   "sources": [
+    "g_motir_260722"
+   ]
+  },
+  {
+   "id": "t_announce",
+   "date": "2026-07-22",
+   "label": "승인 발표, 정부 지원 {fact:gov_support_total}, 산은 채권금융기관 회의",
+   "status": "완료",
+   "factIds": [
+    "approval_announce",
+    "gov_support_total",
+    "kdb_meeting_0722"
+   ],
+   "sources": [
+    "g_motir_260722",
+    "n_sat_260723"
+   ],
+   "detail": "산은 회의는 보도(토요경제)"
+  },
+  {
+   "id": "t_daesan_ftc",
+   "date": "2026-08-20",
+   "label": "공정위 대산 1호 조건부 승인(보도)",
+   "status": "완료",
+   "factIds": [
+    "daesan_ftc_decision"
+   ],
+   "sources": [
+    "n_herald_260820"
+   ],
+   "detail": "공정위 발표를 기사로 확인"
+  },
+  {
+   "id": "t_hl_launch",
+   "date": "2026-09-01",
+   "label": "대산 H&L어드밴스드 합병기일(출범)",
+   "status": "완료",
+   "factIds": [
+    "daesan_launch_date"
+   ],
+   "sources": [
+    "d_hl_q3"
+   ]
+  },
+  {
+   "id": "t_nice",
+   "date": "2026-11-27",
+   "label": "NICE신용평가, 롯데케미칼 등급 하향(보도)",
+   "status": "완료",
+   "factIds": [
+    "lotte_rating_nice"
+   ],
+   "sources": [
+    "n_segye_261128"
+   ]
+  },
+  {
+   "id": "t_kis_kr",
+   "date": "2026-12-01",
+   "label": "한신평·한기평, 롯데케미칼 등급 하향(보도)",
+   "status": "완료",
+   "factIds": [
+    "lotte_rating_kis_kr"
+   ],
+   "sources": [
+    "n_imaeil_261203"
+   ]
+  },
+  {
+   "id": "t_board",
+   "date": "2026-12-10",
+   "label": "네 회사 이사회 결의·공시, DL케미칼 임시주총 영업양도 승인",
+   "status": "완료",
+   "factIds": [
+    "board_date",
+    "dl_egm_1210"
+   ],
+   "sources": [
+    "d_lotte_1210",
+    "d_dl_optr_1210"
+   ]
+  },
+  {
+   "id": "t_yncc_acq",
+   "date": "2026-12-11",
+   "label": "여천NCC, 한화·DL 사업 영업양수 공시(인력 포함)",
+   "status": "완료",
+   "factIds": [
+    "yncc_acq_people",
+    "yncc_acq_date"
+   ],
+   "sources": [
+    "d_yncc_acq_hanwha_1211",
+    "d_yncc_acq_dl_1211"
+   ],
+   "detail": "롯데케미칼 인력에 관한 문구는 아니다"
+  },
+  {
+   "id": "t_labor_pact",
+   "date": "2026-12-17",
+   "label": "석유화학 지역 고용 노사정 합의(중간)",
+   "status": "완료",
+   "factIds": [
+    "labor_pact_1217",
+    "labor_pact_region"
+   ],
+   "sources": [
+    "n_yna_261217",
+    "n_fn_261217"
+   ]
+  },
+  {
+   "id": "t_mou",
+   "date": "2026-12-18",
+   "label": "업무협약(MOU) 예정일(보도), 체결 여부 미확인",
+   "status": "미정",
+   "factIds": [
+    "mou_1218",
+    "mou_1218_result"
+   ],
+   "sources": [
+    "n_hk_261206"
+   ],
+   "detail": "12월 22일까지 나온 기사와 공시에서 체결 소식을 찾지 못했다."
+  },
+  {
+   "id": "t_dl_guar",
+   "date": "2026-12-18",
+   "label": "DL케미칼 채무보증 기간 시작",
+   "status": "예정",
+   "factIds": [
+    "dl_guar_start"
+   ],
+   "sources": [
+    "d_dl_guar_1210"
+   ]
+  },
+  {
+   "id": "t_cash",
+   "date": "2027-01-31",
+   "label": "한화·DL 현금출자 각 {fact:hanwha_cash}",
+   "status": "예정",
+   "factIds": [
+    "cash_contrib_date",
+    "hanwha_cash",
+    "dl_cash"
+   ],
+   "sources": [
+    "d_hws_acq_1210"
+   ],
+   "detail": "공시상 예정일"
+  },
+  {
+   "id": "t_inkind",
+   "date": "2027-03-31",
+   "label": "현물출자·신주 취득",
+   "status": "예정",
+   "factIds": [
+    "inkind_date"
+   ],
+   "sources": [
+    "d_hws_acq_1210"
+   ],
+   "detail": "법원 인가·기업결합 승인에 따라 바뀔 수 있음(공시)"
+  },
+  {
+   "id": "t_lotte_split",
+   "date": null,
+   "label": "롯데 여수사업 물적분할 별도 이사회",
+   "status": "미정",
+   "factIds": [
+    "lotte_split_board_date"
+   ],
+   "sources": [
+    "d_lotte_1210"
+   ],
+   "detail": "현물출자 법원 인가와 총괄계약 조건 충족 뒤(공시)"
+  },
+  {
+   "id": "t_ftc_yeosu",
+   "date": null,
+   "label": "공정위 여수 1호 심사 결과",
+   "status": "미정",
+   "factIds": [
+    "ftc_formal_filing_status"
+   ],
+   "sources": [
+    "n_invest_261202"
+   ]
+  },
+  {
+   "id": "t_plant2",
+   "date": null,
+   "label": "여천NCC 2공장 가동 중단",
+   "status": "미정",
+   "factIds": [
+    "plant2_halt_date"
+   ],
+   "sources": [
+    "g_motir_260722"
+   ]
+  },
+  {
+   "id": "t_launch",
+   "date": null,
+   "label": "합병 완료·통합법인 출범",
+   "status": "미정",
+   "factIds": [
+    "merger_date",
+    "launch_date",
+    "launch_target_reported"
+   ],
+   "sources": [
+    "d_lotte_1210"
+   ],
+   "detail": "보도상 목표는 {fact:launch_target_reported}. 공시에는 날짜 없음"
+  },
+  {
+   "id": "t_emp_zone_end",
+   "date": "2027-08-27",
+   "label": "여수 고용위기 선제대응지역 지정 종료",
+   "status": "예정",
+   "factIds": [
+    "yeosu_emp_zone_ext"
+   ],
+   "sources": [
+    "g_moel_260825"
+   ]
+  }
+ ],
+ "entities": [
+  {
+   "id": "lotte",
+   "name": "롯데케미칼",
+   "short": "롯데",
+   "kind": "shareholder",
+   "tone": "a"
+  },
+  {
+   "id": "hanwha",
+   "name": "한화솔루션",
+   "short": "한화",
+   "kind": "shareholder",
+   "tone": "b"
+  },
+  {
+   "id": "dl",
+   "name": "DL케미칼",
+   "short": "DL",
+   "kind": "shareholder",
+   "tone": "c"
+  },
+  {
+   "id": "yncc",
+   "name": "여천NCC",
+   "short": "여천NCC",
+   "kind": "target",
+   "tone": "ink"
+  },
+  {
+   "id": "lotte_newco",
+   "name": "롯데케미칼 여수사업 분할신설회사",
+   "short": "분할신설회사",
+   "kind": "newco",
+   "tone": "a"
+  },
+  {
+   "id": "creditors",
+   "name": "채권단(산업은행 등)",
+   "short": "채권단",
+   "kind": "creditor",
+   "tone": "muted"
+  },
+  {
+   "id": "gov",
+   "name": "정부(산업통상부)",
+   "short": "정부",
+   "kind": "gov",
+   "tone": "muted"
+  }
+ ],
+ "steps": [
+  {
+   "n": 0,
+   "label": "지금",
+   "short": "지금",
+   "title": "한화와 DL이 나눠 갖는 여천NCC",
+   "body": "지금 여천NCC 지분은 {fact:stake_now}이다. 롯데케미칼 여수사업은 아직 롯데케미칼 안에 있다.",
+   "moves": [],
+   "equity": {
+    "hanwha": 50,
+    "dl": 50
+   },
+   "equityFactIds": [
+    "stake_now"
+   ],
+   "factIds": [],
+   "slots": [
+    {
+     "slot": "base",
+     "in": "yncc",
+     "label": "여천NCC 기존 사업(여수 NCC)",
+     "short": "기존 사업"
+    },
+    {
+     "slot": "hanwha_inkind",
+     "in": "hanwha",
+     "label": "한화 여수 PE·석유수지 사업",
+     "short": "PE·석유수지",
+     "factId": "hanwha_inkind"
+    },
+    {
+     "slot": "dl_inkind",
+     "in": "dl",
+     "label": "DL PE 사업부문",
+     "short": "PE 사업",
+     "factId": "dl_inkind"
+    },
+    {
+     "slot": "lotte_yeosu",
+     "in": "lotte",
+     "label": "롯데 여수사업(NCC·PE·PP)",
+     "short": "여수사업",
+     "factId": "lotte_split_amount"
+    },
+    {
+     "slot": "cash",
+     "in": null,
+     "label": "현금(시장성 차입금 상환)",
+     "short": "현금",
+     "factId": "cash_total"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "label": "출자",
+   "short": "출자",
+   "title": "한화·DL이 여천NCC에 돈과 사업을 넣는다",
+   "body": "한화솔루션은 현금 {fact:hanwha_cash}과 현물 {fact:hanwha_inkind}, DL케미칼은 현금 {fact:dl_cash}과 현물 {fact:dl_inkind}을 넣고 여천NCC 신주를 받는다. 현금은 {fact:cash_contrib_date}, 현물은 {fact:inkind_date}에 넣을 예정이다. 두 회사가 같은 수의 신주를 받으므로 지분은 {fact:stake_after_contrib} 그대로다.",
+   "moves": [
+    {
+     "from": "hanwha",
+     "to": "yncc",
+     "what": "cash",
+     "factId": "hanwha_cash",
+     "slot": "cash"
+    },
+    {
+     "from": "hanwha",
+     "to": "yncc",
+     "what": "inkind",
+     "factId": "hanwha_inkind",
+     "slot": "hanwha_inkind"
+    },
+    {
+     "from": "dl",
+     "to": "yncc",
+     "what": "cash",
+     "factId": "dl_cash",
+     "slot": "cash"
+    },
+    {
+     "from": "dl",
+     "to": "yncc",
+     "what": "inkind",
+     "factId": "dl_inkind",
+     "slot": "dl_inkind"
+    }
+   ],
+   "equity": {
+    "hanwha": 50,
+    "dl": 50
+   },
+   "equityFactIds": [
+    "stake_after_contrib"
+   ],
+   "factIds": [
+    "cash_contrib_date",
+    "inkind_date"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "분할",
+   "short": "분할",
+   "title": "롯데케미칼이 여수사업을 떼어 새 회사를 만든다",
+   "body": "롯데케미칼이 여수 공장의 NCC와 PE·PP 등 기초소재 사업을 물적분할해 분할신설회사를 세운다. 분할을 결의할 별도 이사회 날짜와 분할 금액은 {fact:lotte_split_board_date}이다. 여천NCC 지분은 아직 그대로다.",
+   "moves": [
+    {
+     "from": "lotte",
+     "to": "lotte_newco",
+     "what": "split",
+     "factId": "step2_split",
+     "slot": "lotte_yeosu"
+    }
+   ],
+   "equity": {
+    "hanwha": 50,
+    "dl": 50
+   },
+   "equityFactIds": [
+    "stake_after_contrib"
+   ],
+   "factIds": [
+    "lotte_split_board_date"
+   ]
+  },
+  {
+   "n": 3,
+   "label": "합병",
+   "short": "합병",
+   "title": "여천NCC가 분할신설회사를 흡수합병한다",
+   "body": "여천NCC가 롯데케미칼의 분할신설회사를 흡수합병한다. 합병이 끝나면 롯데케미칼도 여천NCC 주주가 되고, 세 회사 지분은 {fact:stake_after_merger}가 된다. 합병 완료일은 {fact:merger_date}이다.",
+   "moves": [
+    {
+     "from": "lotte_newco",
+     "to": "yncc",
+     "what": "merge",
+     "factId": "step3_merger",
+     "slot": "lotte_yeosu"
+    }
+   ],
+   "equity": {
+    "lotte": 33.33,
+    "hanwha": 33.33,
+    "dl": 33.33
+   },
+   "equityFactIds": [
+    "stake_after_merger"
+   ],
+   "factIds": [
+    "merger_date"
+   ]
+  },
+  {
+   "n": 4,
+   "label": "공동경영",
+   "short": "공동",
+   "title": "세 회사가 함께 운영한다",
+   "body": "롯데·한화·DL이 지분을 똑같이 나눠 갖고 통합법인을 함께 운영한다. 이사회는 {fact:board_size}으로 한국경제 등이 보도했고, 대표이사와 사명은 {fact:ceo_undecided}이다.",
+   "moves": [],
+   "equity": {
+    "lotte": 33.33,
+    "hanwha": 33.33,
+    "dl": 33.33
+   },
+   "equityFactIds": [
+    "stake_after_merger"
+   ],
+   "factIds": [
+    "launch_date"
+   ],
+   "rename": {
+    "entity": "yncc",
+    "label": "통합법인",
+    "factId": "name_undecided"
+   }
+  }
+ ],
+ "equity": [
+  {
+   "stage": "지금",
+   "equity": {
+    "hanwha": 50,
+    "dl": 50
+   },
+   "factIds": [
+    "stake_now"
+   ]
+  },
+  {
+   "stage": "출자 후(합병 전)",
+   "equity": {
+    "hanwha": 50,
+    "dl": 50
+   },
+   "factIds": [
+    "stake_after_contrib"
+   ]
+  },
+  {
+   "stage": "합병 후",
+   "equity": {
+    "lotte": 33.33,
+    "hanwha": 33.33,
+    "dl": 33.33
+   },
+   "factIds": [
+    "stake_after_merger"
+   ]
+  }
+ ],
+ "board": [
+  {
+   "seat": 1,
+   "by": "lotte",
+   "role": "미정",
+   "status": "보도",
+   "sources": [
+    "n_hk_261206",
+    "n_aju_261210",
+    "n_ebn_261206"
+   ]
+  },
+  {
+   "seat": 2,
+   "by": "lotte",
+   "role": "미정",
+   "status": "보도",
+   "sources": [
+    "n_hk_261206",
+    "n_aju_261210",
+    "n_ebn_261206"
+   ]
+  },
+  {
+   "seat": 3,
+   "by": "hanwha",
+   "role": "미정",
+   "status": "보도",
+   "sources": [
+    "n_hk_261206",
+    "n_aju_261210",
+    "n_ebn_261206"
+   ]
+  },
+  {
+   "seat": 4,
+   "by": "hanwha",
+   "role": "미정",
+   "status": "보도",
+   "sources": [
+    "n_hk_261206",
+    "n_aju_261210",
+    "n_ebn_261206"
+   ]
+  },
+  {
+   "seat": 5,
+   "by": "dl",
+   "role": "미정",
+   "status": "보도",
+   "sources": [
+    "n_hk_261206",
+    "n_aju_261210",
+    "n_ebn_261206"
+   ]
+  },
+  {
+   "seat": 6,
+   "by": "dl",
+   "role": "미정",
+   "status": "보도",
+   "sources": [
+    "n_hk_261206",
+    "n_aju_261210",
+    "n_ebn_261206"
+   ]
+  },
+  {
+   "seat": 7,
+   "by": "creditors",
+   "role": "독립이사",
+   "status": "보도",
+   "sources": [
+    "n_hk_261206",
+    "n_aju_261210"
+   ]
+  },
+  {
+   "seat": 8,
+   "by": "creditors",
+   "role": "독립이사",
+   "status": "보도",
+   "sources": [
+    "n_hk_261206",
+    "n_aju_261210"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "from": "hanwha",
+   "to": "yncc",
+   "factId": "hanwha_cash",
+   "purpose": "여천NCC 시장성 차입금 상환",
+   "status": "확정"
+  },
+  {
+   "from": "dl",
+   "to": "yncc",
+   "factId": "dl_cash",
+   "purpose": "여천NCC 시장성 차입금 상환",
+   "status": "확정"
+  },
+  {
+   "from": "hanwha",
+   "to": "yncc",
+   "factId": "hanwha_inkind",
+   "purpose": "여수 PE·석유수지 사업을 현물로 출자",
+   "status": "확정"
+  },
+  {
+   "from": "dl",
+   "to": "yncc",
+   "factId": "dl_inkind",
+   "purpose": "PE 사업부문을 현물로 출자",
+   "status": "확정"
+  },
+  {
+   "from": "dl",
+   "to": "yncc",
+   "factId": "dl_guarantee",
+   "purpose": "여천NCC의 산업은행 차입에 대한 자금보충약정(보증 한도)",
+   "status": "확정"
+  },
+  {
+   "from": "creditors",
+   "to": "yncc",
+   "factId": "kdb_fund_yncc",
+   "purpose": "신규자금(설비투자)",
+   "status": "보도"
+  },
+  {
+   "from": "creditors",
+   "to": "lotte",
+   "factId": "kdb_fund_lotte",
+   "purpose": "신규자금(설비투자)",
+   "status": "보도"
+  },
+  {
+   "from": "creditors",
+   "to": "yncc",
+   "factId": "kdb_debt_deferral",
+   "purpose": "협약채권 상환유예",
+   "status": "보도"
+  },
+  {
+   "from": "creditors",
+   "to": "lotte",
+   "factId": "kdb_debt_deferral",
+   "purpose": "협약채권 상환유예",
+   "status": "보도"
+  }
+ ],
+ "plants": [
+  {
+   "id": "yncc_p1",
+   "name": "여천NCC 1공장",
+   "owner": "yncc",
+   "ethyleneFactId": "yncc_plant1_ethylene",
+   "state": "운영",
+   "stateFactId": "plant12_util_2026"
+  },
+  {
+   "id": "yncc_p2",
+   "name": "여천NCC 2공장",
+   "owner": "yncc",
+   "ethyleneFactId": "yncc_plant2_ethylene",
+   "state": "중단 예정",
+   "stateFactId": "cut_plants"
+  },
+  {
+   "id": "yncc_p3",
+   "name": "여천NCC 3공장",
+   "owner": "yncc",
+   "ethyleneFactId": "yncc_plant3_ethylene",
+   "state": "중단",
+   "stateFactId": "yncc_plant3_stop"
+  },
+  {
+   "id": "lotte_yeosu",
+   "name": "롯데케미칼 여수 NCC",
+   "owner": "lotte",
+   "ethyleneFactId": "lotte_yeosu_ethylene",
+   "state": "운영",
+   "stateFactId": null
+  }
+ ],
+ "compare": [
+  {
+   "item": "정부 승인",
+   "daesan": "{fact:daesan_approval_date}",
+   "yeosu": "{fact:approval_date}",
+   "sources": [
+    "g_motir_260225",
+    "g_motir_260722"
+   ]
+  },
+  {
+   "item": "구조",
+   "daesan": "{fact:daesan_structure}",
+   "yeosu": "{fact:final_structure_1line}",
+   "sources": [
+    "d_hdc_merger_0610",
+    "d_hdc_merger_0615",
+    "d_lotte_1210"
+   ]
+  },
+  {
+   "item": "참여사",
+   "daesan": "{fact:daesan_parties}",
+   "yeosu": "{fact:yeosu_parties}",
+   "sources": [
+    "d_hdc_merger_0610",
+    "d_lotte_1210"
+   ]
+  },
+  {
+   "item": "최종 지분",
+   "daesan": "{fact:daesan_final_stake}",
+   "yeosu": "롯데·한화·DL {fact:stake_after_merger}",
+   "sources": [
+    "d_hdc_merger_0610",
+    "d_hws_acq_1210"
+   ]
+  },
+  {
+   "item": "출자",
+   "daesan": "양사 각 {fact:daesan_capital_each}, 유상증자 합계 {fact:daesan_rights_total}",
+   "yeosu": "한화·DL 각 {fact:hanwha_total}(현금 {fact:hanwha_cash} + 현물 {fact:hanwha_inkind})",
+   "sources": [
+    "d_hl_rights_0923",
+    "d_hws_acq_1210"
+   ]
+  },
+  {
+   "item": "에틸렌 감축",
+   "daesan": "롯데 대산 NCC {fact:daesan_cut}",
+   "yeosu": "여천NCC 설비 두 곳 {fact:ethylene_cut}",
+   "sources": [
+    "g_motir_260225",
+    "g_motir_260722"
+   ]
+  },
+  {
+   "item": "감축 실행 시점",
+   "daesan": "{fact:daesan_cut_timing}",
+   "yeosu": "3공장 {fact:yncc_plant3_stop} 정지, 2공장 {fact:plant2_halt_date}",
+   "sources": [
+    "n_kuki_261110",
+    "n_dailian_260901",
+    "d_yncc_ar2025"
+   ]
+  },
+  {
+   "item": "정부 지원",
+   "daesan": "{fact:daesan_gov_support}",
+   "yeosu": "{fact:gov_support_total}",
+   "sources": [
+    "g_motir_260225",
+    "g_motir_260722"
+   ]
+  },
+  {
+   "item": "금융",
+   "daesan": "{fact:daesan_fin_support}",
+   "yeosu": "신규자금 {fact:creditor_new_fund} + 수입보험 {fact:ksure_import}",
+   "sources": [
+    "g_fsc_260225",
+    "g_motir_260722"
+   ]
+  },
+  {
+   "item": "상환유예",
+   "daesan": "{fact:daesan_deferral_until}(보도)",
+   "yeosu": "{fact:kdb_deferral_until}까지, 여천NCC·롯데 {fact:kdb_debt_deferral}(보도)",
+   "sources": [
+    "n_ftoday_260909",
+    "n_sat_260723"
+   ]
+  },
+  {
+   "item": "출범일",
+   "daesan": "{fact:daesan_launch_date}(합병기일)",
+   "yeosu": "{fact:launch_date}(보도상 목표는 {fact:launch_target_reported})",
+   "sources": [
+    "d_hl_q3",
+    "n_etoday_260904",
+    "n_invest_261202"
+   ]
+  },
+  {
+   "item": "대표이사",
+   "daesan": "{fact:daesan_ceo}",
+   "yeosu": "{fact:ceo_undecided}",
+   "sources": [
+    "d_hl_q3",
+    "n_aju_261210"
+   ]
+  },
+  {
+   "item": "사명",
+   "daesan": "{fact:daesan_name}",
+   "yeosu": "{fact:name_undecided}",
+   "sources": [
+    "d_hl_q3"
+   ]
+  },
+  {
+   "item": "이사회",
+   "daesan": "{fact:daesan_board}",
+   "yeosu": "{fact:board_size}, 독립이사 {fact:board_independent} 포함(보도)",
+   "sources": [
+    "d_hl_q3",
+    "n_hk_261206"
+   ]
+  },
+  {
+   "item": "고용 승계",
+   "daesan": "{fact:daesan_succession_100}(보도)",
+   "yeosu": "공식 발표 없음. 한국경제는 \"{fact:succession_all_hk}\"이라고 보도",
+   "sources": [
+    "n_mt_260412",
+    "n_hk_260309"
+   ]
+  },
+  {
+   "item": "상대 회사 인력",
+   "daesan": "HD현대 측 인력은 {fact:daesan_hd_staff}(보도)",
+   "yeosu": "보도 없음",
+   "sources": [
+    "n_newsway_260402"
+   ]
+  },
+  {
+   "item": "공정위",
+   "daesan": "{fact:daesan_ftc_decision} 조건부 승인, 시정조치 {fact:daesan_ftc_term}(보도). 심사보고서 송부 {fact:daesan_ftc_report_0715}",
+   "yeosu": "사전심사 단계, 정식 신고 없음(인베스트조선 보도)",
+   "sources": [
+    "g_ftc_260715",
+    "n_herald_260820",
+    "n_invest_261202"
+   ]
+  },
+  {
+   "item": "롯데의 보증",
+   "daesan": "H&L 신종자본증권 중 {fact:lotte_hl_guarantee} 보증",
+   "yeosu": "미정",
+   "sources": [
+    "d_lotte_guar_1208"
+   ]
+  },
+  {
+   "item": "옮긴 차입금",
+   "daesan": "{fact:daesan_debt_transfer}(보도)",
+   "yeosu": "공시 없음",
+   "sources": [
+    "n_ftoday_260909"
+   ]
+  },
+  {
+   "item": "채용",
+   "daesan": "신입 공채(보도). {fact:daesan_hiring}",
+   "yeosu": "없음",
+   "sources": [
+    "n_etoday_261021"
+   ]
+  }
+ ],
+ "compareNote": "사실로 본 차이(판단 아님): 대산은 출범·대표·사명·처우 기준이 공시나 회사 설명회로 나와 있고, 여수는 출범일·대표·사명·고용 조건이 아직 공개되지 않았다.",
+ "checklist": [
+  {
+   "id": "cl_mou",
+   "item": "{fact:mou_1218} 업무협약(MOU) 체결 여부와 내용",
+   "status": "대기",
+   "result": null,
+   "date": null,
+   "factIds": [
+    "mou_1218"
+   ],
+   "sources": [
+    "n_hk_261206",
+    "n_mtn_261207",
+    "n_etoday_261210"
+   ]
+  },
+  {
+   "id": "cl_transfer_scope",
+   "item": "전적 대상 범위(본사 지원 인력 포함 여부) 공개 확인",
+   "status": "대기",
+   "result": null,
+   "date": null,
+   "factIds": [
+    "labor_absent_in_filings",
+    "lotte_staffing_after_split",
+    "support_staff_not_discussed"
+   ],
+   "sources": [
+    "d_lotte_1210",
+    "d_hws_acq_1210",
+    "d_hws_inv_1210",
+    "d_dl_acq_1210",
+    "d_dl_inv_1210",
+    "n_youth_261210"
+   ]
+  },
+  {
+   "id": "cl_employment_terms",
+   "item": "고용승계·임금·복지·노사 협의 조건",
+   "status": "대기",
+   "result": null,
+   "date": null,
+   "factIds": [
+    "labor_absent_in_filings",
+    "succession_all_hk",
+    "wage_welfare_issue"
+   ],
+   "sources": [
+    "d_lotte_1210",
+    "d_hws_acq_1210",
+    "d_hws_inv_1210",
+    "d_dl_acq_1210",
+    "d_dl_inv_1210",
+    "n_hk_260309"
+   ]
+  },
+  {
+   "id": "cl_ceo_name_hq",
+   "item": "대표이사·사명·본사·조직",
+   "status": "대기",
+   "result": null,
+   "date": null,
+   "factIds": [
+    "ceo_undecided",
+    "name_undecided",
+    "hq_undecided"
+   ],
+   "sources": [
+    "n_aju_261210",
+    "n_etoday_260320",
+    "d_lotte_1210"
+   ]
+  },
+  {
+   "id": "cl_board",
+   "item": "이사회 구성 확정(세 회사 몫 여섯 자리 구성 보도 불일치 해소)",
+   "status": "대기",
+   "result": null,
+   "date": null,
+   "factIds": [
+    "board_size",
+    "board_shareholder_seats"
+   ],
+   "sources": [
+    "n_hk_261206",
+    "n_aju_261210",
+    "n_ebn_261206"
+   ]
+  },
+  {
+   "id": "cl_dividend",
+   "item": "차등배당 방식 공시 여부",
+   "status": "대기",
+   "result": null,
+   "date": null,
+   "factIds": [
+    "dividend_differential"
+   ],
+   "sources": [
+    "n_hk_261206",
+    "n_ebn_261206"
+   ]
+  },
+  {
+   "id": "cl_cash_0131",
+   "item": "현금출자 이행({fact:cash_contrib_date} 예정)",
+   "status": "대기",
+   "result": null,
+   "date": null,
+   "factIds": [
+    "cash_contrib_date"
+   ],
+   "sources": [
+    "d_hws_acq_1210",
+    "d_dl_acq_1210"
+   ]
+  },
+  {
+   "id": "cl_court",
+   "item": "현물출자 법원 인가와 평가액 조정",
+   "status": "대기",
+   "result": null,
+   "date": null,
+   "factIds": [
+    "gate_court",
+    "court_approval_required"
+   ],
+   "sources": [
+    "d_hws_acq_1210",
+    "d_dl_acq_1210",
+    "d_lotte_1210"
+   ]
+  },
+  {
+   "id": "cl_inkind_0331",
+   "item": "현물출자 이행({fact:inkind_date} 예정)",
+   "status": "대기",
+   "result": null,
+   "date": null,
+   "factIds": [
+    "inkind_date"
+   ],
+   "sources": [
+    "d_hws_acq_1210",
+    "d_dl_acq_1210",
+    "d_dl_optr_1210"
+   ]
+  },
+  {
+   "id": "cl_ftc",
+   "item": "공정위 정식 신고와 결과(시정조치 내용)",
+   "status": "대기",
+   "result": null,
+   "date": null,
+   "factIds": [
+    "ftc_formal_filing_status",
+    "ftc_yeosu_link"
+   ],
+   "sources": [
+    "n_invest_261202",
+    "n_newstomato_260820",
+    "n_mtn_260821",
+    "n_dailian_260821"
+   ]
+  },
+  {
+   "id": "cl_lotte_split",
+   "item": "롯데 물적분할 이사회·주총·주식매수청구 규모",
+   "status": "대기",
+   "result": null,
+   "date": null,
+   "factIds": [
+    "lotte_split_board_date",
+    "lotte_dissent_risk"
+   ],
+   "sources": [
+    "d_lotte_1210"
+   ]
+  },
+  {
+   "id": "cl_plant2",
+   "item": "여천NCC 2공장 가동 중단 시점",
+   "status": "대기",
+   "result": null,
+   "date": null,
+   "factIds": [
+    "plant2_halt_date"
+   ],
+   "sources": [
+    "g_motir_260722",
+    "n_aju_261210",
+    "n_inews_261210b",
+    "n_mt_260901",
+    "n_nocut_261030"
+   ]
+  },
+  {
+   "id": "cl_launch",
+   "item": "출범일 확정",
+   "status": "대기",
+   "result": null,
+   "date": null,
+   "factIds": [
+    "launch_date"
+   ],
+   "sources": [
+    "d_lotte_1210",
+    "d_dl_acq_1210",
+    "d_hws_acq_1210",
+    "n_fn_261206",
+    "n_aju_261210",
+    "n_invest_261202"
+   ]
+  },
+  {
+   "id": "cl_kdb_final",
+   "item": "산은 지원방안 최종 확정 발표(정부는 8월 중 확정 예정이라고 밝혔다. 확정 발표는 아직 확인되지 않았다)",
+   "status": "대기",
+   "result": null,
+   "date": null,
+   "factIds": [
+    "kdb_plan_confirm",
+    "kdb_debt_deferral"
+   ],
+   "sources": [
+    "g_motir_260722",
+    "n_sat_260723",
+    "n_hk_260722",
+    "n_fn_260722"
+   ]
+  },
+  {
+   "id": "cl_lotte_rating",
+   "item": "롯데케미칼 신용등급 추가 변동(A 이하 시 조건)",
+   "status": "대기",
+   "result": null,
+   "date": null,
+   "factIds": [
+    "lotte_rating_nice",
+    "lotte_rating_trigger"
+   ],
+   "sources": [
+    "n_segye_261128",
+    "n_imaeil_261203"
+   ]
+  },
+  {
+   "id": "cl_lotte_guarantee",
+   "item": "롯데의 통합법인 채무 보증·자금보충 여부",
+   "status": "대기",
+   "result": null,
+   "date": null,
+   "factIds": [
+    "lotte_hl_guarantee",
+    "kis_comment"
+   ],
+   "sources": [
+    "d_lotte_guar_1208",
+    "d_hl_perp_1124",
+    "n_fn_260722b"
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "NCC",
+   "plain": "나프타분해시설. 나프타를 높은 열로 쪼개 에틸렌·프로필렌 같은 기초 원료를 만드는 설비"
+  },
+  {
+   "term": "에틸렌",
+   "plain": "플라스틱(PE 등)의 기본 원료. 석유화학 설비 규모를 재는 기준으로 쓴다"
+  },
+  {
+   "term": "HPC",
+   "plain": "중질유분해시설. 나프타 대신 정유 부산물 같은 무거운 기름을 원료로 쓰는 분해 설비"
+  },
+  {
+   "term": "PE·PP",
+   "plain": "폴리에틸렌·폴리프로필렌. 포장재·용기 등에 쓰는 대표 플라스틱"
+  },
+  {
+   "term": "LDPE·EVA·POE",
+   "plain": "저밀도 폴리에틸렌, 에틸렌비닐아세테이트, 폴리올레핀 엘라스토머. 필름·접착제·의료용 등에 쓰는 PE 계열 제품"
+  },
+  {
+   "term": "현물출자",
+   "plain": "돈 대신 사업·설비를 넘기고 그 대가로 주식을 받는 것"
+  },
+  {
+   "term": "물적분할",
+   "plain": "회사 일부 사업을 떼어 새 회사를 만들고, 새 회사 주식 전부를 원래 회사가 갖는 것"
+  },
+  {
+   "term": "흡수합병",
+   "plain": "한 회사가 다른 회사를 흡수하고, 흡수된 회사는 없어지는 것"
+  },
+  {
+   "term": "주주배정 유상증자",
+   "plain": "기존 주주에게 새 주식을 돈 받고 나눠 주는 것"
+  },
+  {
+   "term": "출자전환",
+   "plain": "빌려준 돈을 돌려받는 대신 그만큼 주식으로 바꾸는 것"
+  },
+  {
+   "term": "자금보충약정",
+   "plain": "빌린 회사가 갚을 돈이 모자라면 약정한 회사가 돈을 넣어 주겠다는 약속. 공시상 채무보증으로 분류"
+  },
+  {
+   "term": "협약채무 상환유예",
+   "plain": "채권단 협약에 묶인 빚의 상환을 정한 날까지 미뤄 주는 것"
+  },
+  {
+   "term": "연결·별도 기준",
+   "plain": "연결은 자회사까지 합친 재무제표, 별도는 그 회사 하나만의 재무제표. 같은 거래라도 분모가 달라 비율이 다르게 나온다"
+  },
+  {
+   "term": "부채비율",
+   "plain": "부채 ÷ 자본. 높을수록 빚 부담이 크다"
+  },
+  {
+   "term": "DCF",
+   "plain": "수익가치 평가. 앞으로 벌 현금을 지금 가치로 바꿔 사업 값을 매기는 방법"
+  },
+  {
+   "term": "기업활력법",
+   "plain": "「기업 활력 제고를 위한 특별법」. 사업재편 승인 기업에 합병 절차·세제 특례를 주는 법"
+  },
+  {
+   "term": "석유화학 특별법",
+   "plain": "「석유화학산업의 경쟁력 강화 및 지원에 관한 특별법」. 기업결합 심사 기간 단축 등 특례를 둔 법"
+  },
+  {
+   "term": "사업재편계획 승인",
+   "plain": "정부 심의위원회가 회사들이 낸 재편 계획을 승인해 지원 대상으로 정하는 절차"
+  },
+  {
+   "term": "기업결합 심사",
+   "plain": "회사들이 합칠 때 공정위가 경쟁 제한 여부를 보는 절차. 사전심사는 정식 신고 전에 미리 받는 심사"
+  },
+  {
+   "term": "시정조치",
+   "plain": "공정위가 결합을 허용하면서 붙이는 조건(가격 제한, 공급 의무 등)"
+  },
+  {
+   "term": "주식매수청구권",
+   "plain": "분할·합병에 반대한 주주가 회사에 주식을 사 달라고 요구할 수 있는 권리"
+  },
+  {
+   "term": "기한이익상실",
+   "plain": "신용등급 하락 같은 조건이 생기면 빚을 만기 전에 바로 갚아야 하는 상태"
+  },
+  {
+   "term": "신용등급",
+   "plain": "신용평가사가 매기는 빚 갚을 능력 등급. AA- > A+ > A > … > BBB+ 순"
+  },
+  {
+   "term": "신종자본증권",
+   "plain": "만기가 매우 길어 회계상 자본으로 보기도 하는 채권"
+  },
+  {
+   "term": "지분법손실",
+   "plain": "지분을 가진 회사가 손실을 내면 그 지분만큼 내 손익에 반영되는 손실"
+  },
+  {
+   "term": "기타비상무이사",
+   "plain": "상근하지 않는 사내 측 이사(주로 주주사 인사)"
+  },
+  {
+   "term": "독립이사",
+   "plain": "주주사와 관계없는 이사. 여수 1호에선 채권단(산업은행) 추천으로 보도"
+  },
+  {
+   "term": "차등배당",
+   "plain": "지분율과 다르게 기여도 등에 따라 배당을 나누는 방식"
+  },
+  {
+   "term": "고용위기 선제대응지역",
+   "plain": "고용 악화가 예상되는 지역에 정부가 미리 고용 지원을 하는 지정"
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-12-22",
+   "summary": "새 사실을 더했다. 여천NCC 공시의 한화·DL 사업 '{fact:yncc_acq_people}' 문구와 {fact:labor_pact_1217} 노사정 합의다. {fact:mou_1218}로 보도된 업무협약은 체결 여부가 확인되지 않았다. 다음 일정은 {fact:cash_contrib_date} 현금출자다.",
+   "factIds": [
+    "yncc_acq_people",
+    "labor_pact_1217",
+    "mou_1218",
+    "mou_1218_result",
+    "cash_contrib_date"
+   ],
+   "sources": [
+    "d_yncc_acq_hanwha_1211",
+    "d_yncc_acq_dl_1211",
+    "n_yna_261217"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "summary": "사이트를 처음 만들었다. {fact:board_date} 공시 {fact:filing_count_1210}과 정부 보도자료·기사를 대조해 사실마다 출처와 상태(확정·보도·미정)를 붙였다. 다음 확인 대상은 {fact:mou_1218} 업무협약(보도)이다.",
+   "factIds": [
+    "filing_count_1210",
+    "board_date",
+    "mou_1218"
+   ],
+   "sources": [
+    "d_lotte_1210",
+    "n_hk_261206"
+   ]
+  }
+ ]
+}
